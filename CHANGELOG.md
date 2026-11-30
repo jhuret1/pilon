@@ -9,6 +9,7 @@
 - Simplify the first-run guide for Windows, macOS and Linux; add direct links from a completed Benchmark run to its evidence and before/after projection.
 - Validate wheel and source-archive contents, and prepare CI artifacts only after the package and orchestration checks pass. No PyPI publication is automated.
 - Fix fresh-checkout CI failures by using the runner's existing temporary directory for pytest, instead of assuming an untracked `runtime/` parent already exists.
+- Preserve virtual-environment interpreter symlinks in the installed quickstart checker on Linux and macOS.
 
 ## 0.4.0a1 — SDK foundation, 2026-11-30
 

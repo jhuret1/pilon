@@ -8,6 +8,7 @@ import subprocess
 import sys
 import tarfile
 import time
+import venv
 from zipfile import ZipFile
 
 import pytest
@@ -108,6 +109,21 @@ def test_artifact_selection_ignores_stale_versions(tmp_path):
 def test_quickstart_rejects_working_inside_checkout():
     with pytest.raises(ValueError, match="outside the checkout"):
         quickstart.check_quickstart(sys.executable, ROOT)
+
+
+def test_quickstart_keeps_virtual_environment_interpreter_identity(tmp_path):
+    environment = tmp_path / 'consumer-venv'
+    venv.EnvBuilder(with_pip=False, symlinks=os.name != 'nt').create(environment)
+    python = environment / ('Scripts/python.exe' if os.name == 'nt' else 'bin/python')
+    executable = quickstart.installed_interpreter(python)
+    result = subprocess.run([executable, '-I', '-c', 'import sys; print(sys.prefix)'],
+                            capture_output=True, text=True, check=True, timeout=15)
+    assert Path(result.stdout.strip()).resolve() == environment.resolve()
+
+
+def test_quickstart_rejects_missing_interpreter(tmp_path):
+    with pytest.raises(FileNotFoundError):
+        quickstart.installed_interpreter(tmp_path / 'missing-python')
 
 
 @pytest.mark.parametrize("timeout", [0, -1, float("nan"), float("inf")])

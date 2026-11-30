@@ -38,6 +38,15 @@ print(json.dumps(dict(version=version, module=str(module))))
 """
 
 
+def installed_interpreter(python: str | Path) -> str:
+    # POSIX venv executables are commonly symlinks. Resolving their target runs
+    # the base interpreter and silently loses the isolated package installation.
+    path = Path(os.path.abspath(python))
+    if not path.is_file():
+        raise FileNotFoundError(path)
+    return str(path)
+
+
 def _remaining(deadline: float) -> float:
     remaining = deadline - time.monotonic()
     if remaining <= 0:
@@ -154,7 +163,7 @@ def check_quickstart(python: str | Path, workdir: Path, *,
     workdir = Path(workdir).resolve(strict=True)
     if not workdir.is_dir() or workdir.is_relative_to(ROOT):
         raise ValueError("Quickstart workdir must be a directory outside the checkout")
-    python = str(Path(python).resolve(strict=True))
+    python = installed_interpreter(python)
     clean_env = {key: value for key, value in (os.environ if env is None else env).items()
                  if key.upper() not in {"PYTHONPATH", "PYTHONHOME", "VIRTUAL_ENV"}
                  and not key.upper().startswith("PILON_")}
