@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": {
+    "kind": "meilisearch",
+    "url": "http://127.0.0.1:7700",
+    "index": "products",
+    "category": "Tools",
+    "api_key_env": "MEILI_API_KEY",
+    "max_documents": 1000,
+    "page_size": 100,
+    "fields": ["power", "material", "category"],
+    "text_fields": ["description"],
+    "category_field": "category"
+  },
+  "demands": {
+    "path": "../examples/meilisearch/queries.csv",
+    "id_column": "id",
+    "text_column": "query",
+    "source": "site_search"
+  },
+  "inference_config": "local-ollama.json",
+  "output_dir": "../runtime/meilisearch-benchmark"
+}

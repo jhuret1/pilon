@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pilon-ext-demo"
+version = "0.1.0"
+description = "An intentionally narrow, grounded PILON v1 extractor example"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["pilon-discovery>=0.4.0a1,<0.5"]
+
+[project.entry-points."pilon.plugins"]
+demo_extractor = "pilon_ext_demo:DemoExtractor"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "category": "Bags",
+  "window_start": "2026-11-01",
+  "window_end": "2026-11-30",
+  "shopify": {
+    "shop": "your-store.myshopify.com",
+    "token_env": "SHOPIFY_ACCESS_TOKEN",
+    "api_version": "2026-10",
+    "query": "product_type:Bags",
+    "max_products": 1000
+  },
+  "gorgias": {
+    "domain": "your-team.gorgias.com",
+    "email_env": "GORGIAS_EMAIL",
+    "api_key_env": "GORGIAS_API_KEY",
+    "view_id": 123,
+    "max_tickets": 100
+  }
+}

@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pilon-discovery"
-version = "0.2.0a1"
-description = "Discover missing catalog filters from customer signals and product evidence"
+version = "0.4.0a3"
+description = "Turn unmet customer demand into grounded, versioned product knowledge in the background"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 authors = [{name = "PILON contributors"}]
-dependencies = []
-classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering :: Artificial Intelligence"]
+dependencies = ["pydantic>=2.10,<3"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Programming Language :: Python :: 3.11", "Programming Language :: Python :: 3.12", "Programming Language :: Python :: 3.13", "Typing :: Typed", "Topic :: Scientific/Engineering :: Artificial Intelligence"]
 
 [project.urls]
 Repository = "https://github.com/jhuret1/pilon"
@@ -19,15 +19,21 @@ Issues = "https://github.com/jhuret1/pilon/issues"
 
 [project.optional-dependencies]
 dev = ["pytest>=8,<10", "build>=1.2,<2", "ruff>=0.14,<1"]
+net = ["httpx>=0.27,<1", "tenacity>=8,<10"]
+web = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1"]
+cli = ["typer>=0.12,<1", "rich>=13,<15"]
+orchestration = ["prefect>=3,<4"]
+langchain = ["langchain-core>=1,<2"]
 
 [project.scripts]
 pilon = "pilon.cli:main"
+pilon-inspect = "pilon.inspect_cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-pilon = ["facets/example/*.json", "facets/example/*.jsonl"]
+pilon = ["py.typed", "facets/example/*.json", "facets/example/*.jsonl", "loop/ui/*.html", "loop/ui/*.css", "loop/ui/*.js"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

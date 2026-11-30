@@ -1,0 +1,11 @@
+{
+  "kind": "meilisearch",
+  "url": "http://127.0.0.1:7700",
+  "index": "tools",
+  "category": "Tools",
+  "api_key_env": "MEILISEARCH_API_KEY",
+  "max_documents": 1000,
+  "page_size": 100,
+  "timeout_seconds": 10,
+  "text_fields": ["description"]
+}

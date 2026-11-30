@@ -33,9 +33,9 @@ def read_signals(filename):
             yield from _jsonlines(stream)
 
 
-def write_text(path, content):
+def write_text(path, content, *, newline=None):
     path.parent.mkdir(parents=True, exist_ok=True)
-    with NamedTemporaryFile(dir=path.parent, delete=False, mode="w", encoding="utf-8") as tmp:
+    with NamedTemporaryFile(dir=path.parent, delete=False, mode="w", encoding="utf-8", newline=newline) as tmp:
         name = Path(tmp.name)
         try:
             tmp.write(content)

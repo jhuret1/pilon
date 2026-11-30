@@ -1,21 +1,95 @@
 name: discovery
 on: [push, pull_request]
+
 jobs:
   verify:
     strategy:
+      fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
-        python: ['3.11', '3.13']
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ['3.11', '3.12', '3.13']
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
-      - run: python -m pip install -e ".[dev]"
-      - run: python -m ruff check src tests
+      - run: python -m pip install -e ".[dev,net,web,cli]"
+      - run: python -m ruff check src tests scripts examples
       - run: python scripts/check_release.py
-      - run: python -m pytest -q
+      # runtime/ is intentionally untracked and absent in a clean checkout.
+      # pytest creates basetemp itself, but not a missing parent directory.
+      - run: python -m pytest -q --basetemp "${{ runner.temp }}/pilon-pytest"
       - run: pilon demo
-      - run: python -m build
-      - run: python scripts/check_wheel.py
+      - run: pilon loop demo
+      - run: pilon loop demo --new-source --html runtime/loop-new.html --output runtime/loop-new.json
+      - run: python -S -m src.pilon loop demo --db runtime/no-install.sqlite --html runtime/no-install.html --output runtime/no-install.json
+      - run: python -m compileall -q src examples scripts
+      - run: python -m build --outdir runtime/release-dist
+      - run: python scripts/check_wheel.py runtime/release-dist
+      - name: Install wheels and verify SDK and HTTP quickstart outside the checkout
+        run: python scripts/check_sdk_install.py runtime/release-dist
+
+  orchestration:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install ".[dev]"
+      - run: python -m build --wheel --outdir runtime/release-dist
+      - name: Verify real Prefect flow and event delivery with a temporary local server
+        run: python scripts/check_sdk_install.py runtime/release-dist --prefect-flow
+      - name: Preserve orchestration reports and failure logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pilon-orchestration-${{ matrix.os }}-${{ github.sha }}
+          path: runtime/release-check/
+          if-no-files-found: warn
+
+  release-artifacts:
+    needs: [verify, orchestration, adapters]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install "build>=1.2,<2"
+      - run: python -m build --outdir runtime/release-dist
+      - run: python scripts/check_wheel.py runtime/release-dist
+      - name: Upload validated wheel and sdist (no PyPI publication)
+        uses: actions/upload-artifact@v4
+        with:
+          name: pilon-release-${{ github.sha }}
+          path: |
+            runtime/release-dist/*.whl
+            runtime/release-dist/*.tar.gz
+          if-no-files-found: error
+
+  adapters:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      meilisearch:
+        image: getmeili/meilisearch:v1.59.0
+        env:
+          MEILI_NO_ANALYTICS: 'true'
+        ports:
+          - 127.0.0.1:17700:7700
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e ".[dev,langchain]"
+      - run: python -m pytest -q tests/adapters tests/test_index_workflow.py
+      - run: python examples/langchain/offline_demo.py --output-dir runtime/langchain-acceptance
+      - run: python scripts/check_meilisearch.py --report runtime/meilisearch-acceptance.json
