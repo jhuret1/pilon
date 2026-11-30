@@ -40,7 +40,12 @@ Release checks cover:
 - the existing Benchmark, Extract, Induct and commerce regressions;
 - optional HTTP, CLI and web behavior with local fixtures.
 
-The CI matrix declares Python 3.11–3.13 on Linux, macOS and Windows. Separate Linux and Windows Prefect jobs start a temporary local server, execute two flows, check four persisted tasks and receipt of a real event, and verify that the extractor ran only once. Logged errors fail the check even if the flow exits successfully. This does not certify a production orchestration deployment.
+The CI matrix declares Python 3.11–3.13 on Linux, macOS 15 Intel and Windows. macOS uses the explicit `macos-15-intel` image; this matrix does not certify Apple Silicon. Separate Linux and Windows Prefect jobs start a temporary local server, execute two flows, check four persisted tasks and receipt of a real event, and verify that the extractor ran only once. Logged errors fail the check even if the flow exits successfully. This does not certify a production orchestration deployment.
+
+A separate three-platform job follows the minimal `.[langchain]` installation,
+runs the documented offline example twice to verify resume, and previews the
+Meilisearch configuration without credentials. A Linux service job checks a real
+disposable Meilisearch index. [Adapter quickstart](adapter-quickstart.md).
 
 Build and inspect the release with:
 

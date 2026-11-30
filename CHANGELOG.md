@@ -2,6 +2,10 @@
 
 ## 0.4.0a3 — Integration alpha, 2026-11-30
 
+- Add a fresh-clone adapter quickstart for Windows, macOS/Linux and WSL, including a visible Meilisearch fixture report without inference.
+- Create snapshot output directories safely and publish complete files without overwriting concurrent outputs.
+- Verify the minimal LangChain installation and resume on three platforms; use an explicit supported macOS image and cancel superseded CI runs.
+
 - Add read-only Meilisearch observations and a declarative index Benchmark workflow.
 - Add optional LangChain document/model adapters using the shared evidence validator.
 - Freeze source snapshots and bind resumed decisions to explicit adapter identity.

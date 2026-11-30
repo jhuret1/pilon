@@ -34,6 +34,7 @@ REQUIRED_SOURCE_FILES = {
     "scripts/check_wheel.py", "scripts/check_sdk_install.py",
     "scripts/check_quickstart.py", "scripts/check_prefect.py", "scripts/check_release.py",
     "scripts/check_meilisearch.py", "docs/architecture.md", "docs/integrations.md",
+    "docs/adapter-quickstart.md", "examples/meilisearch/read_snapshot.py",
     "configs/benchmark-meilisearch.json", "examples/meilisearch/README.md",
     "examples/langchain/README.md", "examples/langchain/offline_demo.py",
 }

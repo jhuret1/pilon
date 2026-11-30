@@ -81,7 +81,7 @@ These counts replay **supplied agent reviews**, including a targeted second pass
 
 ## Plug into your existing stack
 
-**Already using Meilisearch or LangChain?** Try Benchmark without rebuilding your pipeline.
+**Already using Meilisearch or LangChain?** [Clone and test the adapters](docs/adapter-quickstart.md) with no API key, then plug in your own inputs.
 
 | Existing stack | PILON integration | First result |
 | --- | --- | --- |

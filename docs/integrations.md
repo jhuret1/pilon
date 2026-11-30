@@ -1,5 +1,8 @@
 # Try PILON with your existing stack
 
+**First time here? [Clone → install → test both adapters](adapter-quickstart.md)**
+with fictional products and no API key. The guide below connects your own systems.
+
 Start with **Benchmark**: compare customer requests with the attributes and values
 your application already knows. It outputs covered criteria, proposed additions
 and unresolved requests, with exact quotations. It does not publish changes.

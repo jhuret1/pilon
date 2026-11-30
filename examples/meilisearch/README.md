@@ -1,5 +1,8 @@
 # Read an existing Meilisearch index
 
+**No index yet? [Run the disposable Docker example](../../docs/adapter-quickstart.md#3-try-a-real-meilisearch-index)**
+to inspect four fictional products and a local HTML report, without a model key.
+
 This adapter only sends GET requests. It does not create indexes, import products,
 change settings, activate storefront filters, or publish a canonical ontology.
 
@@ -11,7 +14,7 @@ an unauthenticated local server. Never place the key directly in the config or U
 From the repository root:
 
 ```console
-python examples/meilisearch/read_snapshot.py examples/meilisearch/source.json --output meilisearch-snapshot.json
+python examples/meilisearch/read_snapshot.py examples/meilisearch/source.json --output runtime/meilisearch/snapshot.json
 ```
 
 The output must be a new local filename. Reading requires an explicit command;

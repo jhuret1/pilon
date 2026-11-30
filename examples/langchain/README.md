@@ -1,10 +1,13 @@
 # LangChain adapter
 
+For platform-specific clone/install commands and expected results, start with the
+[adapter quickstart](../../docs/adapter-quickstart.md).
+
 Install the optional dependency, then run the offline demo from the repository root:
 
 ```console
 python -m pip install -e ".[langchain]"
-python examples/langchain/offline_demo.py --output-dir ./langchain-demo-output
+python examples/langchain/offline_demo.py --output-dir runtime/langchain-demo
 ```
 
 This uses LangChain's official `FakeMessagesListChatModel`, real Runnable tool

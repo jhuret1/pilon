@@ -9,10 +9,14 @@ import argparse
 import json
 import os
 from pathlib import Path
+import sys
 
-from langchain_core.documents import Document
-from langchain_core.language_models.fake_chat_models import FakeMessagesListChatModel
-from langchain_core.messages import AIMessage
+try:
+    from langchain_core.documents import Document
+    from langchain_core.language_models.fake_chat_models import FakeMessagesListChatModel
+    from langchain_core.messages import AIMessage
+except ModuleNotFoundError:
+    sys.exit('Install the example dependency first: python -m pip install -e ".[langchain]" (from the repository root).')
 
 from pilon.adapters.langchain import documents_to_records, langchain_client_factory
 from pilon.benchmarking import export_review_report
