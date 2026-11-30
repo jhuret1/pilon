@@ -2,7 +2,7 @@
 
 **Turn customer demand into a schema diff. Keep the evidence.**
 
-Treat customer demand as a test of your catalog. PILON compares search and support requests with your existing attributes **and their values**, reuses what already covers the demand, and investigates gaps with product evidence. Catalog and search teams get a concrete change to review: new attributes, new values and the product assignments they support.
+Customers ask for things your catalog cannot yet describe: shoes with room for their toes, or a product that kills gnats rather than repels them. PILON helps catalog and search teams find those gaps. It compares search and support requests with your existing attributes **and their values**, checks product evidence, and proposes changes you can review with their source quotations.
 
 [**Try the demo**](#try-it-locally) · [**See the evidence**](docs/home-depot-example.md) · [**Bring your data**](docs/getting-started.md#prepare-your-own-files) · [**Contribute**](CONTRIBUTING.md)
 
@@ -19,26 +19,45 @@ Reviewed descriptions support **4 kill, 6 repel and 2 trap** assignments. Keepin
 
 [Inspect the recorded example →](docs/home-depot-example.md)
 
+![The actual Induct workspace: Pest Type gains Gnats, and a separate Pest control action attribute holds kill, repel and trap.](docs/assets/home-depot-induct.jpg)
+
+*Recorded Home Depot run · proposed changes in the Induct workspace · not published. The quickstart below uses a separate, bundled synthetic shoe example.*
+
 ## Try it locally
 
-With **Python 3.11+**, clone the repository and run from its root:
+You need **Git and Python 3.11+**. Start with the bundled demo: no data preparation, API key, model service or Prefect setup. **No model calls or LLM charges.**
+
+Install from the source checkout. The current workflow is on **`codex/background-loop`**, which has not yet been merged into `main`. Cloning and installing dependencies need internet access; the demo itself runs offline.
+
+**macOS / Linux**
 
 ```sh
-git clone https://github.com/jhuret1/pilon.git
+git clone --branch codex/background-loop https://github.com/jhuret1/pilon.git
 cd pilon
-pip install -e .
-pilon start --demo
+python3 -m venv .venv
+.venv/bin/python -m pip install -e .
+.venv/bin/python -m pilon start --demo
 ```
 
-Open [**localhost:8473/start**](http://127.0.0.1:8473/start). Explore a proposal, its evidence and the proposed model diff. The bundled demo uses **synthetic data**, needs **no API key** and makes **no model calls**.
+**Windows PowerShell**
 
-For your own requests, semantic Benchmark supports configurable **OpenRouter, OpenAI-compatible endpoints and local Ollama**. Preview a run before explicitly enabling inference.
+```powershell
+git clone --branch codex/background-loop https://github.com/jhuret1/pilon.git
+cd pilon
+py -3 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e .
+.\.venv\Scripts\python.exe -m pilon start --demo
+```
 
-[First-run guide →](docs/getting-started.md) · [Model setup →](docs/model-connectors.md)
+These commands use the virtual environment directly; no activation or PowerShell execution-policy change is needed. Already have this branch checked out? Start at the virtual-environment command in the folder containing `pyproject.toml`.
 
-**Shopify + Gorgias:** try `pilon connect demo`, then open `/commerce` in the local
-workspace. Import existing fields, values and conversations with the read-only
-connectors. [Commerce walkthrough and account setup →](docs/shopify-gorgias.md)
+1. Open [**127.0.0.1:8473/start**](http://127.0.0.1:8473/start) yourself and scroll to **Recent local runs**. Open the **completed** run.
+2. In **Benchmark**, choose **Opportunities**, open **toe box**, then **Source requests**. You should see customer wording behind the missing attribute, separate from the existing `Width` attribute.
+3. Close the detail panel and click **Open Extract →** above the Benchmark report to inspect product evidence. Return to Benchmark and click **View before / after →** to review the proposed model. The [short walkthrough](docs/getting-started.md#inspect-the-demo) explains what to look for.
+
+Keep the terminal running while you browse; press **Ctrl+C** to stop. The demo saves its work locally under `runtime/` and publishes nothing.
+
+[First-run guide and troubleshooting →](docs/getting-started.md) · [Use your own data later →](docs/getting-started.md#prepare-your-own-files)
 
 ## Three tools. Three separate decisions.
 
@@ -46,11 +65,7 @@ connectors. [Commerce walkthrough and account setup →](docs/shopify-gorgias.md
 2. **Extract — Check the product evidence.** Select proposals and supply product sources. Inspect exact quotations, proposed assignments, conflicts and unknowns.
 3. **Induct — Review the change.** Inspect the before/after model, evidence-linked assignments and blocked proposals.
 
-Benchmark stops at its review. You choose what moves to Extract. **Nothing is published automatically**; local publication is explicit, and connecting changes to your PIM or search index is a separate integration.
-
-![The actual Induct workspace: Pest Type gains Gnats, and a separate Pest control action attribute holds kill, repel and trap.](docs/assets/home-depot-induct.jpg)
-
-*Home Depot run · proposed changes in the Induct workspace · not published.*
+For your own data, the Benchmark command stops at its review. You choose what moves to Extract. The synthetic demo prepares all three stages so you can explore them. **Nothing is published automatically**; local publication is explicit, and connecting changes to your PIM or search index is a separate integration.
 
 ## A recorded run, with evidence to inspect
 
@@ -66,7 +81,10 @@ These counts replay **supplied agent reviews**, including a targeted second pass
 
 ## Build on it
 
+- [**Bring your own data**](docs/getting-started.md#prepare-your-own-files) — prepare a catalog model and requests, then preview a Benchmark before enabling inference.
+- [**Shopify + Gorgias**](docs/shopify-gorgias.md) — a separate offline commerce demo and read-only account connectors.
 - [**Python SDK**](docs/sdk.md) — typed evidence contracts, separately installed extensions and durable local extraction.
+- [**Optional Prefect integration**](docs/sdk.md#optional-integrations) — orchestration for developers after the local workflow; unnecessary for the quickstart.
 - [**Compatibility and dependencies**](docs/compatibility.md) — contract versions, optional integrations and upgrade checks.
 - [**Getting started**](docs/getting-started.md) — demo, input formats and your first run.
 - [**Model connectors**](docs/model-connectors.md) — providers, credentials, execution limits and resume.

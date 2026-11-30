@@ -1,6 +1,16 @@
 # Changelog
 
-## 0.4.0a1 — Unreleased
+## 0.4.0a2 — Release candidate, 2026-11-30
+
+- Fix local Prefect acceptance configuration: an unset API URL must not be replaced with an empty string, which broke event delivery even when a flow completed.
+- Verify two real Prefect flows, four persisted task runs, receipt of an emitted event, and a single durable extraction; fail release acceptance on logged errors as well as nonzero exits.
+- Use the loaded extractor's own specification in the Prefect example.
+- Add a fresh-install HTTP quickstart check outside the checkout, covering Benchmark, Extract, Induct and clean process shutdown without inference calls.
+- Simplify the first-run guide for Windows, macOS and Linux; add direct links from a completed Benchmark run to its evidence and before/after projection.
+- Validate wheel and source-archive contents, and prepare CI artifacts only after the package and orchestration checks pass. No PyPI publication is automated.
+- Fix fresh-checkout CI failures by using the runner's existing temporary directory for pytest, instead of assuming an untracked `runtime/` parent already exists.
+
+## 0.4.0a1 — SDK foundation, 2026-11-30
 
 - Add immutable Pydantic v2 SDK contracts, exact Unicode evidence validation and deterministic execution fingerprints.
 - Add explicit entry-point extension discovery, public protocols and an independently packaged offline extractor.

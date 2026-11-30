@@ -12,6 +12,7 @@ Only package installation accesses the network; all extraction fixtures are loca
 """
 
 import argparse
+import json
 import os
 from pathlib import Path
 import shutil
@@ -21,6 +22,7 @@ import tempfile
 import tomllib
 
 from check_wheel import ROOT, check_wheel, find_wheel
+from check_quickstart import check_quickstart
 
 
 SMOKE = r'''
@@ -97,6 +99,7 @@ print(f"Installed SDK {phase}: external plugin, grounded Unicode evidence, durab
 ORCHESTRATION = r'''
 import runpy
 from pilon.runtime import LocalRuntime
+from pilon.sdk import ExtractorSpec
 
 example = runpy.run_path("prefect_flow.py")
 task = example["extract_once"]
@@ -107,6 +110,7 @@ assert result.decision == "present" and result.value == "16-inch"
 
 class ForbiddenExtractor:
     calls = 0
+    spec = ExtractorSpec(name="demo_extractor", version="0.1.0")
     def extract(self, signal, fact):
         self.calls += 1
         raise AssertionError("Unexpected orchestration retry")
@@ -118,6 +122,7 @@ assert blocked.calls == 0
 
 class InterruptedExtractor:
     calls = 0
+    spec = ExtractorSpec(name="demo_extractor", version="0.1.0")
     def extract(self, signal, fact):
         self.calls += 1
         raise RuntimeError("Synthetic uncertain result")
@@ -165,6 +170,8 @@ def main() -> None:
                         help="Also execute the flow using a temporary local Prefect server")
     parser.add_argument("--previous-wheel", type=Path,
                         help="An actual earlier pilon-discovery wheel for legacy upgrade acceptance")
+    parser.add_argument("--report-dir", type=Path, default=ROOT / "runtime" / "release-check",
+                        help="Keep synthetic test reports and Prefect logs after temporary cleanup")
     args = parser.parse_args()
     project = tomllib.loads((ROOT / "pyproject.toml").read_text("utf-8"))["project"]
     wheel = find_wheel(args.wheel, project)
@@ -173,7 +180,7 @@ def main() -> None:
            if k.upper() not in {"PYTHONPATH", "PYTHONHOME", "VIRTUAL_ENV"}
            and not k.upper().startswith("PREFECT_")}
     env.update(PYTHONNOUSERSITE="1", PYTHONUTF8="1", PIP_DISABLE_PIP_VERSION_CHECK="1",
-               PREFECT_SERVER_ANALYTICS_ENABLED="false", PREFECT_API_URL="",
+               PREFECT_SERVER_ANALYTICS_ENABLED="false",
                PREFECT_SERVER_ALLOW_EPHEMERAL_MODE="false")
     with tempfile.TemporaryDirectory(prefix="pilon-installed-") as temporary:
         workspace = Path(temporary).resolve()
@@ -224,20 +231,32 @@ print("Actual previous-wheel upgrade: legacy tables unchanged and pre-migration 
                                  cwd=cwd, env=env, capture_output=True, text=True)
         assert missing.returncode != 0 and "pilon-discovery[cli]" in missing.stderr
         assert "Traceback" not in missing.stderr
+        quickstart = check_quickstart(python, cwd, env=env)
+        args.report_dir.mkdir(parents=True, exist_ok=True)
+        (args.report_dir / "quickstart-result.json").write_text(
+            json.dumps(quickstart, indent=2) + "\n", encoding="utf-8")
+        print("Installed HTTP quickstart: Benchmark, Extract and Induct verified; no inference calls.")
         if args.orchestration or args.prefect_flow:
             run([python, "-I", "-m", "pip", "install", f"{wheel}[orchestration]"], cwd=cwd, env=env)
             shutil.copyfile(ROOT / "examples" / "prefect_flow.py", cwd / "prefect_flow.py")
             run([python, "-I", "-c", ORCHESTRATION], cwd=cwd, env=env)
             if args.prefect_flow:
-                local_env = {**env, "PREFECT_SERVER_ALLOW_EPHEMERAL_MODE": "true",
-                             "PREFECT_SERVER_EPHEMERAL_STARTUP_TIMEOUT_SECONDS": "120"}
-                run([python, "-I", "-c", '''
-import runpy
-example = runpy.run_path("prefect_flow.py")
-result = example["demo"]("flow.sqlite")
-assert result["decision"] == "present" and result["value"] == "16-inch"
-print("Actual Prefect flow completed using a temporary local server.")
-'''], cwd=cwd, env=local_env, timeout=240)
+                # Exit code zero alone used to miss EventsWorker failures.
+                # Keep the evidence even when validation fails.
+                shutil.copyfile(ROOT / "scripts" / "check_prefect.py", cwd / "check_prefect.py")
+                args.report_dir.mkdir(parents=True, exist_ok=True)
+                for name in ("prefect.log", "prefect-result.json"):
+                    (args.report_dir / name).unlink(missing_ok=True)
+                try:
+                    run([python, "-I", str(cwd / "check_prefect.py"),
+                         "--example", str(cwd / "prefect_flow.py"),
+                         "--workdir", str(cwd / "prefect-check")], cwd=cwd, env=env, timeout=260)
+                finally:
+                    args.report_dir.mkdir(parents=True, exist_ok=True)
+                    for name in ("prefect.log", "prefect-result.json"):
+                        source = cwd / "prefect-check" / name
+                        if source.exists():
+                            shutil.copyfile(source, args.report_dir / name)
     print("Release wheel and separately installed extension verified outside the source checkout.")
 
 

@@ -5,7 +5,7 @@ The demo extractor is offline. PILON owns the durable cache in the shared DB.
 """
 from prefect import flow, task
 from pilon.runtime import LocalRuntime
-from pilon.sdk import ExtractorSpec, FactContract, Signal, load_plugin
+from pilon.sdk import FactContract, Signal, load_plugin
 
 
 @task(retries=0, persist_result=False, cache_policy=None)
@@ -15,9 +15,9 @@ def extract_once(db: str):
     fact = FactContract(key="laptop_size", definition="Labelled laptop size", category="bags",
                         values=("16-inch",), aliases=("Laptop size",))
     # UNKNOWN_OUTCOME propagates; uncertain calls require explicit reconciliation.
+    extractor = load_plugin("demo_extractor")()
     with LocalRuntime(db) as runtime:
-        return runtime.run(signal, fact, load_plugin("demo_extractor")(),
-                           spec=ExtractorSpec(name="demo_extractor", version="0.1.0"))
+        return runtime.run(signal, fact, extractor, spec=extractor.spec)
 
 
 @flow(retries=0, persist_result=False)

@@ -61,6 +61,23 @@ def make_report(model, bp, **overrides):
     return report
 
 
+def test_full_run_links_to_extract_and_induct_without_exposing_product_evidence():
+    report = dict(id='run /<>', status='completed', extractions=[{'private': 'catalog quote'}],
+                  projection={'private': 'projected value'})
+    page = Page(render_benchmark(report))
+    links = {a.get('href') for tag, a in page.tags if tag == 'a'}
+    assert '/extract/run%20%2F%3C%3E' in links
+    assert '/induct/run%20%2F%3C%3E' in links
+    assert 'catalog quote' not in json.dumps(page.data())
+    assert 'projected value' not in json.dumps(page.data())
+
+
+def test_benchmark_only_run_has_no_links_to_unfinished_workspaces():
+    page = Page(render_benchmark(dict(id='test', extractions=[], projection=None)))
+    assert not any(a.get('href', '').startswith(('/extract/', '/induct/'))
+                   for tag, a in page.tags if tag == 'a')
+
+
 @pytest.fixture
 def demo():
     model, records = inputs()

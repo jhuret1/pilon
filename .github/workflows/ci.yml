@@ -17,7 +17,9 @@ jobs:
       - run: python -m pip install -e ".[dev,net,web,cli]"
       - run: python -m ruff check src tests scripts examples
       - run: python scripts/check_release.py
-      - run: python -m pytest -q --basetemp runtime/pytest-ci
+      # runtime/ is intentionally untracked and absent in a clean checkout.
+      # pytest creates basetemp itself, but not a missing parent directory.
+      - run: python -m pytest -q --basetemp "${{ runner.temp }}/pilon-pytest"
       - run: pilon demo
       - run: pilon loop demo
       - run: pilon loop demo --new-source --html runtime/loop-new.html --output runtime/loop-new.json
@@ -25,11 +27,16 @@ jobs:
       - run: python -m compileall -q src examples scripts
       - run: python -m build --outdir runtime/release-dist
       - run: python scripts/check_wheel.py runtime/release-dist
-      - name: Install wheels and verify SDK outside the checkout
+      - name: Install wheels and verify SDK and HTTP quickstart outside the checkout
         run: python scripts/check_sdk_install.py runtime/release-dist
 
   orchestration:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,5 +44,32 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install ".[dev]"
       - run: python -m build --wheel --outdir runtime/release-dist
-      - name: Verify Prefect task body without starting an orchestration service
-        run: python scripts/check_sdk_install.py runtime/release-dist --orchestration
+      - name: Verify real Prefect flow and event delivery with a temporary local server
+        run: python scripts/check_sdk_install.py runtime/release-dist --prefect-flow
+      - name: Preserve orchestration reports and failure logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pilon-orchestration-${{ matrix.os }}-${{ github.sha }}
+          path: runtime/release-check/
+          if-no-files-found: warn
+
+  release-artifacts:
+    needs: [verify, orchestration]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install "build>=1.2,<2"
+      - run: python -m build --outdir runtime/release-dist
+      - run: python scripts/check_wheel.py runtime/release-dist
+      - name: Upload validated wheel and sdist (no PyPI publication)
+        uses: actions/upload-artifact@v4
+        with:
+          name: pilon-release-${{ github.sha }}
+          path: |
+            runtime/release-dist/*.whl
+            runtime/release-dist/*.tar.gz
+          if-no-files-found: error

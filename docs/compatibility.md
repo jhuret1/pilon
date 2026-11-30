@@ -2,7 +2,7 @@
 
 PILON 0.4 introduces SDK contracts **1.0** alongside the existing local workflow. It remains an alpha. Package version, contract version, conformity-suite version and SQLite schema version are separate; none silently upgrades the others.
 
-See the [recorded release validation](sdk-release-validation.md) for observed results and the remaining Prefect event-delivery limitation.
+See the [recorded release validation](sdk-release-validation.md) for observed results, the resolved Prefect event-delivery issue and testing limits.
 
 ## Controlled dependencies
 
@@ -39,7 +39,7 @@ Release checks cover:
 - the existing Benchmark, Extract, Induct and commerce regressions;
 - optional HTTP, CLI and web behavior with local fixtures.
 
-The CI matrix declares Python 3.11–3.13 on Linux, macOS and Windows. A separate Prefect job exercises its task body and retry configuration without starting a service. That check does not stand in for testing a production orchestration deployment.
+The CI matrix declares Python 3.11–3.13 on Linux, macOS and Windows. Separate Linux and Windows Prefect jobs start a temporary local server, execute two flows, check four persisted tasks and receipt of a real event, and verify that the extractor ran only once. Logged errors fail the check even if the flow exits successfully. This does not certify a production orchestration deployment.
 
 Build and inspect the release with:
 
@@ -49,6 +49,8 @@ python scripts/check_wheel.py runtime/release-dist
 python scripts/check_sdk_install.py runtime/release-dist
 ```
 
-The last command installs the wheel and independent extension in a clean environment and runs from outside the source checkout. Package downloads may use the network; the extraction fixtures make no inference calls. PyPI publication is a separate release action.
+The last command installs the wheel and independent extension in a clean environment and runs from outside the source checkout. It also starts the offline demo, verifies its Benchmark/Extract/Induct pages over local HTTP, and stops its server. Package downloads may use the network; the extraction fixtures make no inference calls. PyPI publication is a separate release action.
 
 For stronger release acceptance, add `--previous-wheel <previous-release.whl>` to verify a database created by the actual previous package, or `--prefect-flow` to run the real Prefect engine with an isolated temporary local service. These are separate from the fast task-body check. The service test disables Prefect analytics and does not use a cloud account or an inference provider.
+
+Reports remain in `runtime/release-check` (override with `--report-dir`), including Prefect logs on failure. See the [validation record](sdk-release-validation.md) for the versions and results actually tested locally.

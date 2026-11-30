@@ -113,22 +113,26 @@ Here `candidate`, `records` and `model` use the existing Extract formats; the ca
 ## Optional integrations
 
 ```sh
-pip install -e ".[net,web,cli,orchestration]"
+python -m pip install -e ".[orchestration]"
+python -m pip install ./examples/pilon-ext-demo
 python examples/prefect_flow.py
 ```
 
-The Prefect example uses the same local runtime and offline extension. Prefect retries are disabled: an uncertain call must be reconciled explicitly. Configure your own Prefect environment; the standalone example may start Prefect's local service. It needs no LLM credentials.
+The Prefect example uses the same local runtime and offline extension. Prefect retries are disabled: an uncertain call must be reconciled explicitly. It needs no LLM credentials. Prefect is optional and is not part of the first-run demo.
+
+For standalone local use, leave `PREFECT_API_URL` **unset**, rather than setting it to an empty string. Prefect can then start its local server. A configured server must have a real URL. The release checker uses an isolated configuration and verifies received events as well as completed flows; it does not change your Prefect profile. See [release acceptance](compatibility.md#upgrade-and-interruption-checks).
 
 `pilon.net` supplies optional bounded HTTP utilities. FastAPI and Typer/Rich provide runtime inspection; they do not replace the existing `pilon` command or workspace. See [compatibility and dependencies](compatibility.md) for installation boundaries and release checks.
 
 After the first extraction above, inspect its durable tasks:
 
 ```sh
+python -m pip install -e ".[cli]"
 pilon-inspect tasks --db runtime/sdk.sqlite
 pilon-inspect decisions --db runtime/sdk.sqlite
 ```
 
-For a local HTTP inspection endpoint:
+For a local HTTP inspection endpoint, install `python -m pip install -e ".[web]"`, then run:
 
 ```python
 import uvicorn

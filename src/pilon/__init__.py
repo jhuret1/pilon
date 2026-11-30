@@ -6,5 +6,5 @@ Presentation and networking adapters load their extra dependencies on use.
 """
 from .facets import Spec, explore
 
-__version__ = "0.4.0a1"
+__version__ = "0.4.0a2"
 __all__ = ["Spec", "explore"]

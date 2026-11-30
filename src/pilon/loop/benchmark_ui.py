@@ -2,7 +2,9 @@
 from collections import Counter
 from copy import deepcopy
 from importlib.resources import files
+from html import escape
 import json
+from urllib.parse import quote
 
 from .benchmark import _identifier
 from .recommendations import build_recommendations
@@ -92,6 +94,7 @@ def build_view(report, *, records=None, benchmark=None, display_translations=Non
 
 
 def render_benchmark(report, *, records=None, benchmark=None, display_translations=None):
+    report = _mapping(report)
     data = build_view(report, records=records, benchmark=benchmark, display_translations=display_translations)
     if data['model'].get('assessment_scope') == 'schema_only' and data['attributes'] == data['model'].get('facets'):
         # Thousands of observed value sets belong to the frozen model. Serialize
@@ -101,5 +104,14 @@ def render_benchmark(report, *, records=None, benchmark=None, display_translatio
     payload = json.dumps(data, ensure_ascii=False, allow_nan=False).replace('&', '\\u0026').replace('<', '\\u003c').replace('>', '\\u003e')
     assets = files('pilon').joinpath('loop', 'ui')
     html = assets.joinpath('benchmark.html').read_text(encoding='utf-8')
+    # Navigation only: product evidence stays in Extract and the projection in
+    # Induct. A benchmark-only run must not offer links to unfinished stages.
+    links = ''
+    if report.get('id') and report.get('extractions') and report.get('projection'):
+        run_id = escape(quote(str(report['id']), safe=''), quote=True)
+        links = (f'<nav class="continuation-links" aria-label="Related workspaces">'
+                 f'<a href="/extract/{run_id}">Open Extract &rarr;</a>'
+                 f'<a href="/induct/{run_id}">View before / after &rarr;</a></nav>')
+    html = html.replace('<!-- RELATED WORKSPACES -->', links)
     return html.replace('/* STYLES */', assets.joinpath('benchmark.css').read_text(encoding='utf-8')).replace(
         '/* APPLICATION */', assets.joinpath('benchmark.js').read_text(encoding='utf-8')).replace('/* DATA */', payload)
