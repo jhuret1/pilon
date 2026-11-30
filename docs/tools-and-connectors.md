@@ -14,7 +14,7 @@ Start with the [two-route guide](getting-started.md) or local **[/start](http://
 | Investigate product facts | **Extract**: labeled specifications, supplied annotations, lexical or supplied-vector routing | Product IDs and unchanged source text; adapters for richer extraction |
 | Review and retain a change | **Induct**: local projections, explicit publication/rollback and JSON/HTML exports | Review and any downstream PIM, search-index or storefront integration |
 
-The core uses Python 3.11+ and the standard library. A source name such as `support_chat` records provenance; it does not connect a support account.
+PILON uses Python 3.11+ and Pydantic v2 for its public SDK contracts. HTTP utilities, FastAPI, Typer/Rich and Prefect are optional extras; the existing local workflow remains available. A source name such as `support_chat` records provenance; it does not connect a support account. See the [SDK](sdk.md) and [dependency policy](compatibility.md).
 
 ## Benchmark: choose how requests are interpreted
 
@@ -54,6 +54,8 @@ Use model JSON and CSV/JSONL records. Repeat `--signals` to combine feeds where 
 Preserve `id`, `category`, `role`, `source` and original `text`; product records also need `product_id`. Customer demand expresses a need. Only catalog evidence can support a product assignment.
 
 ## Extract: select sources, then check claims
+
+New extensions can implement `pilon.sdk.Extractor`, register under `pilon.plugins`, and run through `LocalRuntime` for per-record persistence. `LegacyExtractorAdapter` connects their verified results to the existing Extract/Induct workflow. The [independent example package](../examples/pilon-ext-demo) and [conformity kit](sdk.md#verify-an-extension) need no model credentials.
 
 | Tool | Status | Tradeoff |
 | --- | --- | --- |

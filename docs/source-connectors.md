@@ -14,7 +14,7 @@ the new worker boundary; [Product plan](product-plan.md) defines acceptance gate
 | CRM/support feedback | Redacted customer question or explicit feature request, category and occurrence date; onsite reviews/forms use the same interface. | Preserve customer wording. Agent replies and copied transcripts are not separate demand events or authoritative product facts. |
 | PIM/merchant product data | SKU/variant identity, category, labeled properties and revision. | First source for product assignments and a complete SKU denominator. Demand volume never substitutes for product evidence. |
 | CMS/product pages | SKU-linked descriptions and labeled specifications, immutable page revision and URL/reference. | Add evidence absent from structured fields. Keep disagreements with the PIM visible; no implicit source-wins rule. |
-| Product documents | SKU-linked manuals/spec sheets, revision, page/section and upstream-extracted text. | Use text imports first. PDF parsing/OCR is an optional adapter, not part of the standard-library core. |
+| Product documents | SKU-linked manuals/spec sheets, revision, page/section and upstream-extracted text. | Use text imports first. PDF parsing/OCR is an optional adapter, not included in the base SDK. |
 | Product images | SKU-linked asset, content hash, revision and explicit extraction result. | Route as `asset_type: image`. Neither a filename nor caption alone proves a visual property; extraction requires an explicit adapter. |
 | External feedback | Separately identified competitor or third-party observations. | Context/hypotheses only; excluded from local demand and product assignments. |
 

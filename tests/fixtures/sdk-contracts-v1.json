@@ -1,0 +1,688 @@
+{
+  "CandidateFacet": {
+    "$defs": {
+      "Evidence": {
+        "additionalProperties": false,
+        "properties": {
+          "contract_version": {
+            "const": "1.0",
+            "default": "1.0",
+            "title": "Contract Version",
+            "type": "string"
+          },
+          "document_hash": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Document Hash",
+            "type": "string"
+          },
+          "end": {
+            "exclusiveMinimum": 0,
+            "title": "End",
+            "type": "integer"
+          },
+          "namespace": {
+            "default": "default",
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Namespace",
+            "type": "string"
+          },
+          "product_id": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Product Id"
+          },
+          "quote": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Quote",
+            "type": "string"
+          },
+          "record_id": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Record Id",
+            "type": "string"
+          },
+          "source": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Source",
+            "type": "string"
+          },
+          "start": {
+            "minimum": 0,
+            "title": "Start",
+            "type": "integer"
+          },
+          "variant_id": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Variant Id"
+          }
+        },
+        "required": [
+          "record_id",
+          "source",
+          "document_hash",
+          "quote",
+          "start",
+          "end"
+        ],
+        "title": "Evidence",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "category": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Category",
+        "type": "string"
+      },
+      "contract_version": {
+        "const": "1.0",
+        "default": "1.0",
+        "title": "Contract Version",
+        "type": "string"
+      },
+      "definition": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Definition",
+        "type": "string"
+      },
+      "demand_evidence": {
+        "default": [],
+        "items": {
+          "$ref": "#/$defs/Evidence"
+        },
+        "title": "Demand Evidence",
+        "type": "array"
+      },
+      "fact_key": {
+        "anyOf": [
+          {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Fact Key"
+      },
+      "gap_type": {
+        "enum": [
+          "attribute_gap",
+          "value_gap",
+          "coverage_gap",
+          "retrieval_gap",
+          "unresolved_intent"
+        ],
+        "title": "Gap Type",
+        "type": "string"
+      },
+      "key": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Key",
+        "type": "string"
+      },
+      "requested_values": {
+        "default": [],
+        "items": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "title": "Requested Values",
+        "type": "array"
+      }
+    },
+    "required": [
+      "key",
+      "category",
+      "definition",
+      "gap_type"
+    ],
+    "title": "CandidateFacet",
+    "type": "object"
+  },
+  "Evidence": {
+    "additionalProperties": false,
+    "properties": {
+      "contract_version": {
+        "const": "1.0",
+        "default": "1.0",
+        "title": "Contract Version",
+        "type": "string"
+      },
+      "document_hash": {
+        "pattern": "^[0-9a-f]{64}$",
+        "title": "Document Hash",
+        "type": "string"
+      },
+      "end": {
+        "exclusiveMinimum": 0,
+        "title": "End",
+        "type": "integer"
+      },
+      "namespace": {
+        "default": "default",
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Namespace",
+        "type": "string"
+      },
+      "product_id": {
+        "anyOf": [
+          {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Product Id"
+      },
+      "quote": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Quote",
+        "type": "string"
+      },
+      "record_id": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Record Id",
+        "type": "string"
+      },
+      "source": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Source",
+        "type": "string"
+      },
+      "start": {
+        "minimum": 0,
+        "title": "Start",
+        "type": "integer"
+      },
+      "variant_id": {
+        "anyOf": [
+          {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Variant Id"
+      }
+    },
+    "required": [
+      "record_id",
+      "source",
+      "document_hash",
+      "quote",
+      "start",
+      "end"
+    ],
+    "title": "Evidence",
+    "type": "object"
+  },
+  "ExecutionFingerprint": {
+    "additionalProperties": false,
+    "properties": {
+      "context_hash": {
+        "pattern": "^[0-9a-f]{64}$",
+        "title": "Context Hash",
+        "type": "string"
+      },
+      "contract_version": {
+        "const": "1.0",
+        "default": "1.0",
+        "title": "Contract Version",
+        "type": "string"
+      },
+      "extractor_spec_hash": {
+        "pattern": "^[0-9a-f]{64}$",
+        "title": "Extractor Spec Hash",
+        "type": "string"
+      },
+      "fact_contract_hash": {
+        "pattern": "^[0-9a-f]{64}$",
+        "title": "Fact Contract Hash",
+        "type": "string"
+      },
+      "normalization_rules_hash": {
+        "pattern": "^[0-9a-f]{64}$",
+        "title": "Normalization Rules Hash",
+        "type": "string"
+      },
+      "source_hash": {
+        "pattern": "^[0-9a-f]{64}$",
+        "title": "Source Hash",
+        "type": "string"
+      }
+    },
+    "required": [
+      "source_hash",
+      "context_hash",
+      "fact_contract_hash",
+      "extractor_spec_hash",
+      "normalization_rules_hash"
+    ],
+    "title": "ExecutionFingerprint",
+    "type": "object"
+  },
+  "ExtractionResult": {
+    "$defs": {
+      "Evidence": {
+        "additionalProperties": false,
+        "properties": {
+          "contract_version": {
+            "const": "1.0",
+            "default": "1.0",
+            "title": "Contract Version",
+            "type": "string"
+          },
+          "document_hash": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Document Hash",
+            "type": "string"
+          },
+          "end": {
+            "exclusiveMinimum": 0,
+            "title": "End",
+            "type": "integer"
+          },
+          "namespace": {
+            "default": "default",
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Namespace",
+            "type": "string"
+          },
+          "product_id": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Product Id"
+          },
+          "quote": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Quote",
+            "type": "string"
+          },
+          "record_id": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Record Id",
+            "type": "string"
+          },
+          "source": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Source",
+            "type": "string"
+          },
+          "start": {
+            "minimum": 0,
+            "title": "Start",
+            "type": "integer"
+          },
+          "variant_id": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Variant Id"
+          }
+        },
+        "required": [
+          "record_id",
+          "source",
+          "document_hash",
+          "quote",
+          "start",
+          "end"
+        ],
+        "title": "Evidence",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "contract_version": {
+        "const": "1.0",
+        "default": "1.0",
+        "title": "Contract Version",
+        "type": "string"
+      },
+      "decision": {
+        "default": "unknown",
+        "enum": [
+          "present",
+          "absent",
+          "unknown",
+          "conflict"
+        ],
+        "title": "Decision",
+        "type": "string"
+      },
+      "evidence": {
+        "default": [],
+        "items": {
+          "$ref": "#/$defs/Evidence"
+        },
+        "title": "Evidence",
+        "type": "array"
+      },
+      "fact_key": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Fact Key",
+        "type": "string"
+      },
+      "semantic_status": {
+        "const": "not_independently_verified",
+        "default": "not_independently_verified",
+        "title": "Semantic Status",
+        "type": "string"
+      },
+      "value": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "integer"
+          },
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Value"
+      }
+    },
+    "required": [
+      "fact_key"
+    ],
+    "title": "ExtractionResult",
+    "type": "object"
+  },
+  "ExtractorSpec": {
+    "additionalProperties": false,
+    "properties": {
+      "contract_version": {
+        "const": "1.0",
+        "default": "1.0",
+        "title": "Contract Version",
+        "type": "string"
+      },
+      "model": {
+        "default": "",
+        "title": "Model",
+        "type": "string"
+      },
+      "name": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Name",
+        "type": "string"
+      },
+      "parameters_json": {
+        "default": "{}",
+        "title": "Parameters Json",
+        "type": "string"
+      },
+      "prompt": {
+        "default": "",
+        "title": "Prompt",
+        "type": "string"
+      },
+      "version": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Version",
+        "type": "string"
+      }
+    },
+    "required": [
+      "name",
+      "version"
+    ],
+    "title": "ExtractorSpec",
+    "type": "object"
+  },
+  "FactContract": {
+    "additionalProperties": false,
+    "properties": {
+      "aliases": {
+        "default": [],
+        "items": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "title": "Aliases",
+        "type": "array"
+      },
+      "cardinality": {
+        "default": "single",
+        "enum": [
+          "single",
+          "multiple"
+        ],
+        "title": "Cardinality",
+        "type": "string"
+      },
+      "category": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Category",
+        "type": "string"
+      },
+      "contract_version": {
+        "const": "1.0",
+        "default": "1.0",
+        "title": "Contract Version",
+        "type": "string"
+      },
+      "definition": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Definition",
+        "type": "string"
+      },
+      "key": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Key",
+        "type": "string"
+      },
+      "values": {
+        "default": [],
+        "items": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "title": "Values",
+        "type": "array"
+      }
+    },
+    "required": [
+      "key",
+      "definition",
+      "category"
+    ],
+    "title": "FactContract",
+    "type": "object"
+  },
+  "Signal": {
+    "additionalProperties": false,
+    "properties": {
+      "category": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Category",
+        "type": "string"
+      },
+      "context": {
+        "default": "",
+        "title": "Context",
+        "type": "string"
+      },
+      "contract_version": {
+        "const": "1.0",
+        "default": "1.0",
+        "title": "Contract Version",
+        "type": "string"
+      },
+      "id": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Id",
+        "type": "string"
+      },
+      "namespace": {
+        "default": "default",
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Namespace",
+        "type": "string"
+      },
+      "product_id": {
+        "anyOf": [
+          {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Product Id"
+      },
+      "role": {
+        "enum": [
+          "demand",
+          "catalog",
+          "external"
+        ],
+        "title": "Role",
+        "type": "string"
+      },
+      "source": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "title": "Source",
+        "type": "string"
+      },
+      "text": {
+        "title": "Text",
+        "type": "string"
+      },
+      "variant_id": {
+        "anyOf": [
+          {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Variant Id"
+      }
+    },
+    "required": [
+      "id",
+      "source",
+      "category",
+      "role",
+      "text"
+    ],
+    "title": "Signal",
+    "type": "object"
+  }
+}

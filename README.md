@@ -66,6 +66,8 @@ These counts replay **supplied agent reviews**, including a targeted second pass
 
 ## Build on it
 
+- [**Python SDK**](docs/sdk.md) — typed evidence contracts, separately installed extensions and durable local extraction.
+- [**Compatibility and dependencies**](docs/compatibility.md) — contract versions, optional integrations and upgrade checks.
 - [**Getting started**](docs/getting-started.md) — demo, input formats and your first run.
 - [**Model connectors**](docs/model-connectors.md) — providers, credentials, execution limits and resume.
 - [**Tools and connectors**](docs/tools-and-connectors.md) — built-in capabilities, extension points and planned integrations.

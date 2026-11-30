@@ -1,6 +1,11 @@
-include LICENSE README.md CONTRIBUTING.md SECURITY.md
+include LICENSE README.md CONTRIBUTING.md SECURITY.md CHANGELOG.md
 recursive-include docs *.md *.html *.png *.jpg *.svg *.json
 recursive-include scripts *.py
 recursive-include configs *.json *.md
+include examples/prefect_flow.py examples/pilon-ext-demo/README.md examples/pilon-ext-demo/pyproject.toml
+recursive-include examples/pilon-ext-demo/src *.py
+prune examples/pilon-ext-demo/build
+prune examples/pilon-ext-demo/dist
+recursive-include tests/fixtures *.json
 recursive-include src/pilon/facets/example *.json *.jsonl
 include start-local.cmd
