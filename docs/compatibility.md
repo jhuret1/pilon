@@ -2,6 +2,8 @@
 
 PILON 0.4 introduces SDK contracts **1.0** alongside the existing local workflow. It remains an alpha. Package version, contract version, conformity-suite version and SQLite schema version are separate; none silently upgrades the others.
 
+See the [recorded release validation](sdk-release-validation.md) for observed results and the remaining Prefect event-delivery limitation.
+
 ## Controlled dependencies
 
 | Install from this checkout | Added capability |
