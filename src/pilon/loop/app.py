@@ -17,6 +17,9 @@ def create_app(queue, *, display_translations=None):
                 status='403 Forbidden'
             elif method not in ('GET','HEAD'):
                 status='405 Method Not Allowed'
+            elif path == '/commerce':
+                from ..commerce.ui import render_commerce
+                mime='text/html; charset=utf-8';body=render_commerce(queue).encode()
             elif path in ('/start','/connectors'):
                 from .onboarding import render_onboarding
                 mime='text/html; charset=utf-8';body=render_onboarding(queue.jobs(),focus='connectors' if path=='/connectors' else None).encode()

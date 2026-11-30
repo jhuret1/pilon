@@ -38,6 +38,9 @@ def main(argv=None):
     bench = sub.add_parser('benchmark', help='Compare customer requests to a data model')
     from .wands import configure as configure_benchmark, execute as execute_benchmark
     configure_benchmark(bench)
+    connect = sub.add_parser('connect', help='Read source accounts or run the offline commerce example')
+    from .commerce.commands import configure as configure_connections, execute as execute_connections
+    configure_connections(connect)
     argv = sys.argv[1:] if argv is None else argv
     args = parser.parse_args(argv or ["demo"])
     try:
@@ -58,6 +61,8 @@ def main(argv=None):
             serve(queue, args.port)
         elif args.command == "benchmark":
             execute_benchmark(args)
+        elif args.command == 'connect':
+            execute_connections(args)
         elif args.command == "loop":
             execute_loop(args)
         elif args.command == "serve":

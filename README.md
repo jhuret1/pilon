@@ -36,6 +36,10 @@ For your own requests, semantic Benchmark supports configurable **OpenRouter, Op
 
 [First-run guide →](docs/getting-started.md) · [Model setup →](docs/model-connectors.md)
 
+**Shopify + Gorgias:** try `pilon connect demo`, then open `/commerce` in the local
+workspace. Import existing fields, values and conversations with the read-only
+connectors. [Commerce walkthrough and account setup →](docs/shopify-gorgias.md)
+
 ## Three tools. Three separate decisions.
 
 1. **Benchmark — Find what the model covers.** Compare demand with the full supplied model and observed values. Reuse covered attributes and values; surface missing ones and requests that need clarification.

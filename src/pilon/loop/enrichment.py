@@ -77,9 +77,22 @@ def prepare_enrichment(queue, benchmark_job, candidate_keys, catalog_records, *,
             raise ValueError('New attribute already exists in the model')
         if candidate['gap_type'] == 'value_gap' and target not in facets:
             raise ValueError('Value extension must refer to an existing attribute')
+        target_owner = facets.get(target, {}).get('owner_type')
+        candidate_owner = candidate.get('owner_type')
+        # Schema ownership is authoritative even if a supplied proposal omits or
+        # overrides it. This pipeline creates parent-product assignments only.
+        if 'PRODUCTVARIANT' in (target_owner, candidate_owner):
+            raise ValueError('Product-only enrichment cannot target PRODUCTVARIANT fields; variant-aware extraction is required')
+        if target_owner and candidate_owner and target_owner != candidate_owner:
+            raise ValueError('Candidate owner_type conflicts with the target field')
+        owner_type = target_owner or candidate_owner
         item = grouped.setdefault(target, dict(key=target, label=facets.get(target,{}).get('label') or candidate['label'],
             definition=candidate.get('definition',''), aliases=[], gap_type=candidate['gap_type'],
             status='needs_extraction', source_candidate_keys=[], demand_records=[], demand_events=0))
+        if owner_type:
+            if item.get('owner_type') and item['owner_type'] != owner_type:
+                raise ValueError('Conflicting owner types for one target')
+            item['owner_type'] = owner_type
         if item['gap_type'] != candidate['gap_type']:
             raise ValueError('Conflicting proposal kinds for one target')
         item['aliases'] = sorted(set(item['aliases']) | set(candidate.get('aliases',[])) | {candidate['label']})

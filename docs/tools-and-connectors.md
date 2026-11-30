@@ -10,6 +10,7 @@ Start with the [two-route guide](getting-started.md) or local **[/start](http://
 | --- | --- | --- |
 | Interpret new customer requests | OpenRouter, OpenAI-compatible and local Ollama connections for **Benchmark** | Model configuration, endpoint access and any credentials |
 | Bring your catalog and demand | Model JSON; CSV/JSONL, stdin and Python records; WANDS and Home Depot importers | Exported data mapped to PILON's record format |
+| Read a Shopify category and Gorgias conversations | [Read-only API connectors](shopify-gorgias.md), bounded pagination, immutable snapshots and a local setup page | Authorized API credentials, a catalog query, a matching conversation view and a date window |
 | Investigate product facts | **Extract**: labeled specifications, supplied annotations, lexical or supplied-vector routing | Product IDs and unchanged source text; adapters for richer extraction |
 | Review and retain a change | **Induct**: local projections, explicit publication/rollback and JSON/HTML exports | Review and any downstream PIM, search-index or storefront integration |
 

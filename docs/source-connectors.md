@@ -1,8 +1,8 @@
 # Source connectors: requests in, product evidence out
 
-PILON currently imports CSV, JSONL, stdin and Python iterables. There are no
-built-in authenticated search, CRM, PIM or CMS provider connections in the verified
-`07b3f3f` baseline. Source names below identify export origins, not installed
+PILON imports CSV, JSONL, stdin and Python iterables, and now includes explicit
+read-only [Shopify + Gorgias adapters](shopify-gorgias.md) for bounded source
+snapshots. Other source names below identify export origins, not installed
 integrations. The [background-loop contract](background-loop-contract.md) defines
 the new worker boundary; [Product plan](product-plan.md) defines acceptance gates.
 

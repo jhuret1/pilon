@@ -245,6 +245,7 @@ def render_onboarding(jobs=(), *, focus=None):
 <pre><code>''' + _e(_MODEL) + '''</code></pre><p class="small">For your catalog, replace the <code>--model</code> path with your exported JSON model. Keep its original keys, values and category references.</p></details></section>
 <section class="step" id="demand-step" aria-labelledby="demand-title"><div class="step-head"><span class="step-number">02</span><div>
 <h2 id="demand-title">Add the questions customers ask</h2><p>Use a JSONL or CSV export of searches, support messages or feedback.</p></div></div>
+<p><a class="text-link" href="/commerce">Shopify + Gorgias: import your catalog and conversations →</a></p>
 <p class="small">Keep the original text and a stable record ID. Identify demand records with <code>role: demand</code>; retain source, dates and category context.</p>
 <details><summary>Start with four synthetic requests</summary><pre><code>''' + _e(_SIGNALS) + '''</code></pre>
 <p class="small">Replace the <code>--signals</code> path with your own export when ready. These files stay on disk; this page has no upload step.</p></details>

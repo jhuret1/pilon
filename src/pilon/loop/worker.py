@@ -8,7 +8,7 @@ from .enrichment import _selected_catalog
 from .store import fingerprint, LeaseLost
 from .. import __version__
 
-ENGINE_VERSION = "background-loop-v1"
+ENGINE_VERSION = "background-loop-v2-conversation-scope"
 
 
 def _inference_metrics(options):

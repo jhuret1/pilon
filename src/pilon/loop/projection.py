@@ -32,6 +32,9 @@ catalog role, category, source, product, asset type and exact Unicode offsets.
 Demand and external sources cannot assign catalog facts. A marker alone is never
 proof, and exact-source verification is not a claim of semantic entailment.
 Image evidence also requires ``extraction_method='extractor_callback'``.
+This projection stores parent-product assignments only. PRODUCTVARIANT targets,
+variant assignments and variant evidence are blocked even when callers bypass
+the enrichment handoff; existing variant data is preserved unchanged.
 
 Publication rebuilds the proposal from its embedded validation inputs. A local
 process lock serializes writers; snapshots and hash-addressed audit records are
@@ -151,6 +154,9 @@ def _citation_error(proof, product, source_index, demand_ids, category):
     row = records[0]
     if row.get("role") != "catalog":
         return "non_catalog_evidence"
+    if any(item.get('owner_type') == 'PRODUCTVARIANT' or 'variant_id' in item
+           for item in (row, proof)):
+        return "variant_evidence_in_product_projection"
     if row.get("product_id") != product or proof.get("product_id", product) != product:
         return "product_reference_mismatch"
     if row.get("category") != category:
@@ -227,6 +233,14 @@ def build_projection(model, candidates, extractions):
         if candidate.get("gap_type") == "unresolved_intent":
             block(key, "unresolved_intent", details=candidate)
             continue
+        target_indices = facets.get(key, [])
+        if candidate.get('gap_type') != 'filter_proposal':
+            target_indices = target_indices + facets.get(_name(candidate.get('fact_key')), [])
+        if (candidate.get('owner_type') == 'PRODUCTVARIANT'
+                or any(projected['facets'][index].get('owner_type') == 'PRODUCTVARIANT'
+                       for index in target_indices)):
+            block(key, "unsupported_variant_target", details=candidate)
+            continue
         extracts = extracts_by_key.get(key, [])
         if not extracts:
             block(key, "needs_extraction", details=candidate)
@@ -258,6 +272,9 @@ def build_projection(model, candidates, extractions):
                 block(key, "invalid_assignment", details=assignment)
                 continue
             product = assignment["product_id"]
+            if assignment.get('owner_type') == 'PRODUCTVARIANT' or 'variant_id' in assignment:
+                block(key, "unsupported_variant_assignment", product, assignment)
+                continue
             if whole_candidate_blocked or product in disallowed:
                 continue
             if ("value" not in assignment or assignment["value"] is None
@@ -311,9 +328,32 @@ def build_projection(model, candidates, extractions):
                 block(key, "no_evidence", details=dict(extraction_status=extraction.get("status")))
             continue
         values = _sorted_unique(value for _, value in accepted)
+        # Scope a new observed value only from the accepted product evidence.
+        # Merchant product types are explicit in Shopify sources, not inferred
+        # from customer questions or the analysis category label.
+        observed_value_scopes = {}
+        if base.get('source_system') == 'shopify':
+            for product, value in accepted:
+                if not isinstance(value, str):
+                    continue
+                refs = set()
+                for assignment in proposals[product]:
+                    for proof in assignment['evidence']:
+                        for row in source_index.get(proof['record_id'], []):
+                            scope = row.get('product_type')
+                            if scope in base.get('categories', []):
+                                refs.add(scope)
+                if refs:
+                    observed_value_scopes.setdefault(value, set()).update(refs)
+        observed_value_scopes = {value: sorted(refs) for value, refs in sorted(observed_value_scopes.items())}
         if key not in known:
             after = dict(key=key, label=candidate.get("label") or key,
                          definition=candidate.get("definition") or "", values=values)
+            if candidate.get('owner_type'):
+                after['owner_type'] = candidate['owner_type']
+            if observed_value_scopes:
+                after.update(value_scopes=observed_value_scopes,
+                             scopes=sorted({scope for refs in observed_value_scopes.values() for scope in refs}))
             projected.setdefault("facets", []).append(after)
             projected.setdefault("existing_facets", []).append(key)
             schema_changes.append(dict(op="add", key=key, before=None, after=_copy(after), status="proposed"))
@@ -325,6 +365,11 @@ def build_projection(model, candidates, extractions):
             additional = [value for value in values if _canonical(value) not in existing_values]
             if additional:
                 projected["facets"][index].setdefault("values", []).extend(additional)
+            if observed_value_scopes:
+                mapping = projected["facets"][index].setdefault('value_scopes', {})
+                for value, refs in observed_value_scopes.items():
+                    mapping[value] = sorted(set(mapping.get(value, [])) | set(refs))
+            if projected['facets'][index] != before:
                 schema_changes.append(dict(op="update", key=key, before=before,
                                            after=_copy(projected["facets"][index]), status="proposed"))
 

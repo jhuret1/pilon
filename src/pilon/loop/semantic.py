@@ -9,6 +9,16 @@ from .store import fingerprint
 ASSESSMENTS = {'represented', 'attribute_gap', 'value_gap', 'filter_proposal', 'unresolved'}
 
 
+def _source_hash(row):
+    payload = [row['id'], row['text'], row.get('query_class')]
+    # Preserve compatibility for old standalone queries. Conversational decisions
+    # must be invalidated when their reference-resolving context changes.
+    if 'conversation_context' in row or 'customer_spans' in row:
+        payload.append(dict(conversation_context=row.get('conversation_context'),
+                            customer_spans=row.get('customer_spans')))
+    return fingerprint(payload)
+
+
 def annotate_records(model, records, reviews):
     """Validate an entire review pass against a frozen model and exact source spans."""
     demands = {r['id']:r for r in records if r['role']=='demand'}
@@ -43,6 +53,14 @@ def annotate_records(model, records, reviews):
                 raise ValueError('Invalid semantic evidence offsets: ' + rid)
             if text[start:end] != criterion.get('quote'):
                 raise ValueError('Semantic evidence quote mismatch: ' + rid)
+            spans = demands[rid].get('customer_spans')
+            if spans is not None:
+                if not isinstance(spans, list) or not any(
+                        isinstance(span, dict) and type(span.get('start')) is int
+                        and type(span.get('end')) is int
+                        and 0 <= span['start'] <= start < end <= span['end'] <= len(text)
+                        for span in spans):
+                    raise ValueError('Conversation evidence must quote one customer message: ' + rid)
             key, value = criterion.get('fact_key'), criterion.get('matched_value')
             for field in ('fact_key', 'matched_value', 'value', 'proposed_key'):
                 if criterion.get(field) is not None and not isinstance(criterion[field], str):
@@ -77,7 +95,7 @@ def annotate_records(model, records, reviews):
         if row['role']=='demand':
             row['semantic_review'] = by_id[row['id']]
             row['reviewed_model_hash'] = model_hash
-            row['reviewed_source_hash'] = fingerprint([row['id'], row['text'], row.get('query_class')])
+            row['reviewed_source_hash'] = _source_hash(row)
     return out
 
 
@@ -87,7 +105,7 @@ def reviewed_benchmark(model, records):
     model_hash = fingerprint(model)
     if any(r.get('reviewed_model_hash') != model_hash for r in demands):
         raise ValueError('Semantic reviews do not match this model snapshot')
-    if any(r.get('reviewed_source_hash') != fingerprint([r['id'], r['text'], r.get('query_class')]) for r in demands):
+    if any(r.get('reviewed_source_hash') != _source_hash(r) for r in demands):
         raise ValueError('Semantic reviews do not match the unchanged source context')
     reviews = [r.get('semantic_review', {}) for r in demands]
     annotate_records(model, records, reviews)
