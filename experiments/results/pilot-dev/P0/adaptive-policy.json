@@ -1,0 +1,951 @@
+{
+  "version": 1,
+  "arm": "P0",
+  "policy": {
+    "version": 1,
+    "base_cap": 4096,
+    "expanded_cap": 12288,
+    "max_expanded_attempts": 1,
+    "expanded_post_timeout_s": 180,
+    "cache_mode": "warm",
+    "stages": [
+      "b1_single_pass",
+      "p0_semantic_review"
+    ],
+    "schema": "explicit equivalent types on new P0 enum nodes",
+    "eligibility": "Verified original paid failed receipt, complete input/output usage at exactly 4096, matching key and no halt. New receipts additionally require finish_reason=length. Older receipts did not retain finish_reason and are identified by their billing signature."
+  },
+  "implementation_sha256": "6a285eece5ceef573350346c535d70c72da393178e2c7e79e7f020e429dc0485",
+  "events": [
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "304561c667e3ba46b1ce2fa1efca2dcda9e91a1ad6aef56734c9d888b6d12417",
+      "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "2922eeb5fd71f802118e302bc63ea93c7ba78f47a2e38df6095608c3afc06de0",
+      "expanded_key": "e55faa97b6ae14dde219faf471c269b91c95a3fa3f5e4e2fa929d0a0c5b6c480",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 32,
+          "cache_key": "2922eeb5fd71f802118e302bc63ea93c7ba78f47a2e38df6095608c3afc06de0",
+          "state": "success",
+          "billed": "0.00040425",
+          "charge": 404250,
+          "reserve": 36096000,
+          "input_tokens": 1491,
+          "output_tokens": 301,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00040425",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "9af490147a50036450fde180edda0edbd7cf9c8e2cdcb981f1817ec59c98b5d9",
+      "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "c97700108968bbcbc563fe92e259dc597914e84613912074ae92005118b8a91d",
+      "expanded_key": "b3d9b20d1f4beda451ae7eb95d5e0caeaa4c6a96729658cdb27516e6aba2716e",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 33,
+          "cache_key": "c97700108968bbcbc563fe92e259dc597914e84613912074ae92005118b8a91d",
+          "state": "success",
+          "billed": "0.00031965",
+          "charge": 319650,
+          "reserve": 36096000,
+          "input_tokens": 1491,
+          "output_tokens": 160,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00031965",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "0c971429ca87c7595baf1e5d2c8556714af3e0aff66e029174c93d20b93ffd12",
+      "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "6b425704e5b947518a5162fc8f030344483f3f8522e1115b0eb0a35d1eb5428f",
+      "expanded_key": "dbae9c80c707d220b3a3fa22ed3b6d175c4e34d938b2f097b975375c7c6d5bce",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 34,
+          "cache_key": "6b425704e5b947518a5162fc8f030344483f3f8522e1115b0eb0a35d1eb5428f",
+          "state": "success",
+          "billed": "0.0003081",
+          "charge": 308100,
+          "reserve": 36096000,
+          "input_tokens": 1478,
+          "output_tokens": 144,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.0003081",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "a466d540f52195cd9521eb1661fa972dbf534514d2006dc9722dca3ea1cd0ede",
+      "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "ac5124d0b58f48ff4dffdba945ce151c12578d772cd69f73b1507911b8749613",
+      "expanded_key": "16c0b93ee26db76819b4e811556e0086c13e09dd7ba2562fbb364cef9050250b",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 35,
+          "cache_key": "ac5124d0b58f48ff4dffdba945ce151c12578d772cd69f73b1507911b8749613",
+          "state": "success",
+          "billed": "0.00034095",
+          "charge": 340950,
+          "reserve": 36096000,
+          "input_tokens": 1481,
+          "output_tokens": 198,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00034095",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "5acc40dd40369484a853c58f757f38281e9eef231f04de5842f556a1f50bc5b7",
+      "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "d3c2240b1ae8e8c35df5f73a14e42e1c48a8ab4b78cbf2057fb8c634c770f4cd",
+      "expanded_key": "764334de4ddf8dad94b46052c7f44d41e123744a572db5e13c59fb61a33e2f63",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 36,
+          "cache_key": "d3c2240b1ae8e8c35df5f73a14e42e1c48a8ab4b78cbf2057fb8c634c770f4cd",
+          "state": "success",
+          "billed": "0.0003339",
+          "charge": 333900,
+          "reserve": 36096000,
+          "input_tokens": 1494,
+          "output_tokens": 183,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.0003339",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "7ff42f9abc5d0c02059c104d7ed20f06bab77e25f5e03f2b2ac2085b6e5bc0af",
+      "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "29358dc7f70b3c1b2997de28ab0e61acff73b34f0d8be13304472c21014949f8",
+      "expanded_key": "07700f0daf07e366a0018cd84ecb62ebe0a743f15f5c913d90adccdcaf0273e1",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 37,
+          "cache_key": "29358dc7f70b3c1b2997de28ab0e61acff73b34f0d8be13304472c21014949f8",
+          "state": "success",
+          "billed": "0.00032715",
+          "charge": 327150,
+          "reserve": 36096000,
+          "input_tokens": 1485,
+          "output_tokens": 174,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00032715",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "df5277095f57c66226181111378bda03e4852ff56fcf9cbf0d39a6af8bf61733",
+      "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "47ebf2ad071ae0ec3ff661b8f6f805128e2ade6d38752fbafdb5f58b22bf3ede",
+      "expanded_key": "5d8a20231c963d797fc39c4df815a0d080dcf732ae3326b3ea60126bb07b9fca",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 38,
+          "cache_key": "47ebf2ad071ae0ec3ff661b8f6f805128e2ade6d38752fbafdb5f58b22bf3ede",
+          "state": "success",
+          "billed": "0.00031815",
+          "charge": 318150,
+          "reserve": 36096000,
+          "input_tokens": 1493,
+          "output_tokens": 157,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00031815",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "b67d9998ebd744a9f321006d1673b45c9737ddf0d81269be6cf47b7b407645e4",
+      "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "ec46a5bdbaf61498395c8a01ad029c20f70678bd30db04203869241e2127d554",
+      "expanded_key": "44c5733f5d1257b8801e5def2275ff7d39885f7f3926ae54386f3d30664350da",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 39,
+          "cache_key": "ec46a5bdbaf61498395c8a01ad029c20f70678bd30db04203869241e2127d554",
+          "state": "success",
+          "billed": "0.0003504",
+          "charge": 350400,
+          "reserve": 36096000,
+          "input_tokens": 1480,
+          "output_tokens": 214,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.0003504",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "d689ad41be7b47ac6c5019dd60c79e79a48fdbf98bd96e08bc6d42ae632fc4f8",
+      "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "4a18771ce6e5b0dc8ad78aa65e5ade2eacf720439b6aee4b512b8f713839e1a4",
+      "expanded_key": "cfd7f501e91c05bdb4d025aa15ebab3294f11f23102149eb6d537912ef95239b",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 40,
+          "cache_key": "4a18771ce6e5b0dc8ad78aa65e5ade2eacf720439b6aee4b512b8f713839e1a4",
+          "state": "success",
+          "billed": "0.00043275",
+          "charge": 432750,
+          "reserve": 36096000,
+          "input_tokens": 1493,
+          "output_tokens": 348,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00043275",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "70a0a1383dd827b23cb5eedab966b8f54eabddad56bc13e984ae7505835c8e38",
+      "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "86b4f123d249af8a9a7dab49bf21bf9ebe1c76a3bb66a69fb269a00763bcb002",
+      "expanded_key": "6b3310663cf1b61eaeef8b9916d72e833f3c689bc540941a8d9f01b77be22a3f",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 41,
+          "cache_key": "86b4f123d249af8a9a7dab49bf21bf9ebe1c76a3bb66a69fb269a00763bcb002",
+          "state": "success",
+          "billed": "0.00035235",
+          "charge": 352350,
+          "reserve": 36096000,
+          "input_tokens": 1481,
+          "output_tokens": 217,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00035235",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "cfa078ecfa1c54f2efd7179336d845f077cd3ecd73822115836249bfc453f983",
+      "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "05ddce68d0f52330cf6f8b36b1851420611e8de3b9adf8ae6293c71f6c09f597",
+      "expanded_key": "7c79b7deada86dcbf07d0df11c850c5b3af7bb0e2fc5213d2aaa6332d621a595",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 42,
+          "cache_key": "05ddce68d0f52330cf6f8b36b1851420611e8de3b9adf8ae6293c71f6c09f597",
+          "state": "success",
+          "billed": "0.0003318",
+          "charge": 331800,
+          "reserve": 36096000,
+          "input_tokens": 1448,
+          "output_tokens": 191,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.0003318",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "287a9cbb1b797809b09296fa1daced2ea3cf6a70099f7cfbb04b76ed1d5572bd",
+      "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "8f780b3ac74fd69fb4ff70e98701d5fca4e5490cadf9d0c1fc6b1de963fe3e11",
+      "expanded_key": "c76b30ebe6f5556a6e4996505987286ffeb08f512b1f0c9faf136cd954c56e49",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 43,
+          "cache_key": "8f780b3ac74fd69fb4ff70e98701d5fca4e5490cadf9d0c1fc6b1de963fe3e11",
+          "state": "success",
+          "billed": "0.0003156",
+          "charge": 315600,
+          "reserve": 36096000,
+          "input_tokens": 1444,
+          "output_tokens": 165,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.0003156",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "6ad134f0bdb7f4017487693cef0690c1ff4f7c6ccb6e2e5f56a9e24808391dff",
+      "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "10c88e1b5314f552272c3edc29f39f6a1164b283e42909c834bbd112f8c52de0",
+      "expanded_key": "2f363a8c03f6506e83ca2245185753ab2915e2ec95a52dddad37ebb6cf948e27",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 44,
+          "cache_key": "10c88e1b5314f552272c3edc29f39f6a1164b283e42909c834bbd112f8c52de0",
+          "state": "success",
+          "billed": "0.00031995",
+          "charge": 319950,
+          "reserve": 36096000,
+          "input_tokens": 1441,
+          "output_tokens": 173,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00031995",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "f1ca454de65d3450f34459c1fe00de50546bcd3ef29cfe7e4e14c7c3783a2d31",
+      "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "7c08f4460484204d0709c4ca71e5a2ce046ebc190e4b773f24d2755e0d728bb0",
+      "expanded_key": "b71b2580c9f137dbb83a06daa693be2b4f2dac3fd8932daee71b662fc9c57634",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 45,
+          "cache_key": "7c08f4460484204d0709c4ca71e5a2ce046ebc190e4b773f24d2755e0d728bb0",
+          "state": "success",
+          "billed": "0.0003093",
+          "charge": 309300,
+          "reserve": 36096000,
+          "input_tokens": 1438,
+          "output_tokens": 156,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.0003093",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "712f7a5c138e252d672b9047cc0c5a7cea28326f816780f8efb26194992a629d",
+      "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "4fc85c52cc8875f66c355343478f0b4c4ba17859605613bf82f34452ff4203f6",
+      "expanded_key": "64940ca453e3f89a770892a412951425aad701bb09695911cc87b41617caf13e",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 46,
+          "cache_key": "4fc85c52cc8875f66c355343478f0b4c4ba17859605613bf82f34452ff4203f6",
+          "state": "success",
+          "billed": "0.00031965",
+          "charge": 319650,
+          "reserve": 36096000,
+          "input_tokens": 1451,
+          "output_tokens": 170,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00031965",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "a0e99316d85e2c8cecb914afddb158afc498d633f55c29c539b1c7eb96439904",
+      "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "176787b8a064aef390d07d2311602de0e6db74b51c5b6d7a356f0cee95f4576b",
+      "expanded_key": "eb4fdeb55467989b4ce8c152df40d11d4a32842bc4148f0da204d8147e073d5f",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 47,
+          "cache_key": "176787b8a064aef390d07d2311602de0e6db74b51c5b6d7a356f0cee95f4576b",
+          "state": "success",
+          "billed": "0.00037785",
+          "charge": 377850,
+          "reserve": 36096000,
+          "input_tokens": 1443,
+          "output_tokens": 269,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00037785",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "a633b2e1fad76b3c0f38d82ef5a384ab11f010a6b8e89f6574e4a5fad50112b6",
+      "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "a2de8a280bb83d63b41f2676e450ae331e8a32164f5a4f3eefd47daba5a92826",
+      "expanded_key": "016feaa4fac5fafc0466aab8b3bf0223cfaae4ec9653f50f71003b1cf3914a84",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 48,
+          "cache_key": "a2de8a280bb83d63b41f2676e450ae331e8a32164f5a4f3eefd47daba5a92826",
+          "state": "success",
+          "billed": "0.00036",
+          "charge": 360000,
+          "reserve": 36096000,
+          "input_tokens": 1432,
+          "output_tokens": 242,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00036",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "5c56649c53dcdbcc5e678f9ba8c602a376df42688a2087f346d667a0b3cdeea1",
+      "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "e57e1d4ad7997b0d0e5f6afaf6fa31926372cbe7a0d26c4d9414ce62bb0eb032",
+      "expanded_key": "14f04f41573259a16777ff1ebb9baf9f782545cc3d063bc2ddc5733932072874",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 49,
+          "cache_key": "e57e1d4ad7997b0d0e5f6afaf6fa31926372cbe7a0d26c4d9414ce62bb0eb032",
+          "state": "success",
+          "billed": "0.00031215",
+          "charge": 312150,
+          "reserve": 36096000,
+          "input_tokens": 1433,
+          "output_tokens": 162,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00031215",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "069bb3a0f825b2928cfdf55228abad66781925a889b3e871a58e03c4ef995fdd",
+      "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "b03e6e82361bf96ade9bfab02a186c648d34a26693f0b13df80041092fa3b8c9",
+      "expanded_key": "c8d60d4a24a29b84ac22e6d03d50e5e4655892460842a7d7b89a563b677255de",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 50,
+          "cache_key": "b03e6e82361bf96ade9bfab02a186c648d34a26693f0b13df80041092fa3b8c9",
+          "state": "success",
+          "billed": "0.00031665",
+          "charge": 316650,
+          "reserve": 36096000,
+          "input_tokens": 1431,
+          "output_tokens": 170,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00031665",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "63fc0c6fc55bf1cb420e4f4ff655b00b9066b453eb524e7b32a3bd5fab434ef6",
+      "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "9d4dbb410c75fd62a36a1b52b5f307a63f0d7dae6634f8c844487a3575d00325",
+      "expanded_key": "23edc9b89425b75f08067b79e2507ca13a1cf6f346686a23421a677031451e77",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 51,
+          "cache_key": "9d4dbb410c75fd62a36a1b52b5f307a63f0d7dae6634f8c844487a3575d00325",
+          "state": "success",
+          "billed": "0.00038655",
+          "charge": 386550,
+          "reserve": 36096000,
+          "input_tokens": 1437,
+          "output_tokens": 285,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00038655",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "8d6a4494a90e7f67c9690dd7b5983b92352ae5c920869156eac34a9e7af928c5",
+      "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "35de471e7ea1658a41cc513085218d70e5b718b7d94a5340e57ab30340f3431e",
+      "expanded_key": "164044a643c71b9dfb3765cfcac1a6878c7b6851812c0a38a284652d4cd496fa",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 52,
+          "cache_key": "35de471e7ea1658a41cc513085218d70e5b718b7d94a5340e57ab30340f3431e",
+          "state": "success",
+          "billed": "0.000339",
+          "charge": 339000,
+          "reserve": 36096000,
+          "input_tokens": 1524,
+          "output_tokens": 184,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.000339",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "4f52efab1d5229a61f008f9ddcb7a9dc1510d7afb6ea73002f43f126512fd203",
+      "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "b338bd5efd1e773f5e2e0311cb114713a2724f947f1018c44824f57c40d124e6",
+      "expanded_key": "36b5f99eecad86379eb79b4e57d5124a00efa00969ff40db4fea45762bb8116c",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 53,
+          "cache_key": "b338bd5efd1e773f5e2e0311cb114713a2724f947f1018c44824f57c40d124e6",
+          "state": "success",
+          "billed": "0.00033045",
+          "charge": 330450,
+          "reserve": 36096000,
+          "input_tokens": 1543,
+          "output_tokens": 165,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00033045",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "5233c7be6b60775969ebf00465cfe2d76a9df8364d2c35db450f70b0ab3af0af",
+      "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "5720696a393595b70d7ba37718bf2faa0157d489defca48af3e99288fd68e004",
+      "expanded_key": "6df7590ce63808308f86cabc287259507c9dcf86d03782fd87f7f91d6ca47580",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 54,
+          "cache_key": "5720696a393595b70d7ba37718bf2faa0157d489defca48af3e99288fd68e004",
+          "state": "success",
+          "billed": "0.00034155",
+          "charge": 341550,
+          "reserve": 36096000,
+          "input_tokens": 1529,
+          "output_tokens": 187,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00034155",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "d78dacc5a420b67b132f8091281a9c265be5f6602418103115913579dc326e8f",
+      "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "871bd10f6bc3c9243fcbad77a19b8c0ccc8266ac935e168294d3d5ce2c922407",
+      "expanded_key": "ff58254a9c7b6c8bba5ee21f3f8fc36e837b9921fa9486d424742a520e184d15",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 55,
+          "cache_key": "871bd10f6bc3c9243fcbad77a19b8c0ccc8266ac935e168294d3d5ce2c922407",
+          "state": "success",
+          "billed": "0.00044895",
+          "charge": 448950,
+          "reserve": 36096000,
+          "input_tokens": 1549,
+          "output_tokens": 361,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00044895",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "ddeb17dde067953993ed96915bbf6f21a37dedb71bbbfaf6c12ab0e98138cf1f",
+      "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "20ff131b6d2778312f13c3f9c076037e11fe9ce0081ea85f3bf285e3fd6d7aa8",
+      "expanded_key": "b7d4f49040ca6919643db90b2f4a95d22279abd667619ba5957f3f755a94dfb9",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 56,
+          "cache_key": "20ff131b6d2778312f13c3f9c076037e11fe9ce0081ea85f3bf285e3fd6d7aa8",
+          "state": "success",
+          "billed": "0.0004179",
+          "charge": 417900,
+          "reserve": 36096000,
+          "input_tokens": 1554,
+          "output_tokens": 308,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.0004179",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "32462e82e24ca6eb94255458ffec743b1821179f5a71afeaa17a4b6c884f8959",
+      "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "a66cce51f13c211d17e6e42d106e3fccaf2f091b7ba9178c216fde1ed16373cf",
+      "expanded_key": "9912fdbd45dac3766462fd4418b995550d7d82bb4e8e1f8e4802a48e3cd6849a",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 57,
+          "cache_key": "a66cce51f13c211d17e6e42d106e3fccaf2f091b7ba9178c216fde1ed16373cf",
+          "state": "success",
+          "billed": "0.0003531",
+          "charge": 353100,
+          "reserve": 36096000,
+          "input_tokens": 1542,
+          "output_tokens": 203,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.0003531",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "79d8a57b91819166d1420a20aa0f152c44b4b170398a0e747937fadbe2e7a08c",
+      "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "360e820cca4b0cd082e8ee0183dd2903091c8b866c4d4fc5758ea660a96b9b06",
+      "expanded_key": "150e9ff65e9cac3b8618b3b158e58e38bef818048c37df4b3f237bdfb3d9543a",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 58,
+          "cache_key": "360e820cca4b0cd082e8ee0183dd2903091c8b866c4d4fc5758ea660a96b9b06",
+          "state": "success",
+          "billed": "0.00035115",
+          "charge": 351150,
+          "reserve": 36096000,
+          "input_tokens": 1553,
+          "output_tokens": 197,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00035115",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "08b64c33618f3e1336360c8d2bd5ca9d65661ed8a42e267f1baa76aacd10d866",
+      "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "d19439fdc9e1e00eeb365bda58c9acd01e4966943ae0c5159c9c7aa2c2c3e0c9",
+      "expanded_key": "64b8643ed7ae3b7f65fef327c8977f52bf90149597ee8e3efe23278a7e988a82",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 59,
+          "cache_key": "d19439fdc9e1e00eeb365bda58c9acd01e4966943ae0c5159c9c7aa2c2c3e0c9",
+          "state": "success",
+          "billed": "0.0003396",
+          "charge": 339600,
+          "reserve": 36096000,
+          "input_tokens": 1536,
+          "output_tokens": 182,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.0003396",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "67fa1744d6625c05e9b7004d5b9f5348c27274f0e871a21c151b92c72275fa80",
+      "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "cfc0c7ff8d799a125e242316a6372df702359bc3c00750c42daf339e3105c466",
+      "expanded_key": "7b6ebdd5a5a7c7843cb128aeaada64cf2488b461a890d4d03f859f835677eb83",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 60,
+          "cache_key": "cfc0c7ff8d799a125e242316a6372df702359bc3c00750c42daf339e3105c466",
+          "state": "success",
+          "billed": "0.00031725",
+          "charge": 317250,
+          "reserve": 36096000,
+          "input_tokens": 1527,
+          "output_tokens": 147,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00031725",
+      "historical_billed_usd": "0"
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "2312d129c9deb5e1d09cdf16d51c61caea1943c6ca924e19a67be00e7205c31d",
+      "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+      "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+      "base_key": "7a3dcee812c03c1d095c1e9114aa5b625167455ce932554c12b0fcd27a72e574",
+      "expanded_key": "b981583a6fd2f4eeedb7ecf05c879526b5c4153dc46a1f42b03197f62a1cf99c",
+      "selected_cap": 4096,
+      "status": "success",
+      "cache_hit": false,
+      "prior_receipt_id": null,
+      "expanded_receipt_id": null,
+      "receipts": [
+        {
+          "id": 61,
+          "cache_key": "7a3dcee812c03c1d095c1e9114aa5b625167455ce932554c12b0fcd27a72e574",
+          "state": "success",
+          "billed": "0.00048525",
+          "charge": 485250,
+          "reserve": 36096000,
+          "input_tokens": 1539,
+          "output_tokens": 424,
+          "reasoning_tokens": 0,
+          "finish": "other",
+          "cap": 4096,
+          "owned": true
+        }
+      ],
+      "incremental_billed_usd": "0.00048525",
+      "historical_billed_usd": "0"
+    }
+  ]
+}

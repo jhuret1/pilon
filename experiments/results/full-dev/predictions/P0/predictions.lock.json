@@ -1,0 +1,55 @@
+{
+  "corpus_sha256": "56c74ab9a339d853d7f868318e8e03358d9ddd2fc330871c1ff8e87f8ffd8bff",
+  "selection": {
+    "adaptive_sha256": "6a285eece5ceef573350346c535d70c72da393178e2c7e79e7f020e429dc0485",
+    "campaign_code_sha256": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+    "case_set_sha256": "3c669ddc07fc0addcbaff3643b769f716fd86fafa956cc74ae9a521f95b9fec1",
+    "corpus_sha256": "56c74ab9a339d853d7f868318e8e03358d9ddd2fc330871c1ff8e87f8ffd8bff",
+    "dev_report_path": "..\\report\\report.json",
+    "dev_report_phase": "pilot",
+    "dev_report_sha256": "9d131202cd9837f8fe3b7bc3e11aa3b73899a6e563f7da55c15c5975b5704a8c",
+    "full_study_sha256": "f8d370d559ca4fc983c080d73d75fea671f1b74842782d82bd5ceb594fc3bb65",
+    "max_output_tokens": 4096,
+    "model": "openai/gpt-4o-mini-2024-07-18",
+    "protocol_sha256": "ee7a3de2421968edee8f6129da72cb99d5b3cb14795b450256b8fdcbf95d1283",
+    "provider": "openai",
+    "reference_cases_sha256": "9e707c90cf89c13b7631bd302217e75d531a2f42c0ec682d6e45a23e7a126321",
+    "regime": "common",
+    "settings": {
+      "adaptive_sha256": "6a285eece5ceef573350346c535d70c72da393178e2c7e79e7f020e429dc0485",
+      "max_output_tokens": 4096,
+      "model": "openai/gpt-4o-mini-2024-07-18",
+      "provider": "openai",
+      "regime": "common",
+      "tier": "cheap",
+      "variant": "P0"
+    },
+    "settings_sha256": "0b8258db26728df5d63223aadfa999315cbf0a47d1e0cf3c0ce7f07ff041737e",
+    "split": "dev",
+    "tier": "cheap",
+    "variant": "P0",
+    "visible_sha256": {
+      "diy": {
+        "model.json": "1df8d3fb55045864dc835cd4290be0277746964cbd5c849f4383a83406ea3aa2",
+        "products.jsonl": "bb9d7961dd839b7365c6c1c9b2bd69fdb6521b864833482d94b5c8836ffb7ef6",
+        "requests.jsonl": "31f33de33c6a879d137de3a5ee04e2a97875f403a53359842b96cecb7fa99a7e"
+      },
+      "fashion": {
+        "model.json": "daf3659edbbcaddf7474afa39700fcbc31cc63b1d95ef512924d4a70ac4cbc0e",
+        "products.jsonl": "2fe16744d0bc65444029b6c899aa6d152f54d3d940a31fd3ad6dad6d76fbac44",
+        "requests.jsonl": "1a6a243a4782281f0c82ef48ed7ed66b540d9e418fce3693cad52b73cf103e63"
+      },
+      "maison": {
+        "model.json": "aecef5af61382e036ec0d1d669ae55312750e4fc6a3d2b114960e5a5e633d9be",
+        "products.jsonl": "4f1365fbe10c11c90f4392f34d2753c28a569463e5d47d5be6f8720e3366ec49",
+        "requests.jsonl": "b9171f2b20df0547edb5dcba633d437f64ef8623194b46bf0a9e915f6139e314"
+      }
+    }
+  },
+  "selection_sha256": "5c385bcf58b9e18e7c3a231153778c8dfc4cb94fa9d64672c9cbfd80fb73d33a",
+  "predictions_sha256": {
+    "diy": "dc8a2454b5b157eb122ecde0ba066d478024638a9579c74d2221dc7c3d5318a9",
+    "fashion": "c948c3650890ed6f356bc6a952503d266876fc7a3f9513dc766ccf2df329ced3",
+    "maison": "6d18d7e1a28a4fa06354dbf04a1ede5e947ce7779d6fb2e6dee2e7bf94ddb226"
+  }
+}

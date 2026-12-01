@@ -1,0 +1,1378 @@
+{
+  "domain": "diy",
+  "case_ids": [
+    "q-d90d7c8212ab1ec7",
+    "q-f9eddeb9d0440778",
+    "q-2ca96eb006d56f23",
+    "q-43ad62859f2bc0be",
+    "q-558410ad12712862",
+    "q-6d36403dd3fd88a3",
+    "q-2f03ffdd62f764c1",
+    "q-b7161f78916935b1",
+    "q-901542d1e5e80a0b",
+    "q-e8312ed1f9fca1ac"
+  ],
+  "prediction": {
+    "criteria": [
+      {
+        "key": "washable_sleeve",
+        "value": "single-use",
+        "kind": "covered",
+        "quote": "Sleeve washability: single-use",
+        "start": 66,
+        "end": 83,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-f9eddeb9d0440778"
+      },
+      {
+        "key": "washable_sleeve",
+        "value": "washable",
+        "kind": "covered",
+        "quote": "Sleeve washability: washable",
+        "start": 66,
+        "end": 83,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-f9eddeb9d0440778"
+      },
+      {
+        "key": "pile_height",
+        "value": "18 mm",
+        "kind": "covered",
+        "quote": "Nap length: 18 mm",
+        "start": 27,
+        "end": 83,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-f9eddeb9d0440778"
+      },
+      {
+        "key": "pile_height",
+        "value": "12 mm",
+        "kind": "covered",
+        "quote": "Nap length: 12 mm",
+        "start": 27,
+        "end": 83,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-f9eddeb9d0440778"
+      },
+      {
+        "key": "roller_width",
+        "value": "180 mm",
+        "kind": "covered",
+        "quote": "Roller cover to fit a 180 mm frame",
+        "start": 36,
+        "end": 66,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-43ad62859f2bc0be"
+      },
+      {
+        "key": "washable_sleeve",
+        "value": "single-use",
+        "kind": "missing_value",
+        "quote": "Do you sell roller sleeves meant to be discarded after the job?",
+        "start": 83,
+        "end": 116,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-43ad62859f2bc0be"
+      },
+      {
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "quote": "",
+        "start": 0,
+        "end": 0,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-43ad62859f2bc0be"
+      },
+      {
+        "key": "roller_width",
+        "value": "180 mm",
+        "kind": "covered",
+        "quote": "Sleeve width: 180 mm",
+        "start": 16,
+        "end": 43,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-6d36403dd3fd88a3"
+      },
+      {
+        "key": "roller_width",
+        "value": "180 mm",
+        "kind": "missing_value",
+        "quote": "Roller cover to fit a 180 mm frame",
+        "start": 0,
+        "end": 43,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-6d36403dd3fd88a3"
+      },
+      {
+        "key": "roller_width",
+        "value": "",
+        "kind": "derivable",
+        "quote": "Sleeve width: 180 mm",
+        "start": 16,
+        "end": 43,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-6d36403dd3fd88a3"
+      },
+      {
+        "key": "roller_width",
+        "value": "",
+        "kind": "unresolved",
+        "quote": "",
+        "start": 0,
+        "end": 43,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-6d36403dd3fd88a3"
+      },
+      {
+        "key": "roller_width",
+        "value": "230 mm",
+        "kind": "covered",
+        "quote": "230 mm wide roller sleeve",
+        "start": 36,
+        "end": 66,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-b7161f78916935b1"
+      },
+      {
+        "key": "washable_sleeve",
+        "value": "washable",
+        "kind": "missing_value",
+        "quote": "roller cover made of foam",
+        "start": 61,
+        "end": 83,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-b7161f78916935b1"
+      },
+      {
+        "key": "washable_sleeve",
+        "value": "single-use",
+        "kind": "missing_value",
+        "quote": "roller cover made of foam",
+        "start": 61,
+        "end": 83,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-b7161f78916935b1"
+      },
+      {
+        "key": "washable_sleeve",
+        "value": "foam",
+        "kind": "missing_value",
+        "quote": "roller cover made of foam",
+        "start": 61,
+        "end": 83,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-b7161f78916935b1"
+      },
+      {
+        "key": "nap_length",
+        "value": "18 mm",
+        "kind": "covered",
+        "quote": "Nap length: 18 mm",
+        "start": 36,
+        "end": 83,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-e8312ed1f9fca1ac"
+      },
+      {
+        "key": "washable_sleeve",
+        "value": "washable",
+        "kind": "covered",
+        "quote": "Sleeve washability: washable",
+        "start": 0,
+        "end": 83,
+        "family": "paint_roller_sleeves",
+        "request_id": "q-e8312ed1f9fca1ac"
+      },
+      {
+        "key": "blade_lock",
+        "value": "manual",
+        "kind": "covered",
+        "quote": "Blade locking action: manual",
+        "start": 73,
+        "end": 83,
+        "family": "pocket_tape_measures",
+        "request_id": "q-d90d7c8212ab1ec7"
+      },
+      {
+        "key": "blade_length",
+        "value": "5 m",
+        "kind": "covered",
+        "quote": "Maximum tape length: 5 m",
+        "start": 83,
+        "end": 103,
+        "family": "pocket_tape_measures",
+        "request_id": "q-d90d7c8212ab1ec7"
+      },
+      {
+        "key": "blade_scale",
+        "value": "metric and imperial",
+        "kind": "covered",
+        "quote": "Measurement markings: metric and imperial",
+        "start": 103,
+        "end": 132,
+        "family": "pocket_tape_measures",
+        "request_id": "q-d90d7c8212ab1ec7"
+      },
+      {
+        "key": "graduated_faces",
+        "value": "front and rear",
+        "kind": "covered",
+        "quote": "Faces bearing a measurement scale: front and rear",
+        "start": 132,
+        "end": 164,
+        "family": "pocket_tape_measures",
+        "request_id": "q-d90d7c8212ab1ec7"
+      },
+      {
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "quote": "",
+        "start": 0,
+        "end": 0,
+        "family": "pocket_tape_measures",
+        "request_id": "q-d90d7c8212ab1ec7"
+      },
+      {
+        "key": "graduated_faces",
+        "value": "front only",
+        "kind": "covered",
+        "quote": "Faces bearing a measurement scale: front only",
+        "start": 66,
+        "end": 83,
+        "family": "pocket_tape_measures",
+        "request_id": "q-2ca96eb006d56f23"
+      },
+      {
+        "key": "graduated_faces",
+        "value": "front and rear",
+        "kind": "covered",
+        "quote": "Faces bearing a measurement scale: front and rear",
+        "start": 66,
+        "end": 83,
+        "family": "pocket_tape_measures",
+        "request_id": "q-2ca96eb006d56f23"
+      },
+      {
+        "key": "graduated_faces",
+        "value": "front only",
+        "kind": "covered",
+        "quote": "Only the front of the blade has graduations.",
+        "start": 66,
+        "end": 83,
+        "family": "pocket_tape_measures",
+        "request_id": "q-2ca96eb006d56f23"
+      },
+      {
+        "key": "graduated_faces",
+        "value": "front and rear",
+        "kind": "covered",
+        "quote": "Both faces of the blade show measurement graduations.",
+        "start": 66,
+        "end": 83,
+        "family": "pocket_tape_measures",
+        "request_id": "q-2ca96eb006d56f23"
+      },
+      {
+        "key": "end_hook_type",
+        "value": "non-magnetic",
+        "kind": "covered",
+        "quote": "end hook without a magnet",
+        "start": 43,
+        "end": 66,
+        "family": "pocket_tape_measures",
+        "request_id": "q-558410ad12712862"
+      },
+      {
+        "key": "blade_lock",
+        "value": "manual",
+        "kind": "covered",
+        "quote": "manual slide lock",
+        "start": 78,
+        "end": 103,
+        "family": "pocket_tape_measures",
+        "request_id": "q-558410ad12712862"
+      },
+      {
+        "key": "blade_length",
+        "value": "3 m",
+        "kind": "covered",
+        "quote": "Maximum tape length: 3 m",
+        "start": 24,
+        "end": 43,
+        "family": "pocket_tape_measures",
+        "request_id": "q-2f03ffdd62f764c1"
+      },
+      {
+        "key": "blade_length",
+        "value": "3 metres",
+        "kind": "covered",
+        "quote": "The tape extends to 3 metres.",
+        "start": 24,
+        "end": 43,
+        "family": "pocket_tape_measures",
+        "request_id": "q-2f03ffdd62f764c1"
+      },
+      {
+        "key": "end_hook_type",
+        "value": "non-magnetic",
+        "kind": "missing_value",
+        "quote": "",
+        "start": 0,
+        "end": 0,
+        "family": "pocket_tape_measures",
+        "request_id": "q-2f03ffdd62f764c1"
+      },
+      {
+        "key": "blade_scale",
+        "value": "imperial only",
+        "kind": "covered",
+        "quote": "Measurement markings: imperial only",
+        "start": 43,
+        "end": 83,
+        "family": "pocket_tape_measures",
+        "request_id": "q-901542d1e5e80a0b"
+      },
+      {
+        "key": "blade_scale",
+        "value": "metric only",
+        "kind": "covered",
+        "quote": "Measurement markings: metric only",
+        "start": 43,
+        "end": 83,
+        "family": "pocket_tape_measures",
+        "request_id": "q-901542d1e5e80a0b"
+      },
+      {
+        "key": "blade_scale",
+        "value": "metric and imperial",
+        "kind": "covered",
+        "quote": "Measurement markings: metric and imperial",
+        "start": 43,
+        "end": 83,
+        "family": "pocket_tape_measures",
+        "request_id": "q-901542d1e5e80a0b"
+      },
+      {
+        "key": "graduated_faces",
+        "value": "front and rear",
+        "kind": "covered",
+        "quote": "Both faces of the blade show measurement graduations.",
+        "start": 43,
+        "end": 83,
+        "family": "pocket_tape_measures",
+        "request_id": "q-901542d1e5e80a0b"
+      },
+      {
+        "key": "graduated_faces",
+        "value": "front only",
+        "kind": "covered",
+        "quote": "Only the front of the blade has graduations.",
+        "start": 43,
+        "end": 83,
+        "family": "pocket_tape_measures",
+        "request_id": "q-901542d1e5e80a0b"
+      }
+    ],
+    "opportunities": [
+      {
+        "key": "washable_sleeve",
+        "kind": "missing_value",
+        "value": "single-use",
+        "family": "paint_roller_sleeves"
+      },
+      {
+        "key": "washable_sleeve",
+        "kind": "missing_value",
+        "value": "washable",
+        "family": "paint_roller_sleeves"
+      },
+      {
+        "key": "pile_height",
+        "kind": "missing_value",
+        "value": "18 mm",
+        "family": "paint_roller_sleeves"
+      },
+      {
+        "key": "pile_height",
+        "kind": "missing_value",
+        "value": "12 mm",
+        "family": "paint_roller_sleeves"
+      },
+      {
+        "key": "roller_width",
+        "kind": "missing_value",
+        "value": "180 mm",
+        "family": "paint_roller_sleeves"
+      },
+      {
+        "key": "roller_width",
+        "kind": "derivable",
+        "value": "",
+        "family": "paint_roller_sleeves"
+      },
+      {
+        "key": "washable_sleeve",
+        "kind": "missing_value",
+        "value": "foam",
+        "family": "paint_roller_sleeves"
+      },
+      {
+        "key": "nap_length",
+        "kind": "missing_value",
+        "value": "18 mm",
+        "family": "paint_roller_sleeves"
+      },
+      {
+        "key": "hook_type",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "pocket_tape_measures"
+      },
+      {
+        "key": "hook_type",
+        "kind": "missing_value",
+        "value": "magnetic",
+        "family": "pocket_tape_measures"
+      },
+      {
+        "key": "graduated_faces",
+        "kind": "missing_value",
+        "value": "blank",
+        "family": "pocket_tape_measures"
+      },
+      {
+        "key": "blade_length",
+        "kind": "missing_value",
+        "value": "3 m",
+        "family": "pocket_tape_measures"
+      },
+      {
+        "key": "end_hook_type",
+        "kind": "missing_value",
+        "value": "non-magnetic",
+        "family": "pocket_tape_measures"
+      },
+      {
+        "key": "blade_lock",
+        "kind": "missing_value",
+        "value": "manual",
+        "family": "pocket_tape_measures"
+      },
+      {
+        "key": "blade_scale",
+        "kind": "missing_value",
+        "value": "metric and imperial",
+        "family": "pocket_tape_measures"
+      },
+      {
+        "key": "graduated_faces",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "pocket_tape_measures"
+      },
+      {
+        "key": "blade_length",
+        "kind": "derivable",
+        "value": "",
+        "family": "pocket_tape_measures"
+      }
+    ],
+    "assignments": [
+      {
+        "key": "blade_length",
+        "value": "3 m",
+        "product_id": "fa9f33f8c54b72be",
+        "record_id": "doc-fa9f33f8c54b72be",
+        "quote": "Maximum tape length: 3 m",
+        "start": 24,
+        "end": 43,
+        "family": "pocket_tape_measures"
+      },
+      {
+        "key": "blade_length",
+        "value": "3 m",
+        "product_id": "5b24aed075c18a08",
+        "record_id": "doc-5b24aed075c18a08",
+        "quote": "The tape extends to 3 metres.",
+        "start": 24,
+        "end": 43,
+        "family": "pocket_tape_measures"
+      },
+      {
+        "key": "blade_length",
+        "value": "3 metres",
+        "product_id": "e6f1067a2d3ad5b6",
+        "record_id": "supplier-e6f1067a2d3ad5b6",
+        "quote": "The tape extends to 3 metres.",
+        "start": 24,
+        "end": 43,
+        "family": "pocket_tape_measures"
+      },
+      {
+        "key": "blade_length",
+        "value": "3 metres",
+        "product_id": "68dca248fe53e913",
+        "record_id": "supplier-68dca248fe53e913",
+        "quote": "The tape extends to 3 metres.",
+        "start": 24,
+        "end": 43,
+        "family": "pocket_tape_measures"
+      }
+    ],
+    "errors": []
+  },
+  "replies": [
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "61d1a6ce2bc267c5575a1ea7c2c9efccfc9c59f09e6a18435ef8fb127d8f8c29",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 83,
+            "key": "washable_sleeve",
+            "kind": "covered",
+            "quote": "Sleeve washability: single-use",
+            "start": 66,
+            "value": "single-use"
+          },
+          {
+            "end": 83,
+            "key": "washable_sleeve",
+            "kind": "covered",
+            "quote": "Sleeve washability: washable",
+            "start": 66,
+            "value": "washable"
+          },
+          {
+            "end": 83,
+            "key": "pile_height",
+            "kind": "covered",
+            "quote": "Nap length: 18 mm",
+            "start": 27,
+            "value": "18 mm"
+          },
+          {
+            "end": 83,
+            "key": "pile_height",
+            "kind": "covered",
+            "quote": "Nap length: 12 mm",
+            "start": 27,
+            "value": "12 mm"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "washable_sleeve",
+            "kind": "missing_value",
+            "value": "single-use"
+          },
+          {
+            "key": "washable_sleeve",
+            "kind": "missing_value",
+            "value": "washable"
+          },
+          {
+            "key": "pile_height",
+            "kind": "missing_value",
+            "value": "18 mm"
+          },
+          {
+            "key": "pile_height",
+            "kind": "missing_value",
+            "value": "12 mm"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "b2404cf21a4b1e33e61281c1a2dc7b681351b2bfb7280be71d133a1458621471",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "roller_width",
+            "kind": "covered",
+            "quote": "Roller cover to fit a 180 mm frame",
+            "start": 36,
+            "value": "180 mm"
+          },
+          {
+            "end": 116,
+            "key": "washable_sleeve",
+            "kind": "missing_value",
+            "quote": "Do you sell roller sleeves meant to be discarded after the job?",
+            "start": 83,
+            "value": "single-use"
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "washable_sleeve",
+            "kind": "missing_value",
+            "value": "single-use"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "77d1103b6b5ef3835b8e40acc1e78e66c01c2399287dba5e502a2539c60f7bb6",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 43,
+            "key": "roller_width",
+            "kind": "covered",
+            "quote": "Sleeve width: 180 mm",
+            "start": 16,
+            "value": "180 mm"
+          },
+          {
+            "end": 43,
+            "key": "roller_width",
+            "kind": "missing_value",
+            "quote": "Roller cover to fit a 180 mm frame",
+            "start": 0,
+            "value": "180 mm"
+          },
+          {
+            "end": 43,
+            "key": "roller_width",
+            "kind": "derivable",
+            "quote": "Sleeve width: 180 mm",
+            "start": 16,
+            "value": ""
+          },
+          {
+            "end": 43,
+            "key": "roller_width",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "roller_width",
+            "kind": "missing_value",
+            "value": "180 mm"
+          },
+          {
+            "key": "roller_width",
+            "kind": "derivable",
+            "value": ""
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "0a6a417f09487a9a23d6c402ce78bbbdd19eb7cc900b85c2d69a0828802fab79",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "roller_width",
+            "kind": "covered",
+            "quote": "230 mm wide roller sleeve",
+            "start": 36,
+            "value": "230 mm"
+          },
+          {
+            "end": 83,
+            "key": "washable_sleeve",
+            "kind": "missing_value",
+            "quote": "roller cover made of foam",
+            "start": 61,
+            "value": "washable"
+          },
+          {
+            "end": 83,
+            "key": "washable_sleeve",
+            "kind": "missing_value",
+            "quote": "roller cover made of foam",
+            "start": 61,
+            "value": "single-use"
+          },
+          {
+            "end": 83,
+            "key": "washable_sleeve",
+            "kind": "missing_value",
+            "quote": "roller cover made of foam",
+            "start": 61,
+            "value": "foam"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "washable_sleeve",
+            "kind": "missing_value",
+            "value": "washable"
+          },
+          {
+            "key": "washable_sleeve",
+            "kind": "missing_value",
+            "value": "single-use"
+          },
+          {
+            "key": "washable_sleeve",
+            "kind": "missing_value",
+            "value": "foam"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "bb3aa7cbdaee9c58f8597b67027c2eeaf80739748ad4fee46021b7ab8d5e2cbb",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 83,
+            "key": "nap_length",
+            "kind": "covered",
+            "quote": "Nap length: 18 mm",
+            "start": 36,
+            "value": "18 mm"
+          },
+          {
+            "end": 83,
+            "key": "washable_sleeve",
+            "kind": "covered",
+            "quote": "Sleeve washability: washable",
+            "start": 0,
+            "value": "washable"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "nap_length",
+            "kind": "missing_value",
+            "value": "18 mm"
+          },
+          {
+            "key": "washable_sleeve",
+            "kind": "missing_value",
+            "value": "washable"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "c15c0815e94465de55f91b339f51dcee83bb9a3ad5a09b6489a699e8d4fc3a6b",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 83,
+            "key": "blade_lock",
+            "kind": "covered",
+            "quote": "Blade locking action: manual",
+            "start": 73,
+            "value": "manual"
+          },
+          {
+            "end": 103,
+            "key": "blade_length",
+            "kind": "covered",
+            "quote": "Maximum tape length: 5 m",
+            "start": 83,
+            "value": "5 m"
+          },
+          {
+            "end": 132,
+            "key": "blade_scale",
+            "kind": "covered",
+            "quote": "Measurement markings: metric and imperial",
+            "start": 103,
+            "value": "metric and imperial"
+          },
+          {
+            "end": 164,
+            "key": "graduated_faces",
+            "kind": "covered",
+            "quote": "Faces bearing a measurement scale: front and rear",
+            "start": 132,
+            "value": "front and rear"
+          },
+          {
+            "end": 83,
+            "key": "blade_lock",
+            "kind": "covered",
+            "quote": "Blade locking action: manual",
+            "start": 73,
+            "value": "manual"
+          },
+          {
+            "end": 103,
+            "key": "blade_length",
+            "kind": "covered",
+            "quote": "Maximum tape length: 5 m",
+            "start": 83,
+            "value": "5 m"
+          },
+          {
+            "end": 132,
+            "key": "blade_scale",
+            "kind": "covered",
+            "quote": "Measurement markings: metric and imperial",
+            "start": 103,
+            "value": "metric and imperial"
+          },
+          {
+            "end": 164,
+            "key": "graduated_faces",
+            "kind": "covered",
+            "quote": "Faces bearing a measurement scale: front and rear",
+            "start": 132,
+            "value": "front and rear"
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "hook_type",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "hook_type",
+            "kind": "missing_value",
+            "value": "magnetic"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "f104668c479508f95fa0f4676824a51b2cad94f8ef952ef5a224a68114b6e417",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 83,
+            "key": "graduated_faces",
+            "kind": "covered",
+            "quote": "Faces bearing a measurement scale: front only",
+            "start": 66,
+            "value": "front only"
+          },
+          {
+            "end": 83,
+            "key": "graduated_faces",
+            "kind": "covered",
+            "quote": "Faces bearing a measurement scale: front and rear",
+            "start": 66,
+            "value": "front and rear"
+          },
+          {
+            "end": 83,
+            "key": "graduated_faces",
+            "kind": "covered",
+            "quote": "Only the front of the blade has graduations.",
+            "start": 66,
+            "value": "front only"
+          },
+          {
+            "end": 83,
+            "key": "graduated_faces",
+            "kind": "covered",
+            "quote": "Both faces of the blade show measurement graduations.",
+            "start": 66,
+            "value": "front and rear"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "graduated_faces",
+            "kind": "missing_value",
+            "value": "blank"
+          },
+          {
+            "key": "blade_length",
+            "kind": "missing_value",
+            "value": "3 m"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "c1f4d0545dd0ca7a17e8824cf61ae6d4a19ef4ab867b66317f985c527a87cd4d",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "end_hook_type",
+            "kind": "covered",
+            "quote": "end hook without a magnet",
+            "start": 43,
+            "value": "non-magnetic"
+          },
+          {
+            "end": 103,
+            "key": "blade_lock",
+            "kind": "covered",
+            "quote": "manual slide lock",
+            "start": 78,
+            "value": "manual"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "end_hook_type",
+            "kind": "missing_value",
+            "value": "non-magnetic"
+          },
+          {
+            "key": "blade_lock",
+            "kind": "missing_value",
+            "value": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "ad5febfb1718cf9de461f2e9f93cb4ae1d0eecb679e6c84ace4cfa66af988ea9",
+      "response": {
+        "assignments": [
+          {
+            "end": 43,
+            "key": "blade_length",
+            "product_id": "fa9f33f8c54b72be",
+            "quote": "Maximum tape length: 3 m",
+            "record_id": "doc-fa9f33f8c54b72be",
+            "start": 24,
+            "value": "3 m"
+          },
+          {
+            "end": 43,
+            "key": "blade_length",
+            "product_id": "5b24aed075c18a08",
+            "quote": "The tape extends to 3 metres.",
+            "record_id": "doc-5b24aed075c18a08",
+            "start": 24,
+            "value": "3 m"
+          },
+          {
+            "end": 43,
+            "key": "blade_length",
+            "product_id": "e6f1067a2d3ad5b6",
+            "quote": "The tape extends to 3 metres.",
+            "record_id": "supplier-e6f1067a2d3ad5b6",
+            "start": 24,
+            "value": "3 metres"
+          },
+          {
+            "end": 43,
+            "key": "blade_length",
+            "product_id": "68dca248fe53e913",
+            "quote": "The tape extends to 3 metres.",
+            "record_id": "supplier-68dca248fe53e913",
+            "start": 24,
+            "value": "3 metres"
+          }
+        ],
+        "criteria": [
+          {
+            "end": 43,
+            "key": "blade_length",
+            "kind": "covered",
+            "quote": "Maximum tape length: 3 m",
+            "start": 24,
+            "value": "3 m"
+          },
+          {
+            "end": 43,
+            "key": "blade_length",
+            "kind": "covered",
+            "quote": "The tape extends to 3 metres.",
+            "start": 24,
+            "value": "3 metres"
+          },
+          {
+            "end": 43,
+            "key": "blade_length",
+            "kind": "covered",
+            "quote": "The tape extends to 3 metres.",
+            "start": 24,
+            "value": "3 metres"
+          },
+          {
+            "end": 43,
+            "key": "blade_length",
+            "kind": "covered",
+            "quote": "The tape extends to 3 metres.",
+            "start": 24,
+            "value": "3 metres"
+          },
+          {
+            "end": 0,
+            "key": "end_hook_type",
+            "kind": "missing_value",
+            "quote": "",
+            "start": 0,
+            "value": "non-magnetic"
+          },
+          {
+            "end": 0,
+            "key": "end_hook_type",
+            "kind": "missing_value",
+            "quote": "",
+            "start": 0,
+            "value": "non-magnetic"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "end_hook_type",
+            "kind": "missing_value",
+            "value": "non-magnetic"
+          },
+          {
+            "key": "end_hook_type",
+            "kind": "missing_value",
+            "value": "non-magnetic"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "42f599f446f34c2c2711e308a93cb911871f9584c4f8e7aa09ac0ecdb1f543f7",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 83,
+            "key": "blade_scale",
+            "kind": "covered",
+            "quote": "Measurement markings: imperial only",
+            "start": 43,
+            "value": "imperial only"
+          },
+          {
+            "end": 83,
+            "key": "blade_scale",
+            "kind": "covered",
+            "quote": "Measurement markings: metric only",
+            "start": 43,
+            "value": "metric only"
+          },
+          {
+            "end": 83,
+            "key": "blade_scale",
+            "kind": "covered",
+            "quote": "Measurement markings: metric and imperial",
+            "start": 43,
+            "value": "metric and imperial"
+          },
+          {
+            "end": 83,
+            "key": "graduated_faces",
+            "kind": "covered",
+            "quote": "Both faces of the blade show measurement graduations.",
+            "start": 43,
+            "value": "front and rear"
+          },
+          {
+            "end": 83,
+            "key": "graduated_faces",
+            "kind": "covered",
+            "quote": "Only the front of the blade has graduations.",
+            "start": 43,
+            "value": "front only"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "blade_scale",
+            "kind": "missing_value",
+            "value": "metric and imperial"
+          },
+          {
+            "key": "graduated_faces",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "blade_length",
+            "kind": "derivable",
+            "value": ""
+          }
+        ]
+      }
+    }
+  ],
+  "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+  "stats": {
+    "wall_seconds": 15.683231700211763,
+    "cpu_seconds": 0.625,
+    "memory_peak_bytes": 1390049,
+    "memory_measurement": "tracemalloc peak Python allocations"
+  },
+  "billing": {
+    "billed_usd": 0.00136125,
+    "known_billed_usd": 0.00136125,
+    "unknown_cost_calls": 0,
+    "receipts": [
+      {
+        "id": 9,
+        "cache_key": "24e6e2d53fa98782866f9cc1af9945f48c26328eda126013e976d9494c6a272b",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156518.0843034,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 12288,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156518.0868711,
+        "retry_of": null,
+        "reserve": 44288000,
+        "billed": "0.0003579",
+        "input_tokens": 3826,
+        "output_tokens": 104,
+        "reasoning_tokens": 0,
+        "elapsed": 2.3298515998758376,
+        "error": null,
+        "reserve_usd": 0.044288
+      },
+      {
+        "id": 10,
+        "cache_key": "73a347f66eb96a2eee49f8e893f13893ce6705cedbbb8591e8cc0c481832524b",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156520.6528997,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156520.6548994,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00057465",
+        "input_tokens": 3835,
+        "output_tokens": 463,
+        "reasoning_tokens": 0,
+        "elapsed": 8.057271899655461,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 11,
+        "cache_key": "1f5ccf758472d1178c003228d480d06ada7c8b039db8be1ede647fefbae706d6",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156528.9799433,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156528.9815273,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0004287",
+        "input_tokens": 3822,
+        "output_tokens": 223,
+        "reasoning_tokens": 0,
+        "elapsed": 4.2854991001077,
+        "error": null,
+        "reserve_usd": 0.036096
+      }
+    ],
+    "cache_hits": [
+      {
+        "stage": "b1_single_pass",
+        "cache_key": "2b3d4abd0f2938401c515c933b0b981a387327976f514b737f385f079b0c24d4"
+      },
+      {
+        "stage": "b1_single_pass",
+        "cache_key": "e8b8946c9f67c0b3a4bb2672055ea3fe69683c399936c2ae02ef47cda3178762"
+      },
+      {
+        "stage": "b1_single_pass",
+        "cache_key": "8ba5b58a8b3864d7a73732f23c57fd968121ca21b2c49db181e4f0b6fbce5ea2"
+      },
+      {
+        "stage": "b1_single_pass",
+        "cache_key": "36936481ebbeda31ed05908ecd7c455d7e495240c76c540bcbd23e0bef3c1c0c"
+      },
+      {
+        "stage": "b1_single_pass",
+        "cache_key": "e0ece28aef4a81939086f07e734aebec3dbdfa8190497596818191289fd5402b"
+      },
+      {
+        "stage": "b1_single_pass",
+        "cache_key": "3ac197d44ccd2d770b8ef0ba484c8b8ca3d1d051657b0aa7a4c8574050e95441"
+      },
+      {
+        "stage": "b1_single_pass",
+        "cache_key": "bf00be7234e538c3ecd517635e8ae1318223486e123007f5e699178889e3554a"
+      }
+    ]
+  },
+  "usage": {
+    "attempts": 3,
+    "cache_hits": 7,
+    "retries": 0,
+    "failed_calls": 0,
+    "p50_latency_s": 4.2854991001077,
+    "p95_latency_s": 8.057271899655461,
+    "input_tokens": 11483,
+    "output_tokens": 790,
+    "reasoning_tokens": 0
+  }
+}

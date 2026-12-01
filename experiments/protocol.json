@@ -1,0 +1,32 @@
+{
+  "version": "2026-12-01.v3.1",
+  "seed": 20261201,
+  "languages": {"diy": "en", "fashion": "en", "maison": "fr"},
+  "design": {"requests_per_domain": 300, "dev_requests": 100, "test_requests": 200, "products_per_domain": 100, "minimum_distinct_gap_opportunities": 12, "group_split": "disjoint product families", "silver": "separate unscored pool until independent consensus"},
+  "pilot": {"split": "dev", "requests_per_domain": 10, "total": 30, "sampling": "round robin by family, hash ordering within family, label-blind"},
+  "arms": {
+    "B0": "deterministic labels and aliases, local grouping",
+    "B1": "naive one-pass JSON diff using the same evidence universe",
+    "B2": "BERTopic topics mapped to scoped schema and evidence",
+    "P0": "native semantic Benchmark, lexical Extract, native Induct",
+    "P1": "P0 with LangExtract for source-grounded Extract",
+    "P2": "P1 with local embedding or hybrid retrieval",
+    "P3": "P1 with BERTopic consolidation before Induct",
+    "P4": "selected variant with budgeted grounded consolidation",
+    "P5": "selected variant, paired economical and stronger model"
+  },
+  "execution_order": ["B0", "B1", "P0", "P1", "B2", "P2", "P3", "P4", "P5"],
+  "evidence_regimes": {"common": "all same-family sources including conflicting records, exact same inputs per arm; oversized calls fail visibly", "free": "report separately; same retrieval k, compute and spending envelope"},
+  "classes": ["covered", "missing_value", "missing_attribute", "derivable", "unresolved"],
+  "units": ["request criterion", "schema opportunity", "SKU assignment", "source passage"],
+  "primary": "exact grounded opportunity F1; report per class and domain, alongside assignment F1 and monetary cost",
+  "aggregation": "micro from pooled counts; macro mean over domains with published denominators; preserve family clustering",
+  "targets": {"citation_validity_after_filter": 1.0, "per_gap_precision": 0.8, "per_gap_recall": 0.7},
+  "selection": "dev only. Eligible arms must meet citation target and complete an identical case set. Choose a nondominated arm by opportunity F1 and billed USD. At equal F1 choose higher assignment F1, then lower cost. Do not rank unknown costs as zero. Thresholds, cost ratios and uncertainty must accompany any recommendation.",
+  "uncertainty": {"unit": "product family within domain", "paired_bootstrap_draws": 1000, "confidence": 0.95, "stability_repetitions": 3, "stability_slice": "first label-blind pilot case of each domain"},
+  "semantic_matching": "separate from exact results; requires blinded adjudication. Never infer equivalence from test predictions during tuning.",
+  "test_gate": "Frozen inputs, oracle, audit and adjudication, secured evaluator boundary, signed-off pilot budgets, selected variants and parameter hashes recorded before opening test. Exposing a holdout for tuning retires it.",
+  "budgets": {"campaign_usd": 7, "max_total_eur_including_fees": 10, "pilot_cases": 30, "cheap_usd_per_million_input": 0.25, "cheap_usd_per_million_output": 1, "strong_usd_per_million_input": 1, "strong_usd_per_million_output": 4},
+  "billing": "separate cold, warm and repeated live runs; reserve prior to each attempt, no fallback, reconcile provider cost, disclose unknowns. EUR conversion and top-up fees are external and must be confirmed before spending.",
+  "interpretation": "Synthetic procedurally authored evidence, not human gold or production demand. The Home Depot replay is a separate demonstration. Never infer conversion uplift, commercial willingness to pay or generalization from these measurements."
+}

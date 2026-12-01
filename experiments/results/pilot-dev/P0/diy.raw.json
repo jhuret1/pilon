@@ -1,0 +1,891 @@
+{
+  "domain": "diy",
+  "case_ids": [
+    "q-d90d7c8212ab1ec7",
+    "q-f9eddeb9d0440778",
+    "q-2ca96eb006d56f23",
+    "q-43ad62859f2bc0be",
+    "q-558410ad12712862",
+    "q-6d36403dd3fd88a3",
+    "q-2f03ffdd62f764c1",
+    "q-b7161f78916935b1",
+    "q-901542d1e5e80a0b",
+    "q-e8312ed1f9fca1ac"
+  ],
+  "prediction": {
+    "criteria": [
+      {
+        "request_id": "q-f9eddeb9d0440778",
+        "family": "paint_roller_sleeves",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 142,
+        "quote": "Do you sell roller sleeves meant to be discarded after the job?; Which paint sleeve has a nap measuring 18 millimetres? | Paint roller sleeves"
+      },
+      {
+        "request_id": "q-43ad62859f2bc0be",
+        "family": "paint_roller_sleeves",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 122,
+        "quote": "Roller cover to fit a 180 mm frame; Do you sell roller sleeves meant to be discarded after the job? (Paint roller sleeves)"
+      },
+      {
+        "request_id": "q-6d36403dd3fd88a3",
+        "family": "paint_roller_sleeves",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 57,
+        "quote": "Roller cover to fit a 180 mm frame | Paint roller sleeves"
+      },
+      {
+        "request_id": "q-b7161f78916935b1",
+        "family": "paint_roller_sleeves",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 90,
+        "quote": "Paint roller sleeves: 230 mm wide roller sleeve; Do you carry a roller cover made of foam?"
+      },
+      {
+        "request_id": "q-e8312ed1f9fca1ac",
+        "family": "paint_roller_sleeves",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 132,
+        "quote": "Paint roller sleeves: Which paint sleeve has a nap measuring 18 millimetres?; Which roller cover can I clean and use on another job?"
+      },
+      {
+        "request_id": "q-d90d7c8212ab1ec7",
+        "family": "pocket_tape_measures",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 99,
+        "quote": "Does the hook at the tip of this tape measure grip magnetically? (Retractable pocket tape measures)"
+      },
+      {
+        "request_id": "q-2ca96eb006d56f23",
+        "family": "pocket_tape_measures",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 146,
+        "quote": "Retractable pocket tape measures: Do you have a tape measure where the back of the blade is completely blank?; 3 m retractable pocket tape measure"
+      },
+      {
+        "request_id": "q-558410ad12712862",
+        "family": "pocket_tape_measures",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 123,
+        "quote": "Retractable pocket tape measures — Which pocket tape has an end hook without a magnet?; Tape measure with manual slide lock"
+      },
+      {
+        "request_id": "q-2f03ffdd62f764c1",
+        "family": "pocket_tape_measures",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 136,
+        "quote": "Retractable pocket tape measures: Which pocket tape comes with a three-metre blade?; Which pocket tape has an end hook without a magnet?"
+      },
+      {
+        "request_id": "q-901542d1e5e80a0b",
+        "family": "pocket_tape_measures",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 84,
+        "quote": "Retractable pocket tape measures: Tape measure marked in both inches and centimetres"
+      }
+    ],
+    "opportunities": [],
+    "assignments": [],
+    "errors": [
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-f9eddeb9d0440778",
+        "family": "paint_roller_sleeves",
+        "reason": "2 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-43ad62859f2bc0be",
+        "family": "paint_roller_sleeves",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-6d36403dd3fd88a3",
+        "family": "paint_roller_sleeves",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-b7161f78916935b1",
+        "family": "paint_roller_sleeves",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-e8312ed1f9fca1ac",
+        "family": "paint_roller_sleeves",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-d90d7c8212ab1ec7",
+        "family": "pocket_tape_measures",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-2ca96eb006d56f23",
+        "family": "pocket_tape_measures",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-558410ad12712862",
+        "family": "pocket_tape_measures",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-2f03ffdd62f764c1",
+        "family": "pocket_tape_measures",
+        "reason": "2 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-901542d1e5e80a0b",
+        "family": "pocket_tape_measures",
+        "reason": "1 invalid semantic claims"
+      }
+    ]
+  },
+  "replies": [
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "304561c667e3ba46b1ce2fa1efca2dcda9e91a1ad6aef56734c9d888b6d12417",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "paint_roller_sleeves"
+            ],
+            "end": 80,
+            "fact_key": "washable_sleeve",
+            "label": "Sleeve washability",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "roller sleeves meant to be discarded after the job",
+            "rationale": "The customer is asking for roller sleeves that are single-use or disposable. While the attribute 'washable_sleeve' exists, the specific value 'single-use' is not observed in the provided data, indicating a value gap.",
+            "start": 54,
+            "value": "single-use"
+          },
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "paint_roller_sleeves"
+            ],
+            "end": 80,
+            "fact_key": "pile_height",
+            "label": "Nap length",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "nap measuring 18 millimetres",
+            "rationale": "The customer is looking for a paint roller sleeve with a nap length of 18 mm. However, the observed values for 'pile_height' are 4 mm and 12 mm, indicating that the requested value is not available in the current data, resulting in a value gap.",
+            "start": 66,
+            "value": "18 mm"
+          }
+        ],
+        "interpretation": "The customer is inquiring about paint roller sleeves that are disposable and have a specific nap length of 18 mm. However, the requested attributes are not fully represented in the existing data, leading to value gaps.",
+        "record_id": "q-f9eddeb9d0440778"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "9af490147a50036450fde180edda0edbd7cf9c8e2cdcb981f1817ec59c98b5d9",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "paint_roller_sleeves"
+            ],
+            "end": 66,
+            "fact_key": "roller_width",
+            "label": "Sleeve width",
+            "matched_value": "180 mm",
+            "proposed_key": null,
+            "quote": "Roller cover to fit a 180 mm frame; Do you sell roller sleeves meant to be discarded after the job? (Paint roller sleeves)",
+            "rationale": "The customer specifies a roller cover that fits a 180 mm frame, which directly corresponds to the observed value for the 'roller_width' attribute.",
+            "start": 0,
+            "value": "180 mm"
+          }
+        ],
+        "interpretation": "The customer request is fully represented in the existing model, specifically regarding the sleeve width for paint roller sleeves.",
+        "record_id": "q-43ad62859f2bc0be"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "0c971429ca87c7595baf1e5d2c8556714af3e0aff66e029174c93d20b93ffd12",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "paint_roller_sleeves"
+            ],
+            "end": 43,
+            "fact_key": "roller_width",
+            "label": "Sleeve width",
+            "matched_value": "180 mm",
+            "proposed_key": null,
+            "quote": "180 mm",
+            "rationale": "The requested value '180 mm' matches the observed value for the attribute 'roller_width' in the category 'paint_roller_sleeves'.",
+            "start": 27,
+            "value": "180 mm"
+          }
+        ],
+        "interpretation": "The customer request for a roller cover that fits a 180 mm frame is satisfied by the existing attribute for sleeve width in the paint roller sleeves category.",
+        "record_id": "q-6d36403dd3fd88a3"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "a466d540f52195cd9521eb1661fa972dbf534514d2006dc9722dca3ea1cd0ede",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "paint_roller_sleeves"
+            ],
+            "end": 66,
+            "fact_key": "roller_width",
+            "label": "Sleeve width",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "230 mm wide roller sleeve",
+            "rationale": "The requested width of '230 mm' for the roller sleeve is not observed in the existing values for 'roller_width', which are ['100 mm', '180 mm', '230 mm']. However, '230 mm' is present in the values, indicating a potential gap in the observed data for this specific request.",
+            "start": 36,
+            "value": "230 mm"
+          }
+        ],
+        "interpretation": "The customer is inquiring about a foam roller cover that is 230 mm wide. While '230 mm' is an observed value for roller width, it is not explicitly matched with a foam material in the existing data, leading to a value gap.",
+        "record_id": "q-b7161f78916935b1"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "5acc40dd40369484a853c58f757f38281e9eef231f04de5842f556a1f50bc5b7",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "unresolved",
+            "category_refs": [
+              "paint_roller_sleeves"
+            ],
+            "end": 66,
+            "fact_key": null,
+            "label": "Nap length",
+            "matched_value": null,
+            "proposed_key": "nap_length",
+            "quote": "Which paint sleeve has a nap measuring 18 millimetres?",
+            "rationale": "The customer is asking for a paint roller sleeve with a nap length of 18 millimeters. However, the existing values for nap length are only 4 mm and 12 mm, which do not include 18 mm. This indicates that the requested value is not observed in the current schema.",
+            "start": 41,
+            "value": "18 mm"
+          }
+        ],
+        "interpretation": "The customer is inquiring about paint roller sleeves with a specific nap length of 18 millimeters, which is not available in the current product schema.",
+        "record_id": "q-e8312ed1f9fca1ac"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "7ff42f9abc5d0c02059c104d7ed20f06bab77e25f5e03f2b2ac2085b6e5bc0af",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "unresolved",
+            "category_refs": [
+              "pocket_tape_measures"
+            ],
+            "end": 83,
+            "fact_key": null,
+            "label": "Hook grip type",
+            "matched_value": null,
+            "proposed_key": "hook_grip_type",
+            "quote": "Does the hook at the tip of this tape measure grip magnetically? (Retractable pocket tape measures)",
+            "rationale": "The customer is inquiring about the grip type of the hook on the tape measure, which is not explicitly covered by the existing attributes in the schema. Therefore, it is proposed as a new attribute.",
+            "start": 0,
+            "value": "magnetic"
+          }
+        ],
+        "interpretation": "The customer is asking about a specific feature of the tape measure related to the hook's grip type, which is not currently represented in the model.",
+        "record_id": "q-d90d7c8212ab1ec7"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "df5277095f57c66226181111378bda03e4852ff56fcf9cbf0d39a6af8bf61733",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "attribute_gap",
+            "category_refs": [
+              "pocket_tape_measures"
+            ],
+            "end": 83,
+            "fact_key": null,
+            "label": "Back of the blade design",
+            "matched_value": null,
+            "proposed_key": "back_of_blade_design",
+            "quote": "Do you have a tape measure where the back of the blade is completely blank?",
+            "rationale": "The customer is inquiring about a specific attribute regarding the design of the back of the tape measure blade, which is not represented in the existing schema.",
+            "start": 66,
+            "value": "completely blank"
+          }
+        ],
+        "interpretation": "The customer is requesting a specific feature of a retractable pocket tape measure that is not currently documented in the existing model.",
+        "record_id": "q-2ca96eb006d56f23"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "b67d9998ebd744a9f321006d1673b45c9737ddf0d81269be6cf47b7b407645e4",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "pocket_tape_measures"
+            ],
+            "end": 66,
+            "fact_key": "blade_lock",
+            "label": "Blade locking action",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Tape measure with manual slide lock",
+            "rationale": "The customer is looking for a tape measure with a manual slide lock, which is a specific type of blade locking action. However, the only observed values for blade_lock are 'automatic' and 'manual', and while 'manual' is a valid option, it is not explicitly listed as an observed value in the context of the demand record. Therefore, it is considered a value gap.",
+            "start": 43,
+            "value": "manual"
+          }
+        ],
+        "interpretation": "The customer is inquiring about a specific feature of retractable pocket tape measures, specifically the presence of a manual slide lock. This feature is represented in the model, but the specific request does not match any observed values in the current dataset, leading to a value gap.",
+        "record_id": "q-558410ad12712862"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "d689ad41be7b47ac6c5019dd60c79e79a48fdbf98bd96e08bc6d42ae632fc4f8",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "pocket_tape_measures"
+            ],
+            "end": 66,
+            "fact_key": "blade_length",
+            "label": "Maximum tape length",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Which pocket tape comes with a three-metre blade?",
+            "rationale": "The customer is asking for a pocket tape measure with a specific maximum tape length of three meters. However, the observed values for 'blade_length' are '3 m', '5 m', and '8 m', indicating that while '3 m' is a valid request, it is not explicitly listed as an observed value in the model. Therefore, it is classified as a value gap.",
+            "start": 43,
+            "value": "3 m"
+          },
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "pocket_tape_measures"
+            ],
+            "end": 66,
+            "fact_key": "blade_lock",
+            "label": "Blade locking action",
+            "matched_value": "manual",
+            "proposed_key": null,
+            "quote": "Which pocket tape has an end hook without a magnet?",
+            "rationale": "The inquiry about the end hook without a magnet implies a preference for a manual locking mechanism, which is represented in the model under 'blade_lock' with the value 'manual'. This indicates that the customer is looking for a specific feature that is already represented in the model.",
+            "start": 66,
+            "value": null
+          }
+        ],
+        "interpretation": "The customer is inquiring about specific features of retractable pocket tape measures, specifically looking for a tape with a three-meter blade and a manual locking mechanism. The request for the three-meter blade represents a value gap, while the inquiry about the end hook aligns with an existing attribute.",
+        "record_id": "q-2f03ffdd62f764c1"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "70a0a1383dd827b23cb5eedab966b8f54eabddad56bc13e984ae7505835c8e38",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "unresolved",
+            "category_refs": [
+              "pocket_tape_measures"
+            ],
+            "end": 83,
+            "fact_key": null,
+            "label": "Measurement markings",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Tape measure marked in both inches and centimetres",
+            "rationale": "The customer request specifies a tape measure marked in both inches and centimeters, which suggests a need for a measurement marking that includes both metric and imperial units. However, the existing model only lists 'metric only' and 'metric and imperial' as observed values for the 'blade_scale' attribute, and it is unclear if the requested value is explicitly available in the observed data.",
+            "start": 56,
+            "value": "both inches and centimetres"
+          }
+        ],
+        "interpretation": "The customer is looking for a retractable pocket tape measure that features both metric and imperial measurement markings. However, the specific request for 'both inches and centimetres' does not directly match the observed values in the model, leading to an unresolved assessment.",
+        "record_id": "q-901542d1e5e80a0b"
+      }
+    }
+  ],
+  "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+  "stats": {
+    "wall_seconds": 37.395541300065815,
+    "cpu_seconds": 1.6875,
+    "memory_peak_bytes": 1510655,
+    "memory_measurement": "tracemalloc peak Python allocations"
+  },
+  "billing": {
+    "billed_usd": 0.00348765,
+    "known_billed_usd": 0.00348765,
+    "unknown_cost_calls": 0,
+    "receipts": [
+      {
+        "id": 32,
+        "cache_key": "2922eeb5fd71f802118e302bc63ea93c7ba78f47a2e38df6095608c3afc06de0",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156642.737808,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156642.7394605,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00040425",
+        "input_tokens": 1491,
+        "output_tokens": 301,
+        "reasoning_tokens": 0,
+        "elapsed": 4.4493015999905765,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 33,
+        "cache_key": "c97700108968bbcbc563fe92e259dc597914e84613912074ae92005118b8a91d",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156647.4584265,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156647.4605155,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00031965",
+        "input_tokens": 1491,
+        "output_tokens": 160,
+        "reasoning_tokens": 0,
+        "elapsed": 2.540080899838358,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 34,
+        "cache_key": "6b425704e5b947518a5162fc8f030344483f3f8522e1115b0eb0a35d1eb5428f",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156650.3263314,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156650.328587,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0003081",
+        "input_tokens": 1478,
+        "output_tokens": 144,
+        "reasoning_tokens": 0,
+        "elapsed": 2.675160899758339,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 35,
+        "cache_key": "ac5124d0b58f48ff4dffdba945ce151c12578d772cd69f73b1507911b8749613",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156653.3109381,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156653.3134801,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00034095",
+        "input_tokens": 1481,
+        "output_tokens": 198,
+        "reasoning_tokens": 0,
+        "elapsed": 2.786771699786186,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 36,
+        "cache_key": "d3c2240b1ae8e8c35df5f73a14e42e1c48a8ab4b78cbf2057fb8c634c770f4cd",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156656.3462317,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156656.3497202,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0003339",
+        "input_tokens": 1494,
+        "output_tokens": 183,
+        "reasoning_tokens": 0,
+        "elapsed": 2.988007300067693,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 37,
+        "cache_key": "29358dc7f70b3c1b2997de28ab0e61acff73b34f0d8be13304472c21014949f8",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156659.6444113,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156659.6466725,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00032715",
+        "input_tokens": 1485,
+        "output_tokens": 174,
+        "reasoning_tokens": 0,
+        "elapsed": 2.792547699995339,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 38,
+        "cache_key": "47ebf2ad071ae0ec3ff661b8f6f805128e2ade6d38752fbafdb5f58b22bf3ede",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156662.7641563,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156662.7664351,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00031815",
+        "input_tokens": 1493,
+        "output_tokens": 157,
+        "reasoning_tokens": 0,
+        "elapsed": 4.860314600169659,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 39,
+        "cache_key": "ec46a5bdbaf61498395c8a01ad029c20f70678bd30db04203869241e2127d554",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156667.9474611,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156667.9499345,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0003504",
+        "input_tokens": 1480,
+        "output_tokens": 214,
+        "reasoning_tokens": 0,
+        "elapsed": 3.389220600016415,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 40,
+        "cache_key": "4a18771ce6e5b0dc8ad78aa65e5ade2eacf720439b6aee4b512b8f713839e1a4",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156671.6766236,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156671.678382,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00043275",
+        "input_tokens": 1493,
+        "output_tokens": 348,
+        "reasoning_tokens": 0,
+        "elapsed": 4.671514799818397,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 41,
+        "cache_key": "86b4f123d249af8a9a7dab49bf21bf9ebe1c76a3bb66a69fb269a00763bcb002",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156676.6119936,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+          "tier": "cheap"
+        },
+        "started": 1796156676.6150296,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00035235",
+        "input_tokens": 1481,
+        "output_tokens": 217,
+        "reasoning_tokens": 0,
+        "elapsed": 3.1999134002253413,
+        "error": null,
+        "reserve_usd": 0.036096
+      }
+    ],
+    "cache_hits": []
+  },
+  "usage": {
+    "attempts": 10,
+    "cache_hits": 0,
+    "retries": 0,
+    "failed_calls": 0,
+    "p50_latency_s": 3.093960350146517,
+    "p95_latency_s": 4.860314600169659,
+    "input_tokens": 14867,
+    "output_tokens": 2096,
+    "reasoning_tokens": 0
+  }
+}

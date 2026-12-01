@@ -1,0 +1,36 @@
+{
+  "assessment": "procedurally independent machine annotations; shared model family",
+  "scope": "audit unit is a distinct shopper clause within a visible family schema; repeated surface forms share one vote",
+  "oracle_kind_agreement": {
+    "total": 414,
+    "paired": 414,
+    "equal_kind": 414,
+    "agreement": 1.0,
+    "kappa": 1.0
+  },
+  "silver_primary_kind_agreement": {
+    "total": 30,
+    "paired": 30,
+    "equal_kind": 29,
+    "agreement": 0.9666666666666667,
+    "kappa": 0.9495798319327731
+  },
+  "silver_requests": 30,
+  "silver_final_states": {
+    "resolved": 28,
+    "disputed": 2
+  },
+  "disputes_reviewed": 111,
+  "arbitration": {
+    "resolved": 109,
+    "disputed": 2
+  },
+  "author_intents": 188,
+  "paraphrase_fidelity": {
+    "faithful": 368,
+    "changed": 4,
+    "disputed": 4
+  },
+  "affected_frozen_requests": 28,
+  "treatment": "The frozen primary analysis retains flagged cases; separate silver set is not included in the oracle leaderboard."
+}

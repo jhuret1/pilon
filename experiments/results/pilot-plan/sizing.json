@@ -1,0 +1,31 @@
+{
+  "basis": "Actual content of same 30 synthetic requests per arm, counted in bytes plus 4096 output tokens per call; deliberately conservative sizing scenario, not metered tokens, billing or a guaranteed bound. No model replies generated. USD rates per million reflect the public pinned endpoint snapshot. Ledger applies its separate verified reservation before every paid call.",
+  "checked_endpoint": "https://openrouter.ai/api/v1/models/openai/gpt-4o-mini-2024-07-18/endpoints",
+  "model": "openai/gpt-4o-mini-2024-07-18",
+  "provider": "openai",
+  "usd_per_million": {
+    "input": 0.15,
+    "output": 0.6
+  },
+  "date": "2026-12-01",
+  "arms": {
+    "B1": {
+      "requests": 30,
+      "min_serialized_bytes": 15512,
+      "max_serialized_bytes": 16960,
+      "total_serialized_bytes": 486195,
+      "reserved_output_tokens_per_request": 4096,
+      "illustrative_usd": 0.1467
+    },
+    "P0": {
+      "requests": 30,
+      "min_serialized_bytes": 7105,
+      "max_serialized_bytes": 7397,
+      "total_serialized_bytes": 217205,
+      "reserved_output_tokens_per_request": 4096,
+      "illustrative_usd": 0.1063
+    }
+  },
+  "estimated_usd_total": 0.253,
+  "observed_provider_attempts": 0
+}

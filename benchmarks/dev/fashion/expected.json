@@ -1,0 +1,2617 @@
+{
+  "criteria": [
+    {
+      "request_id": "q-be2b19b739783d5f",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "detachable",
+      "kind": "covered",
+      "start": 14,
+      "end": 71,
+      "quote": "Does any rain jacket have a hood I can remove completely?"
+    },
+    {
+      "request_id": "q-d24cca04ea44719e",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "kind": "missing_value",
+      "start": 13,
+      "end": 42,
+      "quote": "Sports bra with unpadded cups"
+    },
+    {
+      "request_id": "q-1abe4cbe0c0506c9",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "kind": "missing_attribute",
+      "start": 13,
+      "end": 65,
+      "quote": "Which shell has cuffs I can close with a press stud?"
+    },
+    {
+      "request_id": "q-1abe4cbe0c0506c9",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "none",
+      "kind": "missing_value",
+      "start": 67,
+      "end": 129,
+      "quote": "Which shell comes without ventilation openings under the arms?"
+    },
+    {
+      "request_id": "q-941561c455366590",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "medium",
+      "kind": "covered",
+      "start": 13,
+      "end": 79,
+      "quote": "Which bra would you recommend if I want a medium level of support?"
+    },
+    {
+      "request_id": "q-941561c455366590",
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "kind": "missing_attribute",
+      "start": 81,
+      "end": 127,
+      "quote": "Sports bra with straight, parallel back straps"
+    },
+    {
+      "request_id": "q-bbe143b29a58cd21",
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "under 300 g",
+      "kind": "derivable",
+      "start": 0,
+      "end": 66,
+      "quote": "Which shell weighs less than 300 grams once its pouch is included?"
+    },
+    {
+      "request_id": "q-bbe143b29a58cd21",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "hoodless",
+      "kind": "covered",
+      "start": 68,
+      "end": 112,
+      "quote": "Hoodless rain shell to wear with my rain hat"
+    },
+    {
+      "request_id": "q-4e2144b3064b4200",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "light",
+      "kind": "covered",
+      "start": 14,
+      "end": 84,
+      "quote": "Do you have a bra with light support that I can wear for my stretches?"
+    },
+    {
+      "request_id": "q-4e2144b3064b4200",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wire-free",
+      "kind": "covered",
+      "start": 86,
+      "end": 114,
+      "quote": "Sports bra without underwire"
+    },
+    {
+      "request_id": "q-e257761faae21c65",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "none",
+      "kind": "missing_value",
+      "start": 13,
+      "end": 75,
+      "quote": "Which shell comes without ventilation openings under the arms?"
+    },
+    {
+      "request_id": "q-84d327fbe0112309",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "kind": "derivable",
+      "start": 13,
+      "end": 100,
+      "quote": "Which bra has straps that each measure less than 2.5 cm where they sit on the shoulder?"
+    },
+    {
+      "request_id": "q-b65b7fc968804834",
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "value": "fully taped",
+      "kind": "covered",
+      "start": 0,
+      "end": 34,
+      "quote": "Rain jacket with fully taped seams"
+    },
+    {
+      "request_id": "q-b65b7fc968804834",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "zippered",
+      "kind": "covered",
+      "start": 36,
+      "end": 81,
+      "quote": "Rain shell with underarm zippers for climbing"
+    },
+    {
+      "request_id": "q-59fd3635f5a6aa5a",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "kind": "derivable",
+      "start": 13,
+      "end": 91,
+      "quote": "Do you carry a bra where each strap is at least 2.5 cm across at the shoulder?"
+    },
+    {
+      "request_id": "q-59fd3635f5a6aa5a",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "removable pads",
+      "kind": "covered",
+      "start": 93,
+      "end": 154,
+      "quote": "Which bra lets me take the pads out of the cups to wash them?"
+    },
+    {
+      "request_id": "q-93a3e7fffbefbddc",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "fixed",
+      "kind": "covered",
+      "start": 13,
+      "end": 65,
+      "quote": "Which rain jacket has a hood that can’t be detached?"
+    },
+    {
+      "request_id": "q-93a3e7fffbefbddc",
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "value": "critical seams only",
+      "kind": "covered",
+      "start": 67,
+      "end": 112,
+      "quote": "Rain shell with taping on critical seams only"
+    },
+    {
+      "request_id": "q-4857093a56cbf2c4",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "kind": "missing_value",
+      "start": 13,
+      "end": 55,
+      "quote": "Which bra has the pads sewn into the cups?"
+    },
+    {
+      "request_id": "q-4857093a56cbf2c4",
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "kind": "missing_attribute",
+      "start": 57,
+      "end": 145,
+      "quote": "Is there a bra where the two straps run straight down the back, parallel to one another?"
+    },
+    {
+      "request_id": "q-2b5b22e586fbfc49",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "hoodless",
+      "kind": "covered",
+      "start": 13,
+      "end": 77,
+      "quote": "I use a rain hat. Do you have a rain jacket made without a hood?"
+    },
+    {
+      "request_id": "q-1ae2f4f3c3ce14e4",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "removable pads",
+      "kind": "covered",
+      "start": 0,
+      "end": 46,
+      "quote": "Sports bra with cup pads removable for washing"
+    },
+    {
+      "request_id": "q-9b8aa007a41f8d3d",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "kind": "missing_value",
+      "start": 0,
+      "end": 35,
+      "quote": "Rain shell with underarm mesh vents"
+    },
+    {
+      "request_id": "q-9b8aa007a41f8d3d",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "fixed",
+      "kind": "covered",
+      "start": 37,
+      "end": 80,
+      "quote": "Rain shell with a permanently attached hood"
+    },
+    {
+      "request_id": "q-cdfdacc316bb3d4a",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wire-free",
+      "kind": "covered",
+      "start": 14,
+      "end": 75,
+      "quote": "Could you help me find a sports bra that doesn’t have a wire?"
+    },
+    {
+      "request_id": "q-cdfdacc316bb3d4a",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "kind": "missing_value",
+      "start": 77,
+      "end": 144,
+      "quote": "Could you point me to a sports bra that has no padding in the cups?"
+    },
+    {
+      "request_id": "q-5a5a8f238a7fbc24",
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "kind": "derivable",
+      "start": 0,
+      "end": 85,
+      "quote": "Which rain jacket weighs at least 300 grams when you weigh it together with its sack?"
+    },
+    {
+      "request_id": "q-5a5a8f238a7fbc24",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "zippered",
+      "kind": "covered",
+      "start": 87,
+      "end": 146,
+      "quote": "Which shell lets me unzip vents under my arms on the climb?"
+    },
+    {
+      "request_id": "q-7eee4e5df1d7ca55",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "high",
+      "kind": "covered",
+      "start": 0,
+      "end": 35,
+      "quote": "High-support sports bra for jumping"
+    },
+    {
+      "request_id": "q-7eee4e5df1d7ca55",
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "cross-back",
+      "kind": "missing_attribute",
+      "start": 37,
+      "end": 75,
+      "quote": "Sports bra with crisscross back straps"
+    },
+    {
+      "request_id": "q-67eb1643be6db7e4",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "kind": "missing_attribute",
+      "start": 13,
+      "end": 88,
+      "quote": "Do you have a jacket with tabs at the cuffs that fasten with hook and loop?"
+    },
+    {
+      "request_id": "q-e5daa16124fc2131",
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "racerback",
+      "kind": "missing_attribute",
+      "start": 13,
+      "end": 69,
+      "quote": "Could you point me to a sports bra that has a racerback?"
+    },
+    {
+      "request_id": "q-29b7d41f6e595cc6",
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "value": "critical seams only",
+      "kind": "covered",
+      "start": 13,
+      "end": 95,
+      "quote": "Which jacket has tape on just the critical seams, leaving the other seams untaped?"
+    },
+    {
+      "request_id": "q-29b7d41f6e595cc6",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "kind": "missing_attribute",
+      "start": 97,
+      "end": 137,
+      "quote": "Rain shell with hook-and-loop wrist tabs"
+    },
+    {
+      "request_id": "q-4c63f676ccc1489c",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wired",
+      "kind": "covered",
+      "start": 14,
+      "end": 66,
+      "quote": "Which of your sports bras has wiring under the cups?"
+    },
+    {
+      "request_id": "q-4c63f676ccc1489c",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "kind": "derivable",
+      "start": 68,
+      "end": 155,
+      "quote": "Which bra has straps that each measure less than 2.5 cm where they sit on the shoulder?"
+    },
+    {
+      "request_id": "q-e50f729626d99457",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "zippered",
+      "kind": "covered",
+      "start": 0,
+      "end": 59,
+      "quote": "Which shell lets me unzip vents under my arms on the climb?"
+    },
+    {
+      "request_id": "q-e50f729626d99457",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "kind": "missing_attribute",
+      "start": 61,
+      "end": 136,
+      "quote": "Do you have a jacket with tabs at the cuffs that fasten with hook and loop?"
+    },
+    {
+      "request_id": "q-e3c293998a9486e6",
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 88,
+      "quote": "Is there a bra where the two straps run straight down the back, parallel to one another?"
+    },
+    {
+      "request_id": "q-e3c293998a9486e6",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "kind": "missing_value",
+      "start": 90,
+      "end": 157,
+      "quote": "Could you point me to a sports bra that has no padding in the cups?"
+    },
+    {
+      "request_id": "q-b26a0ee2ee010b4e",
+      "family": "rain_shells",
+      "key": "",
+      "value": "",
+      "kind": "unresolved",
+      "start": 14,
+      "end": 52,
+      "quote": "Do you have the one with more support?"
+    },
+    {
+      "request_id": "q-57355928c16c58d2",
+      "family": "sports_bras",
+      "key": "",
+      "value": "",
+      "kind": "unresolved",
+      "start": 0,
+      "end": 38,
+      "quote": "Do you have the one with more support?"
+    },
+    {
+      "request_id": "q-40fe7b84eea22e5d",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 37,
+      "quote": "Rain jacket with snap-fastening cuffs"
+    },
+    {
+      "request_id": "q-40fe7b84eea22e5d",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "kind": "missing_value",
+      "start": 39,
+      "end": 74,
+      "quote": "Rain shell with underarm mesh vents"
+    },
+    {
+      "request_id": "q-f7ea9e3dd350f5d3",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "kind": "missing_value",
+      "start": 14,
+      "end": 43,
+      "quote": "Sports bra with unpadded cups"
+    },
+    {
+      "request_id": "q-f7ea9e3dd350f5d3",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "kind": "derivable",
+      "start": 45,
+      "end": 123,
+      "quote": "Do you carry a bra where each strap is at least 2.5 cm across at the shoulder?"
+    },
+    {
+      "request_id": "q-a7ea55685cf3982f",
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "under 300 g",
+      "kind": "derivable",
+      "start": 0,
+      "end": 66,
+      "quote": "Which shell weighs less than 300 grams once its pouch is included?"
+    },
+    {
+      "request_id": "q-a7ea55685cf3982f",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "none",
+      "kind": "missing_value",
+      "start": 68,
+      "end": 130,
+      "quote": "Which shell comes without ventilation openings under the arms?"
+    },
+    {
+      "request_id": "q-d3dfd35748f05eee",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "medium",
+      "kind": "covered",
+      "start": 0,
+      "end": 32,
+      "quote": "Sports bra with moderate support"
+    },
+    {
+      "request_id": "q-d3dfd35748f05eee",
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "racerback",
+      "kind": "missing_attribute",
+      "start": 34,
+      "end": 58,
+      "quote": "Racerback bra for sports"
+    },
+    {
+      "request_id": "q-94e510e2ce72b302",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "none",
+      "kind": "missing_value",
+      "start": 14,
+      "end": 48,
+      "quote": "Rain jacket with no underarm vents"
+    },
+    {
+      "request_id": "q-499218883273ea49",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "light",
+      "kind": "covered",
+      "start": 13,
+      "end": 52,
+      "quote": "Light-support sports bra for stretching"
+    },
+    {
+      "request_id": "q-83f27203522ed468",
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "value": "fully taped",
+      "kind": "covered",
+      "start": 14,
+      "end": 67,
+      "quote": "Which shell has seam tape covering every single seam?"
+    },
+    {
+      "request_id": "q-83f27203522ed468",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "kind": "missing_attribute",
+      "start": 69,
+      "end": 144,
+      "quote": "Do you have a jacket with tabs at the cuffs that fasten with hook and loop?"
+    },
+    {
+      "request_id": "q-eef686d8ee66852c",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "kind": "derivable",
+      "start": 0,
+      "end": 55,
+      "quote": "Sports bra with each shoulder strap narrower than 25 mm"
+    },
+    {
+      "request_id": "q-eef686d8ee66852c",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "kind": "missing_value",
+      "start": 57,
+      "end": 124,
+      "quote": "Could you point me to a sports bra that has no padding in the cups?"
+    },
+    {
+      "request_id": "q-43736d403aac072a",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "fixed",
+      "kind": "covered",
+      "start": 0,
+      "end": 43,
+      "quote": "Rain shell with a permanently attached hood"
+    },
+    {
+      "request_id": "q-43736d403aac072a",
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "value": "fully taped",
+      "kind": "covered",
+      "start": 45,
+      "end": 79,
+      "quote": "Rain jacket with fully taped seams"
+    },
+    {
+      "request_id": "q-65366ebfdfbbe2ef",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "kind": "derivable",
+      "start": 0,
+      "end": 55,
+      "quote": "Sports bra with each shoulder strap 25 mm wide or wider"
+    },
+    {
+      "request_id": "q-65366ebfdfbbe2ef",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "light",
+      "kind": "covered",
+      "start": 57,
+      "end": 96,
+      "quote": "Light-support sports bra for stretching"
+    },
+    {
+      "request_id": "q-58c8facc3fef7f9d",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "hoodless",
+      "kind": "covered",
+      "start": 13,
+      "end": 57,
+      "quote": "Hoodless rain shell to wear with my rain hat"
+    },
+    {
+      "request_id": "q-63b6466e55ab6dcf",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "kind": "missing_value",
+      "start": 0,
+      "end": 35,
+      "quote": "Sports bra with padding stitched in"
+    },
+    {
+      "request_id": "q-8634f1cca205804a",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "kind": "missing_value",
+      "start": 0,
+      "end": 63,
+      "quote": "Is there a jacket that has mesh for ventilation under the arms?"
+    },
+    {
+      "request_id": "q-8634f1cca205804a",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "kind": "missing_attribute",
+      "start": 65,
+      "end": 102,
+      "quote": "Rain jacket with snap-fastening cuffs"
+    },
+    {
+      "request_id": "q-a4bb35765f957d64",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "removable pads",
+      "kind": "covered",
+      "start": 13,
+      "end": 74,
+      "quote": "Which bra lets me take the pads out of the cups to wash them?"
+    },
+    {
+      "request_id": "q-a4bb35765f957d64",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "kind": "derivable",
+      "start": 76,
+      "end": 131,
+      "quote": "Sports bra with each shoulder strap narrower than 25 mm"
+    },
+    {
+      "request_id": "q-3ca2a7300ba22b82",
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "kind": "derivable",
+      "start": 13,
+      "end": 66,
+      "quote": "Rain shell weighing 300 g or more with its stuff sack"
+    },
+    {
+      "request_id": "q-3ca2a7300ba22b82",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "zippered",
+      "kind": "covered",
+      "start": 68,
+      "end": 127,
+      "quote": "Which shell lets me unzip vents under my arms on the climb?"
+    },
+    {
+      "request_id": "q-10e0f79652f6930d",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wire-free",
+      "kind": "covered",
+      "start": 0,
+      "end": 28,
+      "quote": "Sports bra without underwire"
+    },
+    {
+      "request_id": "q-10e0f79652f6930d",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "kind": "derivable",
+      "start": 30,
+      "end": 85,
+      "quote": "Sports bra with each shoulder strap 25 mm wide or wider"
+    },
+    {
+      "request_id": "q-ae9f160631fb5e91",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 75,
+      "quote": "Do you have a jacket with tabs at the cuffs that fasten with hook and loop?"
+    },
+    {
+      "request_id": "q-f15f02f1c5394020",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "high",
+      "kind": "covered",
+      "start": 14,
+      "end": 76,
+      "quote": "Which bra offers a high level of support when I’m doing jumps?"
+    },
+    {
+      "request_id": "q-6f9ed003ce4dfa94",
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "value": "critical seams only",
+      "kind": "covered",
+      "start": 0,
+      "end": 45,
+      "quote": "Rain shell with taping on critical seams only"
+    },
+    {
+      "request_id": "q-6f9ed003ce4dfa94",
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "kind": "derivable",
+      "start": 47,
+      "end": 132,
+      "quote": "Which rain jacket weighs at least 300 grams when you weigh it together with its sack?"
+    },
+    {
+      "request_id": "q-a8d083b9ed079030",
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "racerback",
+      "kind": "missing_attribute",
+      "start": 14,
+      "end": 70,
+      "quote": "Could you point me to a sports bra that has a racerback?"
+    },
+    {
+      "request_id": "q-a8d083b9ed079030",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "kind": "derivable",
+      "start": 72,
+      "end": 127,
+      "quote": "Sports bra with each shoulder strap 25 mm wide or wider"
+    },
+    {
+      "request_id": "q-8883aac21176325f",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "zippered",
+      "kind": "covered",
+      "start": 0,
+      "end": 59,
+      "quote": "Which shell lets me unzip vents under my arms on the climb?"
+    },
+    {
+      "request_id": "q-8883aac21176325f",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "hoodless",
+      "kind": "covered",
+      "start": 61,
+      "end": 125,
+      "quote": "I use a rain hat. Do you have a rain jacket made without a hood?"
+    },
+    {
+      "request_id": "q-33c6273a6707e3fb",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wired",
+      "kind": "covered",
+      "start": 14,
+      "end": 66,
+      "quote": "Which of your sports bras has wiring under the cups?"
+    },
+    {
+      "request_id": "q-33c6273a6707e3fb",
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "kind": "missing_attribute",
+      "start": 68,
+      "end": 156,
+      "quote": "Is there a bra where the two straps run straight down the back, parallel to one another?"
+    },
+    {
+      "request_id": "q-3a9120c2c92283e6",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "detachable",
+      "kind": "covered",
+      "start": 14,
+      "end": 47,
+      "quote": "Rain shell with a detachable hood"
+    },
+    {
+      "request_id": "q-8c46e91d0eebfdfc",
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "kind": "missing_attribute",
+      "start": 14,
+      "end": 102,
+      "quote": "Is there a bra where the two straps run straight down the back, parallel to one another?"
+    },
+    {
+      "request_id": "q-dbf63287c62805c9",
+      "family": "rain_shells",
+      "key": "",
+      "value": "",
+      "kind": "unresolved",
+      "start": 0,
+      "end": 30,
+      "quote": "Which version comes in a pack?"
+    },
+    {
+      "request_id": "q-a9b12a0bfabb83fd",
+      "family": "sports_bras",
+      "key": "",
+      "value": "",
+      "kind": "unresolved",
+      "start": 14,
+      "end": 52,
+      "quote": "Do you have the one with more support?"
+    },
+    {
+      "request_id": "q-f20dd73c002c2c75",
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "under 300 g",
+      "kind": "derivable",
+      "start": 0,
+      "end": 47,
+      "quote": "Rain shell and carry pouch under 300 g combined"
+    },
+    {
+      "request_id": "q-f20dd73c002c2c75",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "kind": "missing_value",
+      "start": 49,
+      "end": 84,
+      "quote": "Rain shell with underarm mesh vents"
+    },
+    {
+      "request_id": "q-07db55f827e8c5ab",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "kind": "missing_value",
+      "start": 0,
+      "end": 67,
+      "quote": "Could you point me to a sports bra that has no padding in the cups?"
+    },
+    {
+      "request_id": "q-07db55f827e8c5ab",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wired",
+      "kind": "covered",
+      "start": 69,
+      "end": 121,
+      "quote": "Which of your sports bras has wiring under the cups?"
+    },
+    {
+      "request_id": "q-a1be3a351061b9fb",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "none",
+      "kind": "missing_value",
+      "start": 0,
+      "end": 34,
+      "quote": "Rain jacket with no underarm vents"
+    },
+    {
+      "request_id": "q-d326dd91ac3df873",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "medium",
+      "kind": "covered",
+      "start": 13,
+      "end": 79,
+      "quote": "Which bra would you recommend if I want a medium level of support?"
+    },
+    {
+      "request_id": "q-de1b7abecefe2de4",
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "value": "fully taped",
+      "kind": "covered",
+      "start": 14,
+      "end": 48,
+      "quote": "Rain jacket with fully taped seams"
+    },
+    {
+      "request_id": "q-de1b7abecefe2de4",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "fixed",
+      "kind": "covered",
+      "start": 50,
+      "end": 102,
+      "quote": "Which rain jacket has a hood that can’t be detached?"
+    },
+    {
+      "request_id": "q-aabefcfe694a3e7f",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "light",
+      "kind": "covered",
+      "start": 0,
+      "end": 70,
+      "quote": "Do you have a bra with light support that I can wear for my stretches?"
+    },
+    {
+      "request_id": "q-aabefcfe694a3e7f",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wire-free",
+      "kind": "covered",
+      "start": 72,
+      "end": 100,
+      "quote": "Sports bra without underwire"
+    },
+    {
+      "request_id": "q-d8258f6d1db58679",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "fixed",
+      "kind": "covered",
+      "start": 0,
+      "end": 52,
+      "quote": "Which rain jacket has a hood that can’t be detached?"
+    },
+    {
+      "request_id": "q-d8258f6d1db58679",
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "under 300 g",
+      "kind": "derivable",
+      "start": 54,
+      "end": 120,
+      "quote": "Which shell weighs less than 300 grams once its pouch is included?"
+    },
+    {
+      "request_id": "q-faafe4aeb2d1dce8",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "kind": "derivable",
+      "start": 13,
+      "end": 68,
+      "quote": "Sports bra with each shoulder strap narrower than 25 mm"
+    },
+    {
+      "request_id": "q-faafe4aeb2d1dce8",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "medium",
+      "kind": "covered",
+      "start": 70,
+      "end": 136,
+      "quote": "Which bra would you recommend if I want a medium level of support?"
+    },
+    {
+      "request_id": "q-e09f60e4c1e28a1d",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "hoodless",
+      "kind": "covered",
+      "start": 0,
+      "end": 64,
+      "quote": "I use a rain hat. Do you have a rain jacket made without a hood?"
+    },
+    {
+      "request_id": "q-ec573a3df6d25083",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "kind": "derivable",
+      "start": 0,
+      "end": 78,
+      "quote": "Do you carry a bra where each strap is at least 2.5 cm across at the shoulder?"
+    },
+    {
+      "request_id": "q-bd98e4d1a6a7dc70",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "kind": "missing_value",
+      "start": 13,
+      "end": 48,
+      "quote": "Rain shell with underarm mesh vents"
+    },
+    {
+      "request_id": "q-bd98e4d1a6a7dc70",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "fixed",
+      "kind": "covered",
+      "start": 50,
+      "end": 102,
+      "quote": "Which rain jacket has a hood that can’t be detached?"
+    },
+    {
+      "request_id": "q-7ba68b0d8b0fa541",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "kind": "missing_value",
+      "start": 0,
+      "end": 42,
+      "quote": "Which bra has the pads sewn into the cups?"
+    },
+    {
+      "request_id": "q-7ba68b0d8b0fa541",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "medium",
+      "kind": "covered",
+      "start": 44,
+      "end": 110,
+      "quote": "Which bra would you recommend if I want a medium level of support?"
+    },
+    {
+      "request_id": "q-6175fa2e0293b8a3",
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "kind": "derivable",
+      "start": 14,
+      "end": 67,
+      "quote": "Rain shell weighing 300 g or more with its stuff sack"
+    },
+    {
+      "request_id": "q-6175fa2e0293b8a3",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "fixed",
+      "kind": "covered",
+      "start": 69,
+      "end": 112,
+      "quote": "Rain shell with a permanently attached hood"
+    },
+    {
+      "request_id": "q-c6d16120b30645c2",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "removable pads",
+      "kind": "covered",
+      "start": 13,
+      "end": 74,
+      "quote": "Which bra lets me take the pads out of the cups to wash them?"
+    },
+    {
+      "request_id": "q-c6d16120b30645c2",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wired",
+      "kind": "covered",
+      "start": 76,
+      "end": 101,
+      "quote": "Sports bra with underwire"
+    },
+    {
+      "request_id": "q-f5f3f9fe32778560",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 40,
+      "quote": "Rain shell with hook-and-loop wrist tabs"
+    },
+    {
+      "request_id": "q-7a4c66cb1e68c0fc",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wire-free",
+      "kind": "covered",
+      "start": 13,
+      "end": 41,
+      "quote": "Sports bra without underwire"
+    },
+    {
+      "request_id": "q-5c8c6b631c43b32c",
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "value": "critical seams only",
+      "kind": "covered",
+      "start": 14,
+      "end": 59,
+      "quote": "Rain shell with taping on critical seams only"
+    },
+    {
+      "request_id": "q-5c8c6b631c43b32c",
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "kind": "derivable",
+      "start": 61,
+      "end": 146,
+      "quote": "Which rain jacket weighs at least 300 grams when you weigh it together with its sack?"
+    },
+    {
+      "request_id": "q-6b5a655b4a749253",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "high",
+      "kind": "covered",
+      "start": 14,
+      "end": 76,
+      "quote": "Which bra offers a high level of support when I’m doing jumps?"
+    },
+    {
+      "request_id": "q-6b5a655b4a749253",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "kind": "missing_value",
+      "start": 78,
+      "end": 145,
+      "quote": "Could you point me to a sports bra that has no padding in the cups?"
+    },
+    {
+      "request_id": "q-b94e423f89bb07a1",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "zippered",
+      "kind": "covered",
+      "start": 0,
+      "end": 45,
+      "quote": "Rain shell with underarm zippers for climbing"
+    },
+    {
+      "request_id": "q-b94e423f89bb07a1",
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "value": "critical seams only",
+      "kind": "covered",
+      "start": 47,
+      "end": 92,
+      "quote": "Rain shell with taping on critical seams only"
+    },
+    {
+      "request_id": "q-75b9e55f54a362aa",
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "racerback",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 24,
+      "quote": "Racerback bra for sports"
+    },
+    {
+      "request_id": "q-75b9e55f54a362aa",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "light",
+      "kind": "covered",
+      "start": 26,
+      "end": 65,
+      "quote": "Light-support sports bra for stretching"
+    },
+    {
+      "request_id": "q-c6686288713ed9b0",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "detachable",
+      "kind": "covered",
+      "start": 0,
+      "end": 57,
+      "quote": "Does any rain jacket have a hood I can remove completely?"
+    },
+    {
+      "request_id": "q-4a65968dff56701a",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wired",
+      "kind": "covered",
+      "start": 0,
+      "end": 25,
+      "quote": "Sports bra with underwire"
+    },
+    {
+      "request_id": "q-e71f2ffe3e163e3a",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "kind": "missing_attribute",
+      "start": 14,
+      "end": 51,
+      "quote": "Rain jacket with snap-fastening cuffs"
+    },
+    {
+      "request_id": "q-e71f2ffe3e163e3a",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "detachable",
+      "kind": "covered",
+      "start": 53,
+      "end": 110,
+      "quote": "Does any rain jacket have a hood I can remove completely?"
+    },
+    {
+      "request_id": "q-65b9a3e41c3df23b",
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "kind": "missing_attribute",
+      "start": 14,
+      "end": 102,
+      "quote": "Is there a bra where the two straps run straight down the back, parallel to one another?"
+    },
+    {
+      "request_id": "q-65b9a3e41c3df23b",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "light",
+      "kind": "covered",
+      "start": 104,
+      "end": 174,
+      "quote": "Do you have a bra with light support that I can wear for my stretches?"
+    },
+    {
+      "request_id": "q-e2ae0bbb99cbed8f",
+      "family": "rain_shells",
+      "key": "",
+      "value": "",
+      "kind": "unresolved",
+      "start": 0,
+      "end": 38,
+      "quote": "Do you have the one with more support?"
+    },
+    {
+      "request_id": "q-0801152d42c7ad4b",
+      "family": "sports_bras",
+      "key": "",
+      "value": "",
+      "kind": "unresolved",
+      "start": 0,
+      "end": 43,
+      "quote": "I prefer something that opens at the front."
+    },
+    {
+      "request_id": "q-a7af9be8ea3dc069",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "none",
+      "kind": "missing_value",
+      "start": 14,
+      "end": 76,
+      "quote": "Which shell comes without ventilation openings under the arms?"
+    },
+    {
+      "request_id": "q-40d02e5eac18415a",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "kind": "missing_value",
+      "start": 0,
+      "end": 29,
+      "quote": "Sports bra with unpadded cups"
+    },
+    {
+      "request_id": "q-b30e4e51ff6e6ec2",
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "value": "fully taped",
+      "kind": "covered",
+      "start": 14,
+      "end": 67,
+      "quote": "Which shell has seam tape covering every single seam?"
+    },
+    {
+      "request_id": "q-b30e4e51ff6e6ec2",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "detachable",
+      "kind": "covered",
+      "start": 69,
+      "end": 126,
+      "quote": "Does any rain jacket have a hood I can remove completely?"
+    },
+    {
+      "request_id": "q-b1d33009693807e0",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "medium",
+      "kind": "covered",
+      "start": 0,
+      "end": 32,
+      "quote": "Sports bra with moderate support"
+    },
+    {
+      "request_id": "q-b1d33009693807e0",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wired",
+      "kind": "covered",
+      "start": 34,
+      "end": 59,
+      "quote": "Sports bra with underwire"
+    },
+    {
+      "request_id": "q-494370f042d46dfa",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "fixed",
+      "kind": "covered",
+      "start": 0,
+      "end": 43,
+      "quote": "Rain shell with a permanently attached hood"
+    },
+    {
+      "request_id": "q-494370f042d46dfa",
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "kind": "derivable",
+      "start": 45,
+      "end": 98,
+      "quote": "Rain shell weighing 300 g or more with its stuff sack"
+    },
+    {
+      "request_id": "q-ff13d82e6da35a86",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "light",
+      "kind": "covered",
+      "start": 0,
+      "end": 70,
+      "quote": "Do you have a bra with light support that I can wear for my stretches?"
+    },
+    {
+      "request_id": "q-ff13d82e6da35a86",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wired",
+      "kind": "covered",
+      "start": 72,
+      "end": 124,
+      "quote": "Which of your sports bras has wiring under the cups?"
+    },
+    {
+      "request_id": "q-b068e99c5be812c2",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "hoodless",
+      "kind": "covered",
+      "start": 0,
+      "end": 44,
+      "quote": "Hoodless rain shell to wear with my rain hat"
+    },
+    {
+      "request_id": "q-7da7da394c3a8704",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "kind": "derivable",
+      "start": 14,
+      "end": 101,
+      "quote": "Which bra has straps that each measure less than 2.5 cm where they sit on the shoulder?"
+    },
+    {
+      "request_id": "q-2cb141e63a76921f",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "kind": "missing_value",
+      "start": 0,
+      "end": 63,
+      "quote": "Is there a jacket that has mesh for ventilation under the arms?"
+    },
+    {
+      "request_id": "q-2cb141e63a76921f",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "detachable",
+      "kind": "covered",
+      "start": 65,
+      "end": 98,
+      "quote": "Rain shell with a detachable hood"
+    },
+    {
+      "request_id": "q-0a01023279d1966b",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "kind": "derivable",
+      "start": 13,
+      "end": 91,
+      "quote": "Do you carry a bra where each strap is at least 2.5 cm across at the shoulder?"
+    },
+    {
+      "request_id": "q-0a01023279d1966b",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "kind": "missing_value",
+      "start": 93,
+      "end": 135,
+      "quote": "Which bra has the pads sewn into the cups?"
+    },
+    {
+      "request_id": "q-6e967e4a7a89a4bc",
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "kind": "derivable",
+      "start": 13,
+      "end": 66,
+      "quote": "Rain shell weighing 300 g or more with its stuff sack"
+    },
+    {
+      "request_id": "q-6e967e4a7a89a4bc",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "kind": "missing_attribute",
+      "start": 68,
+      "end": 105,
+      "quote": "Rain jacket with snap-fastening cuffs"
+    },
+    {
+      "request_id": "q-9235237bba687017",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "kind": "missing_value",
+      "start": 14,
+      "end": 49,
+      "quote": "Sports bra with padding stitched in"
+    },
+    {
+      "request_id": "q-9235237bba687017",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "light",
+      "kind": "covered",
+      "start": 51,
+      "end": 90,
+      "quote": "Light-support sports bra for stretching"
+    },
+    {
+      "request_id": "q-67956115d09bd6f5",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "kind": "missing_attribute",
+      "start": 14,
+      "end": 54,
+      "quote": "Rain shell with hook-and-loop wrist tabs"
+    },
+    {
+      "request_id": "q-92a8200349738a92",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "removable pads",
+      "kind": "covered",
+      "start": 13,
+      "end": 59,
+      "quote": "Sports bra with cup pads removable for washing"
+    },
+    {
+      "request_id": "q-084029872caa8ffa",
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "value": "critical seams only",
+      "kind": "covered",
+      "start": 14,
+      "end": 96,
+      "quote": "Which jacket has tape on just the critical seams, leaving the other seams untaped?"
+    },
+    {
+      "request_id": "q-084029872caa8ffa",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "fixed",
+      "kind": "covered",
+      "start": 98,
+      "end": 150,
+      "quote": "Which rain jacket has a hood that can’t be detached?"
+    },
+    {
+      "request_id": "q-ff8874db1cf3aced",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wire-free",
+      "kind": "covered",
+      "start": 0,
+      "end": 61,
+      "quote": "Could you help me find a sports bra that doesn’t have a wire?"
+    },
+    {
+      "request_id": "q-ff8874db1cf3aced",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "removable pads",
+      "kind": "covered",
+      "start": 63,
+      "end": 109,
+      "quote": "Sports bra with cup pads removable for washing"
+    },
+    {
+      "request_id": "q-95d362e81c1498c6",
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "zippered",
+      "kind": "covered",
+      "start": 0,
+      "end": 45,
+      "quote": "Rain shell with underarm zippers for climbing"
+    },
+    {
+      "request_id": "q-95d362e81c1498c6",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "hoodless",
+      "kind": "covered",
+      "start": 47,
+      "end": 91,
+      "quote": "Hoodless rain shell to wear with my rain hat"
+    },
+    {
+      "request_id": "q-ac95f1a32fa3a192",
+      "family": "sports_bras",
+      "key": "support_level",
+      "value": "high",
+      "kind": "covered",
+      "start": 0,
+      "end": 35,
+      "quote": "High-support sports bra for jumping"
+    },
+    {
+      "request_id": "q-ac95f1a32fa3a192",
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "kind": "derivable",
+      "start": 37,
+      "end": 92,
+      "quote": "Sports bra with each shoulder strap 25 mm wide or wider"
+    },
+    {
+      "request_id": "q-571833bb711ebf60",
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "value": "detachable",
+      "kind": "covered",
+      "start": 0,
+      "end": 57,
+      "quote": "Does any rain jacket have a hood I can remove completely?"
+    },
+    {
+      "request_id": "q-23a2da2206197217",
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "racerback",
+      "kind": "missing_attribute",
+      "start": 14,
+      "end": 38,
+      "quote": "Racerback bra for sports"
+    },
+    {
+      "request_id": "q-1a49351c6d6b2964",
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 52,
+      "quote": "Which shell has cuffs I can close with a press stud?"
+    },
+    {
+      "request_id": "q-1a49351c6d6b2964",
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "kind": "derivable",
+      "start": 54,
+      "end": 107,
+      "quote": "Rain shell weighing 300 g or more with its stuff sack"
+    },
+    {
+      "request_id": "q-2a1461fa168934fa",
+      "family": "sports_bras",
+      "key": "underwire",
+      "value": "wired",
+      "kind": "covered",
+      "start": 0,
+      "end": 25,
+      "quote": "Sports bra with underwire"
+    },
+    {
+      "request_id": "q-2a1461fa168934fa",
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "kind": "missing_value",
+      "start": 27,
+      "end": 69,
+      "quote": "Which bra has the pads sewn into the cups?"
+    }
+  ],
+  "opportunities": [
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_value",
+      "value": "mesh panels"
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_value",
+      "value": "none"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "missing_value",
+      "value": "sewn-in pads"
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "missing_value",
+      "value": "unpadded"
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "kind": "derivable",
+      "value": ""
+    }
+  ],
+  "assignments": [
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "product_id": "8a06c2c6497795d6",
+      "record_id": "doc-8a06c2c6497795d6",
+      "start": 18,
+      "end": 51,
+      "quote": "Underarm ventilation: mesh panels"
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "product_id": "8a06c2c6497795d6",
+      "record_id": "doc-8a06c2c6497795d6",
+      "start": 52,
+      "end": 88,
+      "quote": "Hook-and-loop tabs adjust the cuffs."
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "under 300 g",
+      "product_id": "8a06c2c6497795d6",
+      "record_id": "doc-8a06c2c6497795d6",
+      "start": 122,
+      "end": 172,
+      "quote": "The packed shell weighs 245 g including its pouch."
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "product_id": "5de63a3e8ddd4a2e",
+      "record_id": "doc-5de63a3e8ddd4a2e",
+      "start": 18,
+      "end": 43,
+      "quote": "Cup padding: sewn-in pads"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "product_id": "5de63a3e8ddd4a2e",
+      "record_id": "doc-5de63a3e8ddd4a2e",
+      "start": 44,
+      "end": 104,
+      "quote": "Two uncrossed straight straps attach separately at the back."
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "product_id": "5de63a3e8ddd4a2e",
+      "record_id": "doc-5de63a3e8ddd4a2e",
+      "start": 139,
+      "end": 197,
+      "quote": "Each shoulder strap measures 18 mm across at the shoulder."
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "none",
+      "product_id": "ba23a0ceedad4d92",
+      "record_id": "doc-ba23a0ceedad4d92",
+      "start": 46,
+      "end": 99,
+      "quote": "The underarm panels are closed with no vent openings."
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "product_id": "ba23a0ceedad4d92",
+      "record_id": "doc-ba23a0ceedad4d92",
+      "start": 100,
+      "end": 127,
+      "quote": "Cuff fastening: press studs"
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "product_id": "2eb41156c5a92d2e",
+      "record_id": "doc-2eb41156c5a92d2e",
+      "start": 53,
+      "end": 80,
+      "quote": "The bra uses unpadded cups."
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "racerback",
+      "product_id": "2eb41156c5a92d2e",
+      "record_id": "doc-2eb41156c5a92d2e",
+      "start": 81,
+      "end": 109,
+      "quote": "Back strap layout: racerback"
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "product_id": "44bda247d617645e",
+      "record_id": "doc-44bda247d617645e",
+      "start": 94,
+      "end": 130,
+      "quote": "Hook-and-loop tabs adjust the cuffs."
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "cross-back",
+      "product_id": "842a63c440126422",
+      "record_id": "doc-842a63c440126422",
+      "start": 91,
+      "end": 137,
+      "quote": "Two separate straps cross in an X at the back."
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "product_id": "91b23f5ba9c1f251",
+      "record_id": "doc-91b23f5ba9c1f251",
+      "start": 41,
+      "end": 88,
+      "quote": "Mesh panels under the arms provide ventilation."
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "product_id": "91b23f5ba9c1f251",
+      "record_id": "doc-91b23f5ba9c1f251",
+      "start": 89,
+      "end": 116,
+      "quote": "Cuff fastening: press studs"
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "product_id": "91b23f5ba9c1f251",
+      "record_id": "doc-91b23f5ba9c1f251",
+      "start": 153,
+      "end": 208,
+      "quote": "The garment and its stuff sack together weigh 0.328 kg."
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "product_id": "d06745f3b90853c8",
+      "record_id": "doc-d06745f3b90853c8",
+      "start": 52,
+      "end": 87,
+      "quote": "Sewn-in cup padding stays in place."
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "product_id": "d06745f3b90853c8",
+      "record_id": "doc-d06745f3b90853c8",
+      "start": 88,
+      "end": 120,
+      "quote": "Back strap layout: straight back"
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "product_id": "d06745f3b90853c8",
+      "record_id": "doc-d06745f3b90853c8",
+      "start": 159,
+      "end": 211,
+      "quote": "The width at the top of each shoulder strap is 3 cm."
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "none",
+      "product_id": "e602eed9a296a145",
+      "record_id": "doc-e602eed9a296a145",
+      "start": 54,
+      "end": 80,
+      "quote": "Underarm ventilation: none"
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "product_id": "e602eed9a296a145",
+      "record_id": "doc-e602eed9a296a145",
+      "start": 81,
+      "end": 134,
+      "quote": "The wrist openings tighten with hook-and-loop strips."
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "under 300 g",
+      "product_id": "e602eed9a296a145",
+      "record_id": "doc-e602eed9a296a145",
+      "start": 135,
+      "end": 174,
+      "quote": "Combined mass of shell and pouch: 245 g"
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "product_id": "407d21c13dcdbe4e",
+      "record_id": "doc-407d21c13dcdbe4e",
+      "start": 70,
+      "end": 91,
+      "quote": "Cup padding: unpadded"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "racerback",
+      "product_id": "407d21c13dcdbe4e",
+      "record_id": "doc-407d21c13dcdbe4e",
+      "start": 92,
+      "end": 129,
+      "quote": "The straps converge into a racerback."
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "product_id": "407d21c13dcdbe4e",
+      "record_id": "doc-407d21c13dcdbe4e",
+      "start": 130,
+      "end": 167,
+      "quote": "Width of one strap at shoulder: 18 mm"
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "product_id": "f97cabf88e15f9f2",
+      "record_id": "doc-f97cabf88e15f9f2",
+      "start": 79,
+      "end": 106,
+      "quote": "Cuff fastening: press studs"
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "product_id": "f97cabf88e15f9f2",
+      "record_id": "doc-f97cabf88e15f9f2",
+      "start": 132,
+      "end": 187,
+      "quote": "The garment and its stuff sack together weigh 0.328 kg."
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "cross-back",
+      "product_id": "4b06a2cb91b0887c",
+      "record_id": "doc-4b06a2cb91b0887c",
+      "start": 93,
+      "end": 122,
+      "quote": "Back strap layout: cross-back"
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "product_id": "4b06a2cb91b0887c",
+      "record_id": "doc-4b06a2cb91b0887c",
+      "start": 153,
+      "end": 211,
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder."
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "product_id": "4770198f37e8fd77",
+      "record_id": "doc-4770198f37e8fd77",
+      "start": 67,
+      "end": 100,
+      "quote": "Underarm ventilation: mesh panels"
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "product_id": "4770198f37e8fd77",
+      "record_id": "doc-4770198f37e8fd77",
+      "start": 101,
+      "end": 137,
+      "quote": "Hook-and-loop tabs adjust the cuffs."
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "under 300 g",
+      "product_id": "4770198f37e8fd77",
+      "record_id": "doc-4770198f37e8fd77",
+      "start": 187,
+      "end": 226,
+      "quote": "Combined mass of shell and pouch: 245 g"
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "product_id": "8236b04beb74d68d",
+      "record_id": "doc-8236b04beb74d68d",
+      "start": 69,
+      "end": 94,
+      "quote": "Cup padding: sewn-in pads"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "product_id": "8236b04beb74d68d",
+      "record_id": "doc-8236b04beb74d68d",
+      "start": 95,
+      "end": 155,
+      "quote": "Two uncrossed straight straps attach separately at the back."
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "product_id": "8236b04beb74d68d",
+      "record_id": "doc-8236b04beb74d68d",
+      "start": 191,
+      "end": 228,
+      "quote": "Width of one strap at shoulder: 18 mm"
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "none",
+      "product_id": "181ae8bcf2934371",
+      "record_id": "doc-181ae8bcf2934371",
+      "start": 46,
+      "end": 74,
+      "quote": "There are no underarm vents."
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "product_id": "181ae8bcf2934371",
+      "record_id": "doc-181ae8bcf2934371",
+      "start": 100,
+      "end": 155,
+      "quote": "The garment and its stuff sack together weigh 0.328 kg."
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "product_id": "9c888febb721f734",
+      "record_id": "doc-9c888febb721f734",
+      "start": 53,
+      "end": 80,
+      "quote": "The bra uses unpadded cups."
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "product_id": "9c888febb721f734",
+      "record_id": "doc-9c888febb721f734",
+      "start": 111,
+      "end": 163,
+      "quote": "The width at the top of each shoulder strap is 3 cm."
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "under 300 g",
+      "product_id": "117f26d246dd5183",
+      "record_id": "doc-117f26d246dd5183",
+      "start": 168,
+      "end": 207,
+      "quote": "Combined mass of shell and pouch: 245 g"
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "product_id": "21b3d6f01d440ece",
+      "record_id": "doc-21b3d6f01d440ece",
+      "start": 161,
+      "end": 198,
+      "quote": "Width of one strap at shoulder: 18 mm"
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "product_id": "47534ac4003618ad",
+      "record_id": "doc-47534ac4003618ad",
+      "start": 41,
+      "end": 80,
+      "quote": "The underarm air inlets use fixed mesh."
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "product_id": "47534ac4003618ad",
+      "record_id": "doc-47534ac4003618ad",
+      "start": 81,
+      "end": 110,
+      "quote": "Press studs secure each cuff."
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "product_id": "47534ac4003618ad",
+      "record_id": "doc-47534ac4003618ad",
+      "start": 136,
+      "end": 186,
+      "quote": "The packed shell weighs 328 g including its pouch."
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "product_id": "313b56284508dcde",
+      "record_id": "doc-313b56284508dcde",
+      "start": 52,
+      "end": 87,
+      "quote": "Sewn-in cup padding stays in place."
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "product_id": "313b56284508dcde",
+      "record_id": "doc-313b56284508dcde",
+      "start": 88,
+      "end": 147,
+      "quote": "The shoulder straps run straight down the back in parallel."
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "product_id": "313b56284508dcde",
+      "record_id": "doc-313b56284508dcde",
+      "start": 178,
+      "end": 236,
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder."
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "product_id": "5d945ae85e004811",
+      "record_id": "doc-5d945ae85e004811",
+      "start": 54,
+      "end": 83,
+      "quote": "Cuff fastening: hook-and-loop"
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "under 300 g",
+      "product_id": "5d945ae85e004811",
+      "record_id": "doc-5d945ae85e004811",
+      "start": 133,
+      "end": 172,
+      "quote": "Combined mass of shell and pouch: 245 g"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "racerback",
+      "product_id": "6b3d84c9fb08cf54",
+      "record_id": "doc-6b3d84c9fb08cf54",
+      "start": 70,
+      "end": 98,
+      "quote": "Back strap layout: racerback"
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "product_id": "6b3d84c9fb08cf54",
+      "record_id": "doc-6b3d84c9fb08cf54",
+      "start": 142,
+      "end": 179,
+      "quote": "Width of one strap at shoulder: 18 mm"
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "product_id": "fd0acf4e635d2133",
+      "record_id": "doc-fd0acf4e635d2133",
+      "start": 75,
+      "end": 104,
+      "quote": "Press studs secure each cuff."
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "product_id": "fd0acf4e635d2133",
+      "record_id": "doc-fd0acf4e635d2133",
+      "start": 130,
+      "end": 185,
+      "quote": "The garment and its stuff sack together weigh 0.328 kg."
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "cross-back",
+      "product_id": "20e852e08891414b",
+      "record_id": "doc-20e852e08891414b",
+      "start": 79,
+      "end": 125,
+      "quote": "Two separate straps cross in an X at the back."
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "product_id": "20e852e08891414b",
+      "record_id": "doc-20e852e08891414b",
+      "start": 156,
+      "end": 214,
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder."
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "product_id": "2c96671c628b6950",
+      "record_id": "doc-2c96671c628b6950",
+      "start": 67,
+      "end": 106,
+      "quote": "The underarm air inlets use fixed mesh."
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "product_id": "2c96671c628b6950",
+      "record_id": "doc-2c96671c628b6950",
+      "start": 107,
+      "end": 136,
+      "quote": "Cuff fastening: hook-and-loop"
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "under 300 g",
+      "product_id": "2c96671c628b6950",
+      "record_id": "doc-2c96671c628b6950",
+      "start": 186,
+      "end": 225,
+      "quote": "Combined mass of shell and pouch: 245 g"
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "product_id": "082fa6fb6e0ca19d",
+      "record_id": "doc-082fa6fb6e0ca19d",
+      "start": 69,
+      "end": 113,
+      "quote": "Pads are stitched permanently into the cups."
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "product_id": "082fa6fb6e0ca19d",
+      "record_id": "doc-082fa6fb6e0ca19d",
+      "start": 114,
+      "end": 146,
+      "quote": "Back strap layout: straight back"
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "product_id": "082fa6fb6e0ca19d",
+      "record_id": "doc-082fa6fb6e0ca19d",
+      "start": 190,
+      "end": 227,
+      "quote": "Width of one strap at shoulder: 18 mm"
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "none",
+      "product_id": "7a0c76c0fc5b5c72",
+      "record_id": "doc-7a0c76c0fc5b5c72",
+      "start": 18,
+      "end": 44,
+      "quote": "Underarm ventilation: none"
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "product_id": "7a0c76c0fc5b5c72",
+      "record_id": "doc-7a0c76c0fc5b5c72",
+      "start": 45,
+      "end": 74,
+      "quote": "Press studs secure each cuff."
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "product_id": "7a0c76c0fc5b5c72",
+      "record_id": "doc-7a0c76c0fc5b5c72",
+      "start": 100,
+      "end": 155,
+      "quote": "The garment and its stuff sack together weigh 0.328 kg."
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "product_id": "9c3d3844b73272a4",
+      "record_id": "doc-9c3d3844b73272a4",
+      "start": 18,
+      "end": 39,
+      "quote": "Cup padding: unpadded"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "racerback",
+      "product_id": "9c3d3844b73272a4",
+      "record_id": "doc-9c3d3844b73272a4",
+      "start": 40,
+      "end": 92,
+      "quote": "A central racerback panel joins the shoulder straps."
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "product_id": "9c3d3844b73272a4",
+      "record_id": "doc-9c3d3844b73272a4",
+      "start": 123,
+      "end": 181,
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder."
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "product_id": "e5c94de3ad42437a",
+      "record_id": "doc-e5c94de3ad42437a",
+      "start": 79,
+      "end": 108,
+      "quote": "Cuff fastening: hook-and-loop"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "cross-back",
+      "product_id": "7b4e943dea928509",
+      "record_id": "doc-7b4e943dea928509",
+      "start": 96,
+      "end": 125,
+      "quote": "Back strap layout: cross-back"
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "product_id": "6f19dcbecb83ee74",
+      "record_id": "doc-6f19dcbecb83ee74",
+      "start": 52,
+      "end": 85,
+      "quote": "Underarm ventilation: mesh panels"
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "product_id": "6f19dcbecb83ee74",
+      "record_id": "doc-6f19dcbecb83ee74",
+      "start": 86,
+      "end": 115,
+      "quote": "Press studs secure each cuff."
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "product_id": "3a31d387d533acb0",
+      "record_id": "doc-3a31d387d533acb0",
+      "start": 69,
+      "end": 94,
+      "quote": "Cup padding: sewn-in pads"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "product_id": "3a31d387d533acb0",
+      "record_id": "doc-3a31d387d533acb0",
+      "start": 95,
+      "end": 154,
+      "quote": "The shoulder straps run straight down the back in parallel."
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "none",
+      "product_id": "d9432dd89a09aa1c",
+      "record_id": "doc-d9432dd89a09aa1c",
+      "start": 46,
+      "end": 74,
+      "quote": "There are no underarm vents."
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "product_id": "d9432dd89a09aa1c",
+      "record_id": "doc-d9432dd89a09aa1c",
+      "start": 75,
+      "end": 104,
+      "quote": "Cuff fastening: hook-and-loop"
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "under 300 g",
+      "product_id": "d9432dd89a09aa1c",
+      "record_id": "doc-d9432dd89a09aa1c",
+      "start": 152,
+      "end": 202,
+      "quote": "The packed shell weighs 245 g including its pouch."
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "product_id": "d27ad442db3dbd95",
+      "record_id": "doc-d27ad442db3dbd95",
+      "start": 53,
+      "end": 81,
+      "quote": "The cups contain no padding."
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "racerback",
+      "product_id": "d27ad442db3dbd95",
+      "record_id": "doc-d27ad442db3dbd95",
+      "start": 82,
+      "end": 110,
+      "quote": "Back strap layout: racerback"
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "product_id": "d27ad442db3dbd95",
+      "record_id": "doc-d27ad442db3dbd95",
+      "start": 154,
+      "end": 212,
+      "quote": "Each shoulder strap measures 18 mm across at the shoulder."
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "product_id": "dfe9d34fa2ffacb3",
+      "record_id": "doc-dfe9d34fa2ffacb3",
+      "start": 94,
+      "end": 126,
+      "quote": "The wrist tabs close with snaps."
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "product_id": "dfe9d34fa2ffacb3",
+      "record_id": "doc-dfe9d34fa2ffacb3",
+      "start": 127,
+      "end": 166,
+      "quote": "Combined mass of shell and pouch: 328 g"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "cross-back",
+      "product_id": "180d1b872d87210b",
+      "record_id": "doc-180d1b872d87210b",
+      "start": 91,
+      "end": 137,
+      "quote": "Two separate straps cross in an X at the back."
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "product_id": "180d1b872d87210b",
+      "record_id": "doc-180d1b872d87210b",
+      "start": 138,
+      "end": 175,
+      "quote": "Width of one strap at shoulder: 30 mm"
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "mesh panels",
+      "product_id": "30c5884d148596cb",
+      "record_id": "doc-30c5884d148596cb",
+      "start": 41,
+      "end": 80,
+      "quote": "The underarm air inlets use fixed mesh."
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "hook-and-loop",
+      "product_id": "30c5884d148596cb",
+      "record_id": "doc-30c5884d148596cb",
+      "start": 81,
+      "end": 110,
+      "quote": "Cuff fastening: hook-and-loop"
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "under 300 g",
+      "product_id": "30c5884d148596cb",
+      "record_id": "doc-30c5884d148596cb",
+      "start": 144,
+      "end": 199,
+      "quote": "The garment and its stuff sack together weigh 0.245 kg."
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "sewn-in pads",
+      "product_id": "2d57e69d3a0c9816",
+      "record_id": "doc-2d57e69d3a0c9816",
+      "start": 52,
+      "end": 96,
+      "quote": "Pads are stitched permanently into the cups."
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "straight back",
+      "product_id": "2d57e69d3a0c9816",
+      "record_id": "doc-2d57e69d3a0c9816",
+      "start": 97,
+      "end": 129,
+      "quote": "Back strap layout: straight back"
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "under 25 mm",
+      "product_id": "2d57e69d3a0c9816",
+      "record_id": "doc-2d57e69d3a0c9816",
+      "start": 164,
+      "end": 218,
+      "quote": "The width at the top of each shoulder strap is 1.8 cm."
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "value": "none",
+      "product_id": "449bc54df217b881",
+      "record_id": "doc-449bc54df217b881",
+      "start": 51,
+      "end": 77,
+      "quote": "Underarm ventilation: none"
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "value": "press studs",
+      "product_id": "449bc54df217b881",
+      "record_id": "doc-449bc54df217b881",
+      "start": 78,
+      "end": 107,
+      "quote": "Press studs secure each cuff."
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_weight_band",
+      "value": "300 g or more",
+      "product_id": "449bc54df217b881",
+      "record_id": "doc-449bc54df217b881",
+      "start": 144,
+      "end": 183,
+      "quote": "Combined mass of shell and pouch: 328 g"
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "value": "unpadded",
+      "product_id": "949487d4802e8a39",
+      "record_id": "doc-949487d4802e8a39",
+      "start": 65,
+      "end": 86,
+      "quote": "Cup padding: unpadded"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "value": "racerback",
+      "product_id": "949487d4802e8a39",
+      "record_id": "doc-949487d4802e8a39",
+      "start": 87,
+      "end": 124,
+      "quote": "The straps converge into a racerback."
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_band",
+      "value": "25 mm or wider",
+      "product_id": "949487d4802e8a39",
+      "record_id": "doc-949487d4802e8a39",
+      "start": 161,
+      "end": 198,
+      "quote": "Width of one strap at shoulder: 30 mm"
+    }
+  ],
+  "errors": []
+}

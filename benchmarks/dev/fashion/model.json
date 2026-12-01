@@ -1,0 +1,149 @@
+{
+  "category": "fashion",
+  "version": "experiment-v3",
+  "synthetic": true,
+  "assessment_scope": "schema_only",
+  "demand_unit": "sampled_queries",
+  "observation_period": "synthetic",
+  "categories": [
+    "rain_shells",
+    "sports_bras"
+  ],
+  "category_labels": {
+    "rain_shells": "Rain shells",
+    "sports_bras": "Sports bras"
+  },
+  "facets": [
+    {
+      "key": "hood_attachment",
+      "label": "Hood attachment",
+      "aliases": [
+        "hood type",
+        "hood configuration"
+      ],
+      "values": [
+        "fixed",
+        "detachable",
+        "hoodless"
+      ],
+      "definition": "Hood attachment",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "rain_shells"
+      ]
+    },
+    {
+      "key": "underarm_vents",
+      "label": "Underarm ventilation",
+      "aliases": [
+        "pit vents",
+        "underarm openings"
+      ],
+      "values": [
+        "zippered"
+      ],
+      "definition": "Underarm ventilation",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "rain_shells"
+      ]
+    },
+    {
+      "key": "seam_taping",
+      "label": "Seam taping",
+      "aliases": [
+        "taped construction",
+        "seam sealing coverage"
+      ],
+      "values": [
+        "fully taped",
+        "critical seams only"
+      ],
+      "definition": "Seam taping",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "rain_shells"
+      ]
+    },
+    {
+      "key": "packed_mass_with_pouch",
+      "label": "Combined mass of shell and pouch",
+      "values": [
+        "245 g",
+        "328 g"
+      ],
+      "aliases": [],
+      "definition": "Combined mass of shell and pouch",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "rain_shells"
+      ]
+    },
+    {
+      "key": "support_level",
+      "label": "Manufacturer support level",
+      "aliases": [
+        "impact rating",
+        "support rating"
+      ],
+      "values": [
+        "light",
+        "medium",
+        "high"
+      ],
+      "definition": "Manufacturer support level",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "sports_bras"
+      ]
+    },
+    {
+      "key": "cup_padding",
+      "label": "Cup padding",
+      "aliases": [
+        "cup inserts",
+        "pad construction"
+      ],
+      "values": [
+        "removable pads"
+      ],
+      "definition": "Cup padding",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "sports_bras"
+      ]
+    },
+    {
+      "key": "underwire",
+      "label": "Underwire construction",
+      "aliases": [
+        "wire support",
+        "cup wiring"
+      ],
+      "values": [
+        "wired",
+        "wire-free"
+      ],
+      "definition": "Underwire construction",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "sports_bras"
+      ]
+    },
+    {
+      "key": "shoulder_strap_width",
+      "label": "Width of one strap at shoulder",
+      "values": [
+        "18 mm",
+        "30 mm"
+      ],
+      "aliases": [],
+      "definition": "Width of one strap at shoulder",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "sports_bras"
+      ]
+    }
+  ],
+  "assignments": []
+}

@@ -95,6 +95,10 @@ examples use synthetic data; they demonstrate integration, not model accuracy.
 
 ## Build on it
 
+The [experimental study](experiments/README.md) includes a frozen multilingual development corpus,
+a separately held test set, reproducible scoring and an offline comparison of evidence retrieval.
+The [first development report](experiments/results/b0-dev/report.md) measures the rules baseline.
+
 - [**Bring your own data**](docs/getting-started.md#prepare-your-own-files) — prepare a catalog model and requests, then preview a Benchmark before enabling inference.
 - [**Shopify + Gorgias**](docs/shopify-gorgias.md) — a separate offline commerce demo and read-only account connectors.
 - [**Python SDK**](docs/sdk.md) — typed evidence contracts, separately installed extensions and durable local extraction.

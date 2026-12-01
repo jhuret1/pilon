@@ -1,0 +1,25 @@
+# Dépendances facultatives de l’étude. Installer le projet PILON séparément.
+# Le rejeu des classements publiés ne charge aucun modèle de recherche.
+#
+# Environnement observé pour les mesures E5 : Python 3.13.3, CPU, deux threads
+# intra-op. Installer la roue CPU dans le même environnement avant ce fichier :
+# python -m pip install torch==2.11.0+cpu --index-url https://download.pytorch.org/whl/cpu
+# python -m pip install -r experiments/requirements-study.txt
+# Le lanceur .cmd vise Windows. Une autre plateforme peut nécessiter un autre
+# binaire PyTorch ; documenter ce changement lors d’une nouvelle mesure.
+torch==2.11.0+cpu
+transformers==5.1.0
+langextract==1.7.1
+
+# Snapshot E5 à fournir localement avant l’inférence :
+# intfloat/multilingual-e5-small @ 614241f622f53c4eeff9890bdc4f31cfecc418b3
+# SHA-256 de l’arborescence vérifiée :
+# ce5aea491fdcec8d2775f0232959cb25017a5dcdb298c37f044b35d0f6fb5369
+#
+# Garde de l’archive chiffrée, uniquement sur le poste d’évaluation :
+# python -m pip install cryptography
+#
+# Composants envisagés pour B2/P3, sans mesure de qualité publiée :
+# python -m pip install bertopic umap-learn hdbscan
+# Les versions et bibliothèques compilées de ces composants sont à figer
+# sur la plateforme choisie avant de lancer une campagne comparative.

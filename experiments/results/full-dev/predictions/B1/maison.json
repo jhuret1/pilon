@@ -1,0 +1,4935 @@
+{
+  "assignments": [
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "1aa6f14d39c1c0a9",
+      "quote": "L’intérieur en acier inoxydable est sans revêtement.",
+      "record_id": "doc-1aa6f14d39c1c0a9",
+      "start": 54,
+      "value": "inox nu"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "product_id": "1aa6f14d39c1c0a9",
+      "quote": "Avec le manche en place, le passage au four est limité à 180 °C.",
+      "record_id": "supplier-1aa6f14d39c1c0a9",
+      "start": 66,
+      "value": "180 °C"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "fixation_du_manche",
+      "product_id": "1cb4282496a20ad2",
+      "quote": "Fixation du manche: amovible",
+      "record_id": "doc-1cb4282496a20ad2",
+      "start": 30,
+      "value": "amovible"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "fixation_du_manche",
+      "product_id": "b263e16bcf3d4a04",
+      "quote": "Fixation du manche: amovible",
+      "record_id": "doc-b263e16bcf3d4a04",
+      "start": 30,
+      "value": "amovible"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "fixation_du_manche",
+      "product_id": "ad3bd6cdea377dc0",
+      "quote": "Fixation du manche: amovible",
+      "record_id": "doc-ad3bd6cdea377dc0",
+      "start": 30,
+      "value": "amovible"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "ab694fd2c0928289",
+      "quote": "Diamètre au bord supérieur: 20 cm",
+      "record_id": "doc-ab694fd2c0928289",
+      "start": 30,
+      "value": "20 cm"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "72749f0d7fd36b3f",
+      "quote": "Le bord supérieur mesure 20 cm de diamètre.",
+      "record_id": "doc-72749f0d7fd36b3f",
+      "start": 30,
+      "value": "20 cm"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "1cb4282496a20ad2",
+      "quote": "Le bord supérieur mesure 20 cm de diamètre.",
+      "record_id": "doc-1cb4282496a20ad2",
+      "start": 30,
+      "value": "20 cm"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "0c2d30bc31c55d57",
+      "quote": "Mesurée en haut, la poêle fait 20 cm.",
+      "record_id": "doc-0c2d30bc31c55d57",
+      "start": 30,
+      "value": "20 cm"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "ad3bd6cdea377dc0",
+      "quote": "Mesurée en haut, la poêle fait 20 cm.",
+      "record_id": "doc-ad3bd6cdea377dc0",
+      "start": 30,
+      "value": "20 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "ab694fd2c0928289",
+      "quote": "Diamètre au bord supérieur: 20 cm",
+      "record_id": "doc-ab694fd2c0928289",
+      "start": 36,
+      "value": "20 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "72749f0d7fd36b3f",
+      "quote": "Le bord supérieur mesure 20 cm de diamètre.",
+      "record_id": "doc-72749f0d7fd36b3f",
+      "start": 36,
+      "value": "20 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "1cb4282496a20ad2",
+      "quote": "Le bord supérieur mesure 20 cm de diamètre.",
+      "record_id": "doc-1cb4282496a20ad2",
+      "start": 36,
+      "value": "20 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "0c2d30bc31c55d57",
+      "quote": "Mesurée en haut, la poêle fait 20 cm.",
+      "record_id": "doc-0c2d30bc31c55d57",
+      "start": 36,
+      "value": "20 cm"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "1aa6f14d39c1c0a9",
+      "quote": "L’intérieur en acier inoxydable est sans revêtement.",
+      "record_id": "doc-1aa6f14d39c1c0a9",
+      "start": 42,
+      "value": "inox nu"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "22727d647b989fb4",
+      "quote": "Surface en contact avec les aliments: inox nu",
+      "record_id": "doc-22727d647b989fb4",
+      "start": 42,
+      "value": "inox nu"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "411a5c317671c124",
+      "quote": "Surface en contact avec les aliments: inox nu",
+      "record_id": "doc-411a5c317671c124",
+      "start": 42,
+      "value": "inox nu"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "ab694fd2c0928289",
+      "quote": "Diamètre au bord supérieur: 20 cm",
+      "record_id": "doc-ab694fd2c0928289",
+      "start": 36,
+      "value": "20 cm"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "1aa6f14d39c1c0a9",
+      "quote": "L’intérieur en acier inoxydable est sans revêtement.",
+      "record_id": "doc-1aa6f14d39c1c0a9",
+      "start": 56,
+      "value": "inox nu"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "415f00e3f7bff49f",
+      "quote": "Surface en contact avec les aliments: inox nu",
+      "record_id": "doc-415f00e3f7bff49f",
+      "start": 36,
+      "value": "inox nu"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "1aa6f14d39c1c0a9",
+      "quote": "Diamètre au bord supérieur: 28 cm",
+      "record_id": "doc-1aa6f14d39c1c0a9",
+      "start": 27,
+      "value": "28 cm"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "415f00e3f7bff49f",
+      "quote": "Au bord supérieur, son diamètre atteint 28 cm.",
+      "record_id": "doc-415f00e3f7bff49f",
+      "start": 27,
+      "value": "28 cm"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "22727d647b989fb4",
+      "quote": "Diamètre au bord supérieur: 28 cm",
+      "record_id": "doc-22727d647b989fb4",
+      "start": 27,
+      "value": "28 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "product_id": "4fd1805d710398c7",
+      "quote": "Le fabricant autorise l’utilisation sur plaque à induction.",
+      "record_id": "doc-4fd1805d710398c7",
+      "start": 0,
+      "value": "unresolved"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "product_id": "71b7def7e36e31f4",
+      "quote": "Température maximale au four avec manche: 230 °C",
+      "record_id": "doc-71b7def7e36e31f4",
+      "start": 0,
+      "value": "unresolved"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "product_id": "1aa6f14d39c1c0a9",
+      "quote": "Avec le manche en place, le passage au four est limité à 180 °C.",
+      "record_id": "supplier-1aa6f14d39c1c0a9",
+      "start": 0,
+      "value": "unresolved"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "product_id": "22727d647b989fb4",
+      "quote": "Avec le manche en place, le passage au four est limité à 180 °C.",
+      "record_id": "supplier-22727d647b989fb4",
+      "start": 0,
+      "value": "unresolved"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "7a9f6c9df0280932",
+      "quote": "Surface en contact avec les aliments: fonte émaillée",
+      "record_id": "doc-7a9f6c9df0280932",
+      "start": 39,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "ab694fd2c0928289",
+      "quote": "La surface de cuisson est en fonte émaillée.",
+      "record_id": "doc-ab694fd2c0928289",
+      "start": 39,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "72749f0d7fd36b3f",
+      "quote": "Surface en contact avec les aliments: fonte émaillée",
+      "record_id": "doc-72749f0d7fd36b3f",
+      "start": 39,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "1cb4282496a20ad2",
+      "quote": "La surface de cuisson est en fonte émaillée.",
+      "record_id": "doc-1cb4282496a20ad2",
+      "start": 39,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "b263e16bcf3d4a04",
+      "quote": "La surface de cuisson est en fonte émaillée.",
+      "record_id": "doc-b263e16bcf3d4a04",
+      "start": 39,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "ad3bd6cdea377dc0",
+      "quote": "Mesurée en haut, la poêle fait 20 cm.",
+      "record_id": "supplier-ad3bd6cdea377dc0",
+      "start": 30,
+      "value": "20 cm"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "4fd1805d710398c7",
+      "quote": "Diamètre au bord supérieur: 24 cm",
+      "record_id": "doc-4fd1805d710398c7",
+      "start": 30,
+      "value": "24 cm"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "71b7def7e36e31f4",
+      "quote": "Le diamètre d’ouverture est de 24 cm.",
+      "record_id": "doc-71b7def7e36e31f4",
+      "start": 27,
+      "value": "24 cm"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "64f818afaf46c53f",
+      "quote": "Diamètre au bord supérieur: 24 cm",
+      "record_id": "doc-64f818afaf46c53f",
+      "start": 30,
+      "value": "24 cm"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "707a7e7c7ecad4d9",
+      "quote": "Diamètre au bord supérieur: 24 cm",
+      "record_id": "doc-707a7e7c7ecad4d9",
+      "start": 30,
+      "value": "24 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "product_id": "4fd1805d710398c7",
+      "quote": "Le fabricant autorise l’utilisation sur plaque à induction.",
+      "record_id": "doc-4fd1805d710398c7",
+      "start": 56,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "product_id": "1aa6f14d39c1c0a9",
+      "quote": "Compatibilité induction: oui",
+      "record_id": "doc-1aa6f14d39c1c0a9",
+      "start": 36,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "product_id": "64f818afaf46c53f",
+      "quote": "Compatibilité induction: oui",
+      "record_id": "doc-64f818afaf46c53f",
+      "start": 36,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "product_id": "22727d647b989fb4",
+      "quote": "Compatibilité induction: oui",
+      "record_id": "doc-22727d647b989fb4",
+      "start": 36,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "product_id": "d5f1315485c4cf69",
+      "quote": "Cette poêle convient aux foyers à induction.",
+      "record_id": "doc-d5f1315485c4cf69",
+      "start": 36,
+      "value": "oui"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "product_id": "ad3bd6cdea377dc0",
+      "quote": "Diamètre au bord supérieur: 28 cm",
+      "record_id": "doc-ad3bd6cdea377dc0",
+      "start": 27,
+      "value": "28 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "product_id": "ab694fd2c0928289",
+      "quote": "La température plafond au four est de 180 °C poignée montée.",
+      "record_id": "doc-ab694fd2c0928289",
+      "start": 54,
+      "value": "180 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "product_id": "58d7dc18218c05a2",
+      "quote": "La température plafond au four est de 180 °C poignée montée.",
+      "record_id": "doc-58d7dc18218c05a2",
+      "start": 54,
+      "value": "180 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "product_id": "0c2d30bc31c55d57",
+      "quote": "Température maximale au four avec manche: 180 °C",
+      "record_id": "doc-0c2d30bc31c55d57",
+      "start": 42,
+      "value": "180 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "7a9f6c9df0280932",
+      "quote": "Surface en contact avec les aliments: fonte émaillée",
+      "record_id": "doc-7a9f6c9df0280932",
+      "start": 36,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "ab694fd2c0928289",
+      "quote": "La surface de cuisson est en fonte émaillée.",
+      "record_id": "doc-ab694fd2c0928289",
+      "start": 36,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "72749f0d7fd36b3f",
+      "quote": "Surface en contact avec les aliments: fonte émaillée",
+      "record_id": "doc-72749f0d7fd36b3f",
+      "start": 36,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "product_id": "1cb4282496a20ad2",
+      "quote": "La surface de cuisson est en fonte émaillée.",
+      "record_id": "doc-1cb4282496a20ad2",
+      "start": 36,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "product_id": "4fd1805d710398c7",
+      "quote": "Le fabricant autorise l’utilisation sur plaque à induction.",
+      "record_id": "doc-4fd1805d710398c7",
+      "start": 0,
+      "value": "230 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "product_id": "71b7def7e36e31f4",
+      "quote": "Température maximale au four avec manche: 230 °C",
+      "record_id": "doc-71b7def7e36e31f4",
+      "start": 0,
+      "value": "230 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "product_id": "411a5c317671c124",
+      "quote": "Température maximale au four avec manche: 230 °C",
+      "record_id": "doc-411a5c317671c124",
+      "start": 0,
+      "value": "230 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "product_id": "72749f0d7fd36b3f",
+      "quote": "Température maximale au four avec manche: 230 °C",
+      "record_id": "doc-72749f0d7fd36b3f",
+      "start": 0,
+      "value": "230 °C"
+    },
+    {
+      "end": 90,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "product_id": "dbbd5d1ba2f77322",
+      "quote": "L’envers laisse voir le tissu principal sans seconde épaisseur rapportée.",
+      "record_id": "doc-dbbd5d1ba2f77322",
+      "start": 66,
+      "value": "sans doublure"
+    },
+    {
+      "end": 90,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "product_id": "5d33719567043b9d",
+      "quote": "Le panneau est confectionné sans doublure.",
+      "record_id": "doc-5d33719567043b9d",
+      "start": 66,
+      "value": "sans doublure"
+    },
+    {
+      "end": 90,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "product_id": "6eb0f7b8fa0a8ef7",
+      "quote": "L’envers laisse voir le tissu principal sans seconde épaisseur rapportée.",
+      "record_id": "doc-6eb0f7b8fa0a8ef7",
+      "start": 66,
+      "value": "sans doublure"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "product_id": "c52148b576b6b1d2",
+      "quote": "Type de tête du rideau: œillets",
+      "record_id": "doc-c52148b576b6b1d2",
+      "start": 36,
+      "value": "œillets"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "product_id": "c6d79f81d74070be",
+      "quote": "Type de tête du rideau: œillets",
+      "record_id": "doc-c6d79f81d74070be",
+      "start": 36,
+      "value": "œillets"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "product_id": "3eab259fda8a3268",
+      "quote": "Type de tête du rideau: œillets",
+      "record_id": "doc-3eab259fda8a3268",
+      "start": 36,
+      "value": "œillets"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "product_id": "6eb0f7b8fa0a8ef7",
+      "quote": "Type de tête du rideau: œillets",
+      "record_id": "doc-6eb0f7b8fa0a8ef7",
+      "start": 36,
+      "value": "œillets"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "product_id": "f3c2571147be291d",
+      "quote": "La tête est percée d’œillets pour le passage de la tringle.",
+      "record_id": "doc-f3c2571147be291d",
+      "start": 0,
+      "value": "œillets"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "product_id": "dbbd5d1ba2f77322",
+      "quote": "L’envers laisse voir le tissu principal sans seconde épaisseur rapportée.",
+      "record_id": "doc-dbbd5d1ba2f77322",
+      "start": 83,
+      "value": "sans doublure"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "product_id": "5d33719567043b9d",
+      "quote": "Le panneau est confectionné sans doublure.",
+      "record_id": "doc-5d33719567043b9d",
+      "start": 66,
+      "value": "sans doublure"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "product_id": "6eb0f7b8fa0a8ef7",
+      "quote": "L’envers laisse voir le tissu principal sans seconde épaisseur rapportée.",
+      "record_id": "doc-6eb0f7b8fa0a8ef7",
+      "start": 83,
+      "value": "sans doublure"
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "product_id": "c52148b576b6b1d2",
+      "quote": "Type de tête du rideau: œillets",
+      "record_id": "doc-c52148b576b6b1d2",
+      "start": 36,
+      "value": "œillets"
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "product_id": "c6d79f81d74070be",
+      "quote": "Type de tête du rideau: œillets",
+      "record_id": "doc-c6d79f81d74070be",
+      "start": 36,
+      "value": "œillets"
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "product_id": "3eab259fda8a3268",
+      "quote": "Type de tête du rideau: œillets",
+      "record_id": "doc-3eab259fda8a3268",
+      "start": 36,
+      "value": "œillets"
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "product_id": "6eb0f7b8fa0a8ef7",
+      "quote": "Des anneaux intégrés au tissu forment une tête à œillets.",
+      "record_id": "supplier-6eb0f7b8fa0a8ef7",
+      "start": 0,
+      "value": "œillets"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "product_id": "c52148b576b6b1d2",
+      "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+      "record_id": "doc-c52148b576b6b1d2",
+      "start": 56,
+      "value": "240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "product_id": "c6d79f81d74070be",
+      "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+      "record_id": "doc-c6d79f81d74070be",
+      "start": 56,
+      "value": "240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "product_id": "3eab259fda8a3268",
+      "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+      "record_id": "doc-3eab259fda8a3268",
+      "start": 56,
+      "value": "240 cm"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "product_id": "dbbd5d1ba2f77322",
+      "quote": "L’envers laisse voir le tissu principal sans seconde épaisseur rapportée.",
+      "record_id": "doc-dbbd5d1ba2f77322",
+      "start": 66,
+      "value": "sans doublure"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "product_id": "5d33719567043b9d",
+      "quote": "Le panneau est confectionné sans doublure.",
+      "record_id": "doc-5d33719567043b9d",
+      "start": 66,
+      "value": "sans doublure"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "product_id": "6eb0f7b8fa0a8ef7",
+      "quote": "L’envers laisse voir le tissu principal sans seconde épaisseur rapportée.",
+      "record_id": "doc-6eb0f7b8fa0a8ef7",
+      "start": 66,
+      "value": "sans doublure"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "product_id": "3eab259fda8a3268",
+      "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+      "record_id": "doc-3eab259fda8a3268",
+      "start": 36,
+      "value": "240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "product_id": "c5fedf3a860d4f9f",
+      "quote": "Longueur finie du bord supérieur à l’ourlet: 240 cm",
+      "record_id": "doc-c5fedf3a860d4f9f",
+      "start": 36,
+      "value": "240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "product_id": "c6d79f81d74070be",
+      "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+      "record_id": "doc-c6d79f81d74070be",
+      "start": 36,
+      "value": "240 cm"
+    },
+    {
+      "end": 36,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "product_id": "c52148b576b6b1d2",
+      "quote": "Type de tête du rideau: œillets",
+      "record_id": "doc-c52148b576b6b1d2",
+      "start": 24,
+      "value": "œillets"
+    },
+    {
+      "end": 36,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "product_id": "c6d79f81d74070be",
+      "quote": "Type de tête du rideau: œillets",
+      "record_id": "doc-c6d79f81d74070be",
+      "start": 24,
+      "value": "œillets"
+    },
+    {
+      "end": 36,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "product_id": "3eab259fda8a3268",
+      "quote": "Type de tête du rideau: œillets",
+      "record_id": "doc-3eab259fda8a3268",
+      "start": 24,
+      "value": "œillets"
+    }
+  ],
+  "case_ids": [
+    "q-f5a890c9655be361",
+    "q-42c713dddabb821b",
+    "q-a253ebc46e778b94",
+    "q-4866fb31f458d961",
+    "q-d18f3c8ddfd6b910",
+    "q-cc6e7aad2df53a72",
+    "q-80a67ef85db8ccfe",
+    "q-3dd9b6364b03d2a0",
+    "q-2d46d26e65794c7c",
+    "q-aeb7edd2c7c36aab",
+    "q-3d62ded5454ca761",
+    "q-b9cbf8579b371a7e",
+    "q-674d3f1d53243917",
+    "q-f83cc464b0b92ab0",
+    "q-a6da1453a2ad46dd",
+    "q-8eaab1effa98cfa1",
+    "q-e0ec3e6b0de09b8f",
+    "q-e0e33a65c7ece29b",
+    "q-a185f7af1fca603d",
+    "q-ac6828cda7b1de5c",
+    "q-28e1645a7dcdad60",
+    "q-56956716b380d323",
+    "q-afb82793939ea071",
+    "q-9d891e3211058182",
+    "q-cbdddf8650b3a771",
+    "q-5ebf6ab6717d28ca",
+    "q-ac9e82cc52ed68c7",
+    "q-0c2980f5f73bca26",
+    "q-e243a8b03d8f6e91",
+    "q-406401b9d299e83e",
+    "q-b2aba41835cbff6f",
+    "q-0314049c34bca42b",
+    "q-1007e47ac9bb645f",
+    "q-767121db9c947bcc",
+    "q-1e853c3d04baab64",
+    "q-cd9526851f832e58",
+    "q-cea347d5111faef6",
+    "q-7574311fccd2830b",
+    "q-fcee4eaa0ba7f147",
+    "q-c0f3dd2a6c5fb56c",
+    "q-179966a4967d9594",
+    "q-cdddab4dc1378033",
+    "q-45b2c100b2c95a0e",
+    "q-bc88f6126e91b856",
+    "q-6d6a320513fbdf42",
+    "q-d8b6015de9e1edba",
+    "q-428cb4015e3cbd69",
+    "q-6665a550cd96b077",
+    "q-56964c24a61742cb",
+    "q-4317d0c5e3242eaf",
+    "q-9f1dbb1186405e9e",
+    "q-dbdc95626df7c033",
+    "q-7f862dd107df9240",
+    "q-0a31c8cd736b926c",
+    "q-9a6b858253d4b336",
+    "q-2f386426ef1667ad",
+    "q-547ca6bfa5361d16",
+    "q-dce078b729a14f45",
+    "q-527e00cae7cbf5a0",
+    "q-2709f0558b7bdc13",
+    "q-7434c60b1bfc6e59",
+    "q-cfd61963017dcac2",
+    "q-c3dfaea5f06eedae",
+    "q-4357df07be519e49",
+    "q-dbf957a79493bbd7",
+    "q-bcf16b7912141cbd",
+    "q-5b56414dd9f5d5f5",
+    "q-6e130e04bab36eb0",
+    "q-3fa3b3a233de48b0",
+    "q-135535f6226f0fe0",
+    "q-9417b0983d7206a6",
+    "q-6a00b02ac85fc7bc",
+    "q-2def54f890f208bf",
+    "q-1be0b43445bda963",
+    "q-da7513e6268ee596",
+    "q-7b1b55b5e48c295d",
+    "q-209da2e1fa996e24",
+    "q-81c15d653f34997e",
+    "q-a850d019ec395708",
+    "q-f85f7870adbb1e51",
+    "q-5d6ca85ca9f4d911",
+    "q-299b4749c3d6c54d",
+    "q-79ee6f2d77a7c5a7",
+    "q-3c3cb073897ab7ea",
+    "q-5a111ee6c02b30d9",
+    "q-7ff2667a3ca2f189",
+    "q-bc7f25f1d179b352",
+    "q-82f6f1dcbd296927",
+    "q-bafcf183e2f89374",
+    "q-0a566292906855dc",
+    "q-de074039ce307c09",
+    "q-4dd25b1cc5c5a509",
+    "q-f9dfbf56e4fb4056",
+    "q-7c6a604b7d03b3d4",
+    "q-a6f5ffc30b068cc4",
+    "q-6d30601e2291df44",
+    "q-14deba6737520b7e",
+    "q-4ff1607759c2e5e2",
+    "q-b2ca1b296560226d",
+    "q-62d68b643fc87c90"
+  ],
+  "case_set_sha256": "3c669ddc07fc0addcbaff3643b769f716fd86fafa956cc74ae9a521f95b9fec1",
+  "criteria": [
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: non",
+      "request_id": "q-f5a890c9655be361",
+      "start": 50,
+      "value": "non"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: non",
+      "request_id": "q-a253ebc46e778b94",
+      "start": 56,
+      "value": "non"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: oui",
+      "request_id": "q-a253ebc46e778b94",
+      "start": 56,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche: 230 °C",
+      "request_id": "q-a253ebc46e778b94",
+      "start": 56,
+      "value": "230 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche: 180 °C",
+      "request_id": "q-a253ebc46e778b94",
+      "start": 56,
+      "value": "180 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur: 24 cm",
+      "request_id": "q-a253ebc46e778b94",
+      "start": 56,
+      "value": "24 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Poêle de cuisson — Sur quelle poêle puis-je enlever le manche ? ; Poêle de 28 cm mesurés au rebord",
+      "request_id": "q-d18f3c8ddfd6b910",
+      "start": 0,
+      "value": "28 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Poêle de cuisson — Sur quelle poêle puis-je enlever le manche ? ; Poêle de 28 cm mesurés au rebord",
+      "request_id": "q-d18f3c8ddfd6b910",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Poêle de cuisson — Sur quelle poêle puis-je enlever le manche ? ; Poêle de 28 cm mesurés au rebord",
+      "request_id": "q-d18f3c8ddfd6b910",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Poêle de cuisson — Sur quelle poêle puis-je enlever le manche ? ; Poêle de 28 cm mesurés au rebord",
+      "request_id": "q-d18f3c8ddfd6b910",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "tete_rideau",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-d18f3c8ddfd6b910",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "lot_panneaux",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-d18f3c8ddfd6b910",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "coloris_rideau",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-d18f3c8ddfd6b910",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-d18f3c8ddfd6b910",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Surface en contact avec les aliments: acier carbone nu",
+      "request_id": "q-80a67ef85db8ccfe",
+      "start": 56,
+      "value": "acier carbone nu"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "unresolved",
+      "quote": "Surface en contact avec les aliments: acier carbone nu",
+      "request_id": "q-80a67ef85db8ccfe",
+      "start": 56,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-80a67ef85db8ccfe",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 118,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "L’intérieur en acier inoxydable est sans revêtement.",
+      "request_id": "q-2d46d26e65794c7c",
+      "start": 54,
+      "value": "inox nu"
+    },
+    {
+      "end": 118,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Avec le manche en place, le passage au four est limité à 180 °C.",
+      "request_id": "q-2d46d26e65794c7c",
+      "start": 66,
+      "value": "180 °C"
+    },
+    {
+      "end": 118,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-2d46d26e65794c7c",
+      "start": 0,
+      "value": "200 °C"
+    },
+    {
+      "end": 118,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-2d46d26e65794c7c",
+      "start": 0,
+      "value": "acier inoxydable sans revêtement"
+    },
+    {
+      "end": 118,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-2d46d26e65794c7c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "fixation_du_manche",
+      "kind": "covered",
+      "quote": "Fixation du manche: amovible",
+      "request_id": "q-3d62ded5454ca761",
+      "start": 30,
+      "value": "amovible"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "kind": "missing_value",
+      "quote": "maximum au four avec poignée reste sous 200 °C",
+      "request_id": "q-3d62ded5454ca761",
+      "start": 56,
+      "value": "200 °C"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Laquelle mesure 20 centimètres de diamètre à l’ouverture ?",
+      "request_id": "q-a6da1453a2ad46dd",
+      "start": 30,
+      "value": "20 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "missing_value",
+      "quote": "Poêle compatible induction",
+      "request_id": "q-a6da1453a2ad46dd",
+      "start": 0,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "missing_value",
+      "quote": "Poêle compatible induction",
+      "request_id": "q-a6da1453a2ad46dd",
+      "start": 0,
+      "value": "non"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Poêle de 24 cm de diamètre à l’ouverture",
+      "request_id": "q-e0ec3e6b0de09b8f",
+      "start": 30,
+      "value": "24 cm"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "unresolved",
+      "quote": "Poêle à poignée non amovible",
+      "request_id": "q-e0ec3e6b0de09b8f",
+      "start": 66,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "poele",
+      "key": "",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-e0ec3e6b0de09b8f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "poele",
+      "key": "",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-e0ec3e6b0de09b8f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "poele",
+      "key": "",
+      "kind": "derivable",
+      "quote": "",
+      "request_id": "q-e0ec3e6b0de09b8f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: maison",
+      "request_id": "q-a185f7af1fca603d",
+      "start": 31,
+      "value": "maison"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: poele",
+      "request_id": "q-a185f7af1fca603d",
+      "start": 48,
+      "value": "poele"
+    },
+    {
+      "end": 78,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: oui",
+      "request_id": "q-a185f7af1fca603d",
+      "start": 0,
+      "value": "oui"
+    },
+    {
+      "end": 78,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: non",
+      "request_id": "q-a185f7af1fca603d",
+      "start": 0,
+      "value": "non"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur: 28 cm",
+      "request_id": "q-28e1645a7dcdad60",
+      "start": 36,
+      "value": "28 cm"
+    },
+    {
+      "end": 138,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Le fabricant autorise l’utilisation sur plaque à induction.",
+      "request_id": "q-28e1645a7dcdad60",
+      "start": 118,
+      "value": "oui"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "temperature_maximale_four_avec_manche",
+      "kind": "missing_value",
+      "quote": "maximum au four avec poignée reste sous 200 °C",
+      "request_id": "q-afb82793939ea071",
+      "start": 66,
+      "value": "200 °C"
+    },
+    {
+      "end": 157,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_value",
+      "quote": "les aliments cuisent directement sur l’acier inoxydable, sans couche de revêtement",
+      "request_id": "q-afb82793939ea071",
+      "start": 118,
+      "value": "inox nu"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: maison",
+      "request_id": "q-cbdddf8650b3a771",
+      "start": 0,
+      "value": "maison"
+    },
+    {
+      "end": 73,
+      "family": "poele",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: poele",
+      "request_id": "q-cbdddf8650b3a771",
+      "start": 0,
+      "value": "poele"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "demand_unit",
+      "kind": "covered",
+      "quote": "demand_unit: sampled_queries",
+      "request_id": "q-cbdddf8650b3a771",
+      "start": 0,
+      "value": "sampled_queries"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "query_class",
+      "kind": "covered",
+      "quote": "query_class: poele",
+      "request_id": "q-cbdddf8650b3a771",
+      "start": 0,
+      "value": "poele"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "role",
+      "kind": "covered",
+      "quote": "role: demand",
+      "request_id": "q-cbdddf8650b3a771",
+      "start": 0,
+      "value": "demand"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "text",
+      "kind": "covered",
+      "quote": "text: Il me faudrait quelque chose qui tienne sur le bord, vous avez ça ? (Poêle de cuisson)",
+      "request_id": "q-cbdddf8650b3a771",
+      "start": 0,
+      "value": "Il me faudrait quelque chose qui tienne sur le bord, vous avez ça ? (Poêle de cuisson)"
+    },
+    {
+      "end": 0,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-cbdddf8650b3a771",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_value",
+      "quote": "200 °C",
+      "request_id": "q-ac9e82cc52ed68c7",
+      "start": 41,
+      "value": "200 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-ac9e82cc52ed68c7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-ac9e82cc52ed68c7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "lot_panneaux",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-ac9e82cc52ed68c7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "tete_rideau",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-ac9e82cc52ed68c7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "fixation_du_manche",
+      "kind": "covered",
+      "quote": "Fixation du manche: fixe",
+      "request_id": "q-e243a8b03d8f6e91",
+      "start": 54,
+      "value": "fixe"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "fixation_du_manche",
+      "kind": "covered",
+      "quote": "Fixation du manche: amovible",
+      "request_id": "q-e243a8b03d8f6e91",
+      "start": 54,
+      "value": "amovible"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: oui",
+      "request_id": "q-e243a8b03d8f6e91",
+      "start": 54,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: non",
+      "request_id": "q-e243a8b03d8f6e91",
+      "start": 54,
+      "value": "non"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche: 230 °C",
+      "request_id": "q-e243a8b03d8f6e91",
+      "start": 54,
+      "value": "230 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche: 180 °C",
+      "request_id": "q-e243a8b03d8f6e91",
+      "start": 54,
+      "value": "180 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur: 20 cm",
+      "request_id": "q-e243a8b03d8f6e91",
+      "start": 54,
+      "value": "20 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur: 24 cm",
+      "request_id": "q-e243a8b03d8f6e91",
+      "start": 54,
+      "value": "24 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur: 28 cm",
+      "request_id": "q-e243a8b03d8f6e91",
+      "start": 54,
+      "value": "28 cm"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Surface en contact avec les aliments: acier carbone nu",
+      "request_id": "q-b2aba41835cbff6f",
+      "start": 56,
+      "value": "acier carbone nu"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "unresolved",
+      "quote": "Surface en contact avec les aliments: acier carbone nu",
+      "request_id": "q-b2aba41835cbff6f",
+      "start": 56,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Cette poêle convient aux foyers à induction.",
+      "request_id": "q-b2aba41835cbff6f",
+      "start": 0,
+      "value": "oui"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Surface en contact avec les aliments",
+      "request_id": "q-1007e47ac9bb645f",
+      "start": 0,
+      "value": "inox nu"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "fixation_manche",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-1007e47ac9bb645f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "fixation_manche",
+      "kind": "derivable",
+      "quote": "Fixation du manche: fixe",
+      "request_id": "q-1007e47ac9bb645f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "fixation_manche",
+      "kind": "derivable",
+      "quote": "Fixation du manche: amovible",
+      "request_id": "q-1007e47ac9bb645f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "fixation_manche",
+      "kind": "derivable",
+      "quote": "Le manche reste solidaire de la poêle.",
+      "request_id": "q-1007e47ac9bb645f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "fixation_du_manche",
+      "kind": "covered",
+      "quote": "le manche reste fixé à demeure sur la cuve",
+      "request_id": "q-1e853c3d04baab64",
+      "start": 54,
+      "value": "fixe"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Cette poêle convient aux foyers à induction",
+      "request_id": "q-1e853c3d04baab64",
+      "start": 66,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Surface en contact avec les aliments: fonte émaillée",
+      "request_id": "q-cea347d5111faef6",
+      "start": 43,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: non",
+      "request_id": "q-cea347d5111faef6",
+      "start": 0,
+      "value": "non"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Poêle de 20 cm de diamètre au rebord",
+      "request_id": "q-fcee4eaa0ba7f147",
+      "start": 12,
+      "value": "20 cm"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "les aliments cuisent-ils directement sur l’acier inoxydable, sans couche de revêtement ?",
+      "request_id": "q-fcee4eaa0ba7f147",
+      "start": 66,
+      "value": "inox nu"
+    },
+    {
+      "end": 0,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-fcee4eaa0ba7f147",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Poêle de 24 cm de diamètre à l’ouverture",
+      "request_id": "q-179966a4967d9594",
+      "start": 36,
+      "value": "24 cm"
+    },
+    {
+      "end": 134,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_value",
+      "quote": "Poêle dont le maximum au four avec poignée reste sous 200 °C",
+      "request_id": "q-179966a4967d9594",
+      "start": 106,
+      "value": "200 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: maison",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": "maison"
+    },
+    {
+      "end": 73,
+      "family": "poele",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: poele",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": "poele"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": "non"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": "230 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": "180 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": "20 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": "24 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": "28 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Surface en contact avec les aliments",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": "inox nu"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Surface en contact avec les aliments",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Surface en contact avec les aliments",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": "acier carbone nu"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_attribute",
+      "quote": "Poêle de cuisson : Poêle de 28 cm mesurés au rebord ; Poêle à poignée non amovible",
+      "request_id": "q-6d6a320513fbdf42",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "tete_rideau",
+      "kind": "missing_attribute",
+      "quote": "Poêle de cuisson : Poêle de 28 cm mesurés au rebord ; Poêle à poignée non amovible",
+      "request_id": "q-6d6a320513fbdf42",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "missing_value",
+      "quote": "Poêle de cuisson : Poêle de 28 cm mesurés au rebord ; Poêle à poignée non amovible",
+      "request_id": "q-6d6a320513fbdf42",
+      "start": 0,
+      "value": "non"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche: 230 °C",
+      "request_id": "q-428cb4015e3cbd69",
+      "start": 0,
+      "value": "230 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Surface en contact avec les aliments: acier carbone nu",
+      "request_id": "q-428cb4015e3cbd69",
+      "start": 0,
+      "value": "acier carbone nu"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: non",
+      "request_id": "q-428cb4015e3cbd69",
+      "start": 0,
+      "value": "non"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: non",
+      "request_id": "q-56964c24a61742cb",
+      "start": 66,
+      "value": "non"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: maison",
+      "request_id": "q-9f1dbb1186405e9e",
+      "start": 0,
+      "value": "maison"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: poele",
+      "request_id": "q-9f1dbb1186405e9e",
+      "start": 0,
+      "value": "poele"
+    },
+    {
+      "end": 69,
+      "family": "poele",
+      "key": "role",
+      "kind": "covered",
+      "quote": "role: demand",
+      "request_id": "q-9f1dbb1186405e9e",
+      "start": 0,
+      "value": "demand"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "query_class",
+      "kind": "covered",
+      "quote": "query_class: poele",
+      "request_id": "q-9f1dbb1186405e9e",
+      "start": 0,
+      "value": "poele"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "count",
+      "kind": "covered",
+      "quote": "count: 1",
+      "request_id": "q-9f1dbb1186405e9e",
+      "start": 0,
+      "value": "1"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "date",
+      "kind": "covered",
+      "quote": "date: 2026-09-15",
+      "request_id": "q-9f1dbb1186405e9e",
+      "start": 0,
+      "value": "2026-09-15"
+    },
+    {
+      "end": 61,
+      "family": "poele",
+      "key": "text",
+      "kind": "covered",
+      "quote": "text: Poêle de cuisson : Il me faudrait quelque chose qui tienne sur le bord, vous avez ça ?",
+      "request_id": "q-9f1dbb1186405e9e",
+      "start": 0,
+      "value": "Poêle de cuisson : Il me faudrait quelque chose qui tienne sur le bord, vous avez ça ?"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-9f1dbb1186405e9e",
+      "start": 0,
+      "value": "24 cm"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-9f1dbb1186405e9e",
+      "start": 0,
+      "value": "inox nu"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-9f1dbb1186405e9e",
+      "start": 0,
+      "value": "oui"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-9f1dbb1186405e9e",
+      "start": 0,
+      "value": "230 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "mesure 24 centimètres d’un bord à l’autre",
+      "request_id": "q-7f862dd107df9240",
+      "start": 43,
+      "value": "24 cm"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "unresolved",
+      "quote": "Poêle à poignée détachable",
+      "request_id": "q-7f862dd107df9240",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-7f862dd107df9240",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Surface en contact avec les aliments: acier carbone nu",
+      "request_id": "q-9a6b858253d4b336",
+      "start": 43,
+      "value": "acier carbone nu"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Cette poêle convient aux foyers à induction.",
+      "request_id": "q-9a6b858253d4b336",
+      "start": 0,
+      "value": "oui"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Cette poêle est incompatible avec les foyers à induction.",
+      "request_id": "q-9a6b858253d4b336",
+      "start": 0,
+      "value": "non"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche: 180 °C",
+      "request_id": "q-9a6b858253d4b336",
+      "start": 43,
+      "value": "180 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche: 230 °C",
+      "request_id": "q-9a6b858253d4b336",
+      "start": 43,
+      "value": "230 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur: 20 cm",
+      "request_id": "q-9a6b858253d4b336",
+      "start": 43,
+      "value": "20 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur: 24 cm",
+      "request_id": "q-9a6b858253d4b336",
+      "start": 43,
+      "value": "24 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur: 28 cm",
+      "request_id": "q-9a6b858253d4b336",
+      "start": 43,
+      "value": "28 cm"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "unresolved",
+      "quote": "les aliments cuisent directement sur l’acier inoxydable, sans couche de revêtement ?",
+      "request_id": "q-547ca6bfa5361d16",
+      "start": 66,
+      "value": ""
+    },
+    {
+      "end": 118,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "unresolved",
+      "quote": "Quelle poêle fonctionnera sur une table de cuisson à induction ?",
+      "request_id": "q-547ca6bfa5361d16",
+      "start": 100,
+      "value": ""
+    },
+    {
+      "end": 41,
+      "family": "poele",
+      "key": "fixation_du_manche",
+      "kind": "covered",
+      "quote": "Poêle à poignée non amovible",
+      "request_id": "q-527e00cae7cbf5a0",
+      "start": 0,
+      "value": "non amovible"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "kind": "missing_value",
+      "quote": "Poêle dont le maximum au four avec poignée reste sous 200 °C",
+      "request_id": "q-527e00cae7cbf5a0",
+      "start": 42,
+      "value": "200 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "surface en contact avec les aliments est en fonte émaillée",
+      "request_id": "q-7434c60b1bfc6e59",
+      "start": 39,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_value",
+      "quote": "surface en contact avec les aliments est en fonte émaillée",
+      "request_id": "q-7434c60b1bfc6e59",
+      "start": 39,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "tete_rideau",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-7434c60b1bfc6e59",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "lot_panneaux",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-7434c60b1bfc6e59",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "coloris_rideau",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-7434c60b1bfc6e59",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-7434c60b1bfc6e59",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Laquelle mesure 20 centimètres de diamètre à l’ouverture ?",
+      "request_id": "q-c3dfaea5f06eedae",
+      "start": 36,
+      "value": "20 cm"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "fixation_manche",
+      "kind": "missing_attribute",
+      "quote": "Auriez-vous une poêle dont le manche reste fixé ?",
+      "request_id": "q-c3dfaea5f06eedae",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Quelle poêle mesure 24 centimètres d’un bord à l’autre quand on mesure par le haut ?",
+      "request_id": "q-dbf957a79493bbd7",
+      "start": 0,
+      "value": "24 cm"
+    },
+    {
+      "end": 118,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_value",
+      "quote": "Poêle dont l’intérieur est en fonte émaillée (Poêle de cuisson)",
+      "request_id": "q-dbf957a79493bbd7",
+      "start": 66,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 118,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "unresolved",
+      "quote": "Poêle dont l’intérieur est en fonte émaillée (Poêle de cuisson)",
+      "request_id": "q-dbf957a79493bbd7",
+      "start": 66,
+      "value": ""
+    },
+    {
+      "end": 118,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "unresolved",
+      "quote": "Poêle dont l’intérieur est en fonte émaillée (Poêle de cuisson)",
+      "request_id": "q-dbf957a79493bbd7",
+      "start": 66,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: oui",
+      "request_id": "q-5b56414dd9f5d5f5",
+      "start": 36,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Le fabricant autorise l’utilisation sur plaque à induction.",
+      "request_id": "q-5b56414dd9f5d5f5",
+      "start": 56,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Cette poêle convient aux foyers à induction.",
+      "request_id": "q-5b56414dd9f5d5f5",
+      "start": 36,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "La surface de cuisson est en fonte émaillée.",
+      "request_id": "q-3fa3b3a233de48b0",
+      "start": 36,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "La surface en contact avec les aliments: fonte émaillée",
+      "request_id": "q-3fa3b3a233de48b0",
+      "start": 36,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Surface en contact avec les aliments: fonte émaillée",
+      "request_id": "q-3fa3b3a233de48b0",
+      "start": 36,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche",
+      "request_id": "q-9417b0983d7206a6",
+      "start": 0,
+      "value": "moins de 200 degrés"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur",
+      "request_id": "q-9417b0983d7206a6",
+      "start": 0,
+      "value": "20 centimètres"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: non",
+      "request_id": "q-2def54f890f208bf",
+      "start": 49,
+      "value": "non"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Poêle de 20 cm de diamètre au rebord",
+      "request_id": "q-da7513e6268ee596",
+      "start": 36,
+      "value": "20 cm"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_value",
+      "quote": "Poêle compatible four à 200 °C, manche en place",
+      "request_id": "q-da7513e6268ee596",
+      "start": 0,
+      "value": "200 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "unresolved",
+      "quote": "Poêle compatible four à 200 °C, manche en place ; Poêle de 20 cm de diamètre au rebord",
+      "request_id": "q-da7513e6268ee596",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 36,
+      "family": "poele",
+      "key": "lot_panneaux",
+      "kind": "unresolved",
+      "quote": "une paire",
+      "request_id": "q-209da2e1fa996e24",
+      "start": 24,
+      "value": ""
+    },
+    {
+      "end": 36,
+      "family": "poele",
+      "key": "lot_panneaux",
+      "kind": "missing_attribute",
+      "quote": "une paire",
+      "request_id": "q-209da2e1fa996e24",
+      "start": 24,
+      "value": ""
+    },
+    {
+      "end": 36,
+      "family": "poele",
+      "key": "lot_panneaux",
+      "kind": "missing_value",
+      "quote": "une paire",
+      "request_id": "q-209da2e1fa996e24",
+      "start": 24,
+      "value": "2 panneaux"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: poele",
+      "request_id": "q-a850d019ec395708",
+      "start": 44,
+      "value": "poele"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: maison",
+      "request_id": "q-a850d019ec395708",
+      "start": 56,
+      "value": "maison"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "unresolved",
+      "quote": "Surface en contact avec les aliments: acier carbone nu",
+      "request_id": "q-a850d019ec395708",
+      "start": 66,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-a850d019ec395708",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 118,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "cuisent directement au contact de l’inox nu",
+      "request_id": "q-5d6ca85ca9f4d911",
+      "start": 83,
+      "value": "inox nu"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Poêle de 28 cm mesurés au rebord",
+      "request_id": "q-5d6ca85ca9f4d911",
+      "start": 36,
+      "value": "28 cm"
+    },
+    {
+      "end": 56,
+      "family": "poele",
+      "key": "fixation_du_manche",
+      "kind": "covered",
+      "quote": "Poêle à poignée non amovible",
+      "request_id": "q-79ee6f2d77a7c5a7",
+      "start": 36,
+      "value": "non amovible"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_value",
+      "quote": "Dans quelle poêle peut-on cuire directement sur l’acier carbone nu ?",
+      "request_id": "q-79ee6f2d77a7c5a7",
+      "start": 66,
+      "value": "acier carbone nu"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Poêle dont l’intérieur est en fonte émaillée",
+      "request_id": "q-5a111ee6c02b30d9",
+      "start": 36,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_value",
+      "quote": "Poêle dont l’intérieur est en fonte émaillée",
+      "request_id": "q-5a111ee6c02b30d9",
+      "start": 36,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "tete_rideau",
+      "kind": "missing_attribute",
+      "quote": "Poêle dont l’intérieur est en fonte émaillée",
+      "request_id": "q-5a111ee6c02b30d9",
+      "start": 36,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "lot_panneaux",
+      "kind": "missing_attribute",
+      "quote": "Poêle dont l’intérieur est en fonte émaillée",
+      "request_id": "q-5a111ee6c02b30d9",
+      "start": 36,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "coloris_rideau",
+      "kind": "missing_attribute",
+      "quote": "Poêle dont l’intérieur est en fonte émaillée",
+      "request_id": "q-5a111ee6c02b30d9",
+      "start": 36,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_attribute",
+      "quote": "Poêle dont l’intérieur est en fonte émaillée",
+      "request_id": "q-5a111ee6c02b30d9",
+      "start": 36,
+      "value": ""
+    },
+    {
+      "end": 200,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche: 230 °C",
+      "request_id": "q-bc7f25f1d179b352",
+      "start": 0,
+      "value": "230 °C"
+    },
+    {
+      "end": 200,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche: 180 °C",
+      "request_id": "q-bc7f25f1d179b352",
+      "start": 0,
+      "value": "180 °C"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Le fabricant autorise l’utilisation sur plaque à induction.",
+      "request_id": "q-bafcf183e2f89374",
+      "start": 66,
+      "value": "oui"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: oui",
+      "request_id": "q-bafcf183e2f89374",
+      "start": 0,
+      "value": "oui"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Cette poêle convient aux foyers à induction.",
+      "request_id": "q-bafcf183e2f89374",
+      "start": 0,
+      "value": "oui"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: non",
+      "request_id": "q-bafcf183e2f89374",
+      "start": 0,
+      "value": "non"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche: 230 °C",
+      "request_id": "q-bafcf183e2f89374",
+      "start": 0,
+      "value": "230 °C"
+    },
+    {
+      "end": 36,
+      "family": "poele",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: maison",
+      "request_id": "q-de074039ce307c09",
+      "start": 27,
+      "value": "maison"
+    },
+    {
+      "end": 43,
+      "family": "poele",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: poele",
+      "request_id": "q-de074039ce307c09",
+      "start": 36,
+      "value": "poele"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction",
+      "request_id": "q-de074039ce307c09",
+      "start": 0,
+      "value": "oui"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "Surface en contact avec les aliments",
+      "request_id": "q-de074039ce307c09",
+      "start": 0,
+      "value": "inox nu"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche",
+      "request_id": "q-de074039ce307c09",
+      "start": 0,
+      "value": "230 °C"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Diamètre au bord supérieur",
+      "request_id": "q-de074039ce307c09",
+      "start": 0,
+      "value": "20 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "28 centimètres de diamètre",
+      "request_id": "q-f9dfbf56e4fb4056",
+      "start": 36,
+      "value": "28 cm"
+    },
+    {
+      "end": 139,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "covered",
+      "quote": "la surface en contact avec les aliments est en fonte émaillée",
+      "request_id": "q-f9dfbf56e4fb4056",
+      "start": 83,
+      "value": "fonte émaillée"
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_value",
+      "quote": "moins de 200 degrés si je laisse le manche",
+      "request_id": "q-a6f5ffc30b068cc4",
+      "start": 56,
+      "value": "moins de 200 °C"
+    },
+    {
+      "end": 61,
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "covered",
+      "quote": "Poêle de 24 cm de diamètre à l’ouverture",
+      "request_id": "q-a6f5ffc30b068cc4",
+      "start": 27,
+      "value": "24 cm"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "covered",
+      "quote": "Compatibilité induction: non",
+      "request_id": "q-14deba6737520b7e",
+      "start": 43,
+      "value": "non"
+    },
+    {
+      "end": 66,
+      "family": "poele",
+      "key": "temperature_maximale_four_avec_manche",
+      "kind": "unresolved",
+      "quote": "200 °C",
+      "request_id": "q-b2ca1b296560226d",
+      "start": 41,
+      "value": "200 °C"
+    },
+    {
+      "end": 139,
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "unresolved",
+      "quote": "cuisent directement sur l’acier inoxydable, sans couche de revêtement",
+      "request_id": "q-b2ca1b296560226d",
+      "start": 83,
+      "value": "cuisent directement sur l’acier inoxydable, sans couche de revêtement"
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: maison",
+      "request_id": "q-42c713dddabb821b",
+      "start": 0,
+      "value": "maison"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: rideau",
+      "request_id": "q-42c713dddabb821b",
+      "start": 0,
+      "value": "rideau"
+    },
+    {
+      "end": 69,
+      "family": "rideau",
+      "key": "role",
+      "kind": "covered",
+      "quote": "role: demand",
+      "request_id": "q-42c713dddabb821b",
+      "start": 0,
+      "value": "demand"
+    },
+    {
+      "end": 43,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "missing_value",
+      "quote": "Rideau à passants en tissu pour tringle",
+      "request_id": "q-42c713dddabb821b",
+      "start": 0,
+      "value": "passants"
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "Coloris du panneau: écru",
+      "request_id": "q-4866fb31f458d961",
+      "start": 36,
+      "value": "écru"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "Nombre de panneaux fournis: deux panneaux",
+      "request_id": "q-4866fb31f458d961",
+      "start": 36,
+      "value": "deux panneaux"
+    },
+    {
+      "end": 0,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-4866fb31f458d961",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "Rideaux prêts à poser en lot de deux",
+      "request_id": "q-cc6e7aad2df53a72",
+      "start": 36,
+      "value": "deux panneaux"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "hauteur finie de 240 cm pile",
+      "request_id": "q-cc6e7aad2df53a72",
+      "start": 66,
+      "value": "240 cm"
+    },
+    {
+      "end": 36,
+      "family": "rideau",
+      "key": "doublure",
+      "kind": "covered",
+      "quote": "Rideau doublé avec doublure fixée par couture",
+      "request_id": "q-3dd9b6364b03d2a0",
+      "start": 0,
+      "value": "oui"
+    },
+    {
+      "end": 36,
+      "family": "rideau",
+      "key": "doublure",
+      "kind": "missing_value",
+      "quote": "Rideau doublé avec doublure fixée par couture",
+      "request_id": "q-3dd9b6364b03d2a0",
+      "start": 0,
+      "value": "fixée par couture"
+    },
+    {
+      "end": 36,
+      "family": "rideau",
+      "key": "doublure",
+      "kind": "missing_attribute",
+      "quote": "Rideau doublé avec doublure fixée par couture",
+      "request_id": "q-3dd9b6364b03d2a0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 36,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "unresolved",
+      "quote": "Rideau doublé avec doublure fixée par couture",
+      "request_id": "q-3dd9b6364b03d2a0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "quote": "hauteur finie reste en dessous de deux mètres quarante",
+      "request_id": "q-aeb7edd2c7c36aab",
+      "start": 66,
+      "value": "240 cm"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "missing_value",
+      "quote": "Rideau doublé avec doublure fixée par couture",
+      "request_id": "q-aeb7edd2c7c36aab",
+      "start": 99,
+      "value": "avec doublure"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "Rideau prêt à poser de plus de 240 cm de haut",
+      "request_id": "q-b9cbf8579b371a7e",
+      "start": 36,
+      "value": "plus de 240 cm"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Rideau à passants en tissu pour tringle",
+      "request_id": "q-b9cbf8579b371a7e",
+      "start": 83,
+      "value": "passants"
+    },
+    {
+      "end": 90,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "missing_value",
+      "quote": "sans doublure",
+      "request_id": "q-f83cc464b0b92ab0",
+      "start": 66,
+      "value": "sans doublure"
+    },
+    {
+      "end": 90,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "covered",
+      "quote": "sans doublure",
+      "request_id": "q-f83cc464b0b92ab0",
+      "start": 66,
+      "value": "sans doublure"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: maison",
+      "request_id": "q-8eaab1effa98cfa1",
+      "start": 0,
+      "value": "maison"
+    },
+    {
+      "end": 73,
+      "family": "rideau",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: rideau",
+      "request_id": "q-8eaab1effa98cfa1",
+      "start": 0,
+      "value": "rideau"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "role",
+      "kind": "covered",
+      "quote": "role: demand",
+      "request_id": "q-8eaab1effa98cfa1",
+      "start": 0,
+      "value": "demand"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "source",
+      "kind": "covered",
+      "quote": "source: search",
+      "request_id": "q-8eaab1effa98cfa1",
+      "start": 0,
+      "value": "search"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "count",
+      "kind": "covered",
+      "quote": "count: 1",
+      "request_id": "q-8eaab1effa98cfa1",
+      "start": 0,
+      "value": "1"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "date",
+      "kind": "covered",
+      "quote": "date: 2026-09-15",
+      "request_id": "q-8eaab1effa98cfa1",
+      "start": 0,
+      "value": "2026-09-15"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "demand_unit",
+      "kind": "covered",
+      "quote": "demand_unit: sampled_queries",
+      "request_id": "q-8eaab1effa98cfa1",
+      "start": 0,
+      "value": "sampled_queries"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-8eaab1effa98cfa1",
+      "start": 0,
+      "value": "un panneau"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-8eaab1effa98cfa1",
+      "start": 0,
+      "value": "avec doublure"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-8eaab1effa98cfa1",
+      "start": 0,
+      "value": "œillets"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Type de tête du rideau: œillets",
+      "request_id": "q-e0e33a65c7ece29b",
+      "start": 36,
+      "value": "œillets"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "Coloris du panneau: bleu nuit",
+      "request_id": "q-e0e33a65c7ece29b",
+      "start": 36,
+      "value": "bleu nuit"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-e0e33a65c7ece29b",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Type de tête du rideau: galon fronceur",
+      "request_id": "q-ac6828cda7b1de5c",
+      "start": 24,
+      "value": "galon fronceur"
+    },
+    {
+      "end": 43,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "unresolved",
+      "quote": "Type de tête du rideau: galon fronceur",
+      "request_id": "q-ac6828cda7b1de5c",
+      "start": 24,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-ac6828cda7b1de5c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "coloris bleu nuit",
+      "request_id": "q-56956716b380d323",
+      "start": 43,
+      "value": "bleu nuit"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Rideau à œillets pour tringle",
+      "request_id": "q-56956716b380d323",
+      "start": 73,
+      "value": "œillets"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "Longueur finie du bord supérieur à l’ourlet: 240 cm",
+      "request_id": "q-9d891e3211058182",
+      "start": 56,
+      "value": "240 cm"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "missing_value",
+      "quote": "Doublure rapportée: avec doublure",
+      "request_id": "q-9d891e3211058182",
+      "start": 0,
+      "value": "avec doublure"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "missing_value",
+      "quote": "Doublure rapportée: sans doublure",
+      "request_id": "q-9d891e3211058182",
+      "start": 0,
+      "value": "sans doublure"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "Nombre de panneaux fournis: deux panneaux",
+      "request_id": "q-9d891e3211058182",
+      "start": 0,
+      "value": "deux panneaux"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "L’emballage contient un seul panneau.",
+      "request_id": "q-9d891e3211058182",
+      "start": 0,
+      "value": "un panneau"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "Coloris du panneau: bleu nuit",
+      "request_id": "q-9d891e3211058182",
+      "start": 0,
+      "value": "bleu nuit"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "Coloris du panneau: écru",
+      "request_id": "q-9d891e3211058182",
+      "start": 0,
+      "value": "écru"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "Coloris du panneau: terracotta",
+      "request_id": "q-9d891e3211058182",
+      "start": 0,
+      "value": "terracotta"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Type de tête du rideau: œillets",
+      "request_id": "q-9d891e3211058182",
+      "start": 0,
+      "value": "œillets"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Type de tête du rideau: galon fronceur",
+      "request_id": "q-9d891e3211058182",
+      "start": 0,
+      "value": "galon fronceur"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Type de tête du rideau: pattes",
+      "request_id": "q-9d891e3211058182",
+      "start": 0,
+      "value": "pattes"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: maison",
+      "request_id": "q-5ebf6ab6717d28ca",
+      "start": 0,
+      "value": "maison"
+    },
+    {
+      "end": 73,
+      "family": "rideau",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: rideau",
+      "request_id": "q-5ebf6ab6717d28ca",
+      "start": 0,
+      "value": "rideau"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "category_labels",
+      "kind": "covered",
+      "quote": "category_labels: {\"poele\":\"Poêle de cuisson\",\"rideau\":\"Rideau prêt à poser\"}",
+      "request_id": "q-5ebf6ab6717d28ca",
+      "start": 0,
+      "value": "{\"poele\":\"Poêle de cuisson\",\"rideau\":\"Rideau prêt à poser\"}"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "demand_unit",
+      "kind": "covered",
+      "quote": "demand_unit: sampled_queries",
+      "request_id": "q-5ebf6ab6717d28ca",
+      "start": 0,
+      "value": "sampled_queries"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "observation_period",
+      "kind": "covered",
+      "quote": "observation_period: synthetic",
+      "request_id": "q-5ebf6ab6717d28ca",
+      "start": 0,
+      "value": "synthetic"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "synthetic",
+      "kind": "covered",
+      "quote": "synthetic: true",
+      "request_id": "q-5ebf6ab6717d28ca",
+      "start": 0,
+      "value": "true"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "version",
+      "kind": "covered",
+      "quote": "version: experiment-v3",
+      "request_id": "q-5ebf6ab6717d28ca",
+      "start": 0,
+      "value": "experiment-v3"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "text",
+      "kind": "covered",
+      "quote": "text: Rideau prêt à poser : Chez vous, doux, ça correspond à quoi exactement ?",
+      "request_id": "q-5ebf6ab6717d28ca",
+      "start": 0,
+      "value": "Rideau prêt à poser : Chez vous, doux, ça correspond à quoi exactement ?"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "query_class",
+      "kind": "covered",
+      "quote": "query_class: rideau",
+      "request_id": "q-5ebf6ab6717d28ca",
+      "start": 0,
+      "value": "rideau"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "id",
+      "kind": "covered",
+      "quote": "id: q-5ebf6ab6717d28ca",
+      "request_id": "q-5ebf6ab6717d28ca",
+      "start": 0,
+      "value": "q-5ebf6ab6717d28ca"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "missing_value",
+      "quote": "Avez-vous un rideau sans deuxième épaisseur rapportée en guise de doublure ?",
+      "request_id": "q-0c2980f5f73bca26",
+      "start": 66,
+      "value": "sans doublure"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "covered",
+      "quote": "Le panneau est confectionné sans doublure.",
+      "request_id": "q-0c2980f5f73bca26",
+      "start": 66,
+      "value": "sans doublure"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "covered",
+      "quote": "L’envers laisse voir le tissu principal sans seconde épaisseur rapportée.",
+      "request_id": "q-0c2980f5f73bca26",
+      "start": 83,
+      "value": "sans doublure"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "Coloris du panneau: écru",
+      "request_id": "q-406401b9d299e83e",
+      "start": 54,
+      "value": "écru"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "Le panneau fini fait 2,60 m du haut jusqu’à l’ourlet.",
+      "request_id": "q-406401b9d299e83e",
+      "start": 104,
+      "value": "260 cm"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+      "request_id": "q-406401b9d299e83e",
+      "start": 104,
+      "value": "240 cm"
+    },
+    {
+      "end": 43,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "en lot de deux",
+      "request_id": "q-0314049c34bca42b",
+      "start": 24,
+      "value": "deux panneaux"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "missing_value",
+      "quote": "Type de tête du rideau",
+      "request_id": "q-0314049c34bca42b",
+      "start": 0,
+      "value": "un galon fronceur"
+    },
+    {
+      "end": 0,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-0314049c34bca42b",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: maison",
+      "request_id": "q-767121db9c947bcc",
+      "start": 0,
+      "value": "maison"
+    },
+    {
+      "end": 73,
+      "family": "rideau",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: rideau",
+      "request_id": "q-767121db9c947bcc",
+      "start": 0,
+      "value": "rideau"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "role",
+      "kind": "covered",
+      "quote": "role: demand",
+      "request_id": "q-767121db9c947bcc",
+      "start": 0,
+      "value": "demand"
+    },
+    {
+      "end": 103,
+      "family": "rideau",
+      "key": "text",
+      "kind": "covered",
+      "quote": "text: Rideau prêt à poser — Rideau doublé avec doublure fixée par couture ; Rideau prêt à poser de plus de 240 cm de haut",
+      "request_id": "q-767121db9c947bcc",
+      "start": 0,
+      "value": "Rideau prêt à poser — Rideau doublé avec doublure fixée par couture ; Rideau prêt à poser de plus de 240 cm de haut"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "missing_value",
+      "quote": "Nombre de panneaux fournis: deux panneaux",
+      "request_id": "q-767121db9c947bcc",
+      "start": 0,
+      "value": "deux panneaux"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-767121db9c947bcc",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "surface_cuisson",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-767121db9c947bcc",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "foyer_induction",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-767121db9c947bcc",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "diametre_poele",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-767121db9c947bcc",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "quote": "Le panneau fait 240 cm de haut, ourlet compris.",
+      "request_id": "q-767121db9c947bcc",
+      "start": 0,
+      "value": "240 cm"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "hauteur finie du bord supérieur à l’ourlet: 240 cm",
+      "request_id": "q-cd9526851f832e58",
+      "start": 66,
+      "value": "240 cm"
+    },
+    {
+      "end": 164,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "Nombre de panneaux fournis: deux panneaux",
+      "request_id": "q-cd9526851f832e58",
+      "start": 43,
+      "value": "deux panneaux"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "Longueur finie du bord supérieur à l’ourlet: 240 cm",
+      "request_id": "q-7574311fccd2830b",
+      "start": 54,
+      "value": "240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "quote": "Rideau prêt à poser : Rideau prêt à poser de plus de 240 cm de haut",
+      "request_id": "q-7574311fccd2830b",
+      "start": 0,
+      "value": "> 240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Rideau prêt à poser de plus de 240 cm de haut",
+      "request_id": "q-7574311fccd2830b",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "covered",
+      "quote": "sans doublure ajoutée",
+      "request_id": "q-c0f3dd2a6c5fb56c",
+      "start": 41,
+      "value": "non"
+    },
+    {
+      "end": 103,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "quote": "de plus de 240 cm de haut",
+      "request_id": "q-c0f3dd2a6c5fb56c",
+      "start": 66,
+      "value": "plus de 240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "Nombre de panneaux fournis: un panneau",
+      "request_id": "q-cdddab4dc1378033",
+      "start": 36,
+      "value": "un panneau"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "Nombre de panneaux fournis: deux panneaux",
+      "request_id": "q-cdddab4dc1378033",
+      "start": 36,
+      "value": "deux panneaux"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "Coloris du panneau: bleu nuit",
+      "request_id": "q-cdddab4dc1378033",
+      "start": 30,
+      "value": "bleu nuit"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "Coloris du panneau: écru",
+      "request_id": "q-cdddab4dc1378033",
+      "start": 30,
+      "value": "écru"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "Coloris du panneau: terracotta",
+      "request_id": "q-cdddab4dc1378033",
+      "start": 30,
+      "value": "terracotta"
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Rideau à œillets pour tringle",
+      "request_id": "q-bc88f6126e91b856",
+      "start": 0,
+      "value": "œillets"
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "missing_value",
+      "quote": "Rideau à œillets pour tringle",
+      "request_id": "q-bc88f6126e91b856",
+      "start": 0,
+      "value": "œillets"
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "derivable",
+      "quote": "Rideau à œillets pour tringle",
+      "request_id": "q-bc88f6126e91b856",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "Coloris du panneau: écru",
+      "request_id": "q-d8b6015de9e1edba",
+      "start": 66,
+      "value": "écru"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Type de tête du rideau: galon fronceur",
+      "request_id": "q-d8b6015de9e1edba",
+      "start": 36,
+      "value": "galon fronceur"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "Nombre de panneaux fournis: un panneau",
+      "request_id": "q-d8b6015de9e1edba",
+      "start": 0,
+      "value": "un panneau"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "hauteur finie de 240 cm pile",
+      "request_id": "q-4317d0c5e3242eaf",
+      "start": 36,
+      "value": "240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "quote": "hauteur finie de 240 cm pile",
+      "request_id": "q-4317d0c5e3242eaf",
+      "start": 36,
+      "value": "240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Rideau prêt à poser, hauteur finie de 240 cm pile",
+      "request_id": "q-4317d0c5e3242eaf",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche",
+      "request_id": "q-dbdc95626df7c033",
+      "start": 36,
+      "value": "230 °C"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "temperature_four_avec_manche",
+      "kind": "covered",
+      "quote": "Température maximale au four avec manche",
+      "request_id": "q-dbdc95626df7c033",
+      "start": 36,
+      "value": "180 °C"
+    },
+    {
+      "end": 0,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-dbdc95626df7c033",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Rideau à passants en tissu pour tringle",
+      "request_id": "q-0a31c8cd736b926c",
+      "start": 56,
+      "value": "pattes"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "coloris bleu nuit",
+      "request_id": "q-0a31c8cd736b926c",
+      "start": 66,
+      "value": "bleu nuit"
+    },
+    {
+      "end": 43,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "Coloris du panneau: écru",
+      "request_id": "q-2f386426ef1667ad",
+      "start": 30,
+      "value": "écru"
+    },
+    {
+      "end": 43,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "unresolved",
+      "quote": "Coloris du panneau: écru",
+      "request_id": "q-2f386426ef1667ad",
+      "start": 30,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "Nombre de panneaux fournis: un panneau",
+      "request_id": "q-2f386426ef1667ad",
+      "start": 0,
+      "value": "un panneau"
+    },
+    {
+      "end": 43,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "unresolved",
+      "quote": "Nombre de panneaux fournis: un panneau",
+      "request_id": "q-2f386426ef1667ad",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "en lot de deux",
+      "request_id": "q-dce078b729a14f45",
+      "start": 36,
+      "value": "deux panneaux"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "covered",
+      "quote": "sans doublure ajoutée",
+      "request_id": "q-dce078b729a14f45",
+      "start": 66,
+      "value": "sans doublure"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "covered",
+      "quote": "Rideau doublé avec doublure fixée par couture",
+      "request_id": "q-2709f0558b7bdc13",
+      "start": 0,
+      "value": "oui"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "quote": "Rideau prêt à poser de moins de 240 cm de haut",
+      "request_id": "q-2709f0558b7bdc13",
+      "start": 66,
+      "value": "moins de 240 cm"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "hauteur finie du bord supérieur à l’ourlet: 240 cm",
+      "request_id": "q-cfd61963017dcac2",
+      "start": 66,
+      "value": "240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+      "request_id": "q-4357df07be519e49",
+      "start": 56,
+      "value": "240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-4357df07be519e49",
+      "start": 0,
+      "value": "œillets"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-4357df07be519e49",
+      "start": 0,
+      "value": "> 240 cm"
+    },
+    {
+      "end": 0,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-4357df07be519e49",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "missing_value",
+      "quote": "Rideau prêt à poser — Avez-vous un rideau sans deuxième épaisseur rapportée en guise de doublure ?",
+      "request_id": "q-bcf16b7912141cbd",
+      "start": 0,
+      "value": "sans doublure"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "quote": "Rideau prêt à poser — Avez-vous un rideau sans deuxième épaisseur rapportée en guise de doublure ?",
+      "request_id": "q-bcf16b7912141cbd",
+      "start": 0,
+      "value": "> 240 cm"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Avez-vous un rideau sans deuxième épaisseur rapportée en guise de doublure ?",
+      "request_id": "q-bcf16b7912141cbd",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "covered",
+      "quote": "Rideau prêt à poser — Avez-vous un rideau sans deuxième épaisseur rapportée en guise de doublure ?",
+      "request_id": "q-bcf16b7912141cbd",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "Rideau prêt à poser — Avez-vous un rideau sans deuxième épaisseur rapportée en guise de doublure ?",
+      "request_id": "q-bcf16b7912141cbd",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "rideau",
+      "key": "category",
+      "kind": "covered",
+      "quote": "Rideau prêt à poser — Rideau prêt à poser vendu en panneau individuel",
+      "request_id": "q-6e130e04bab36eb0",
+      "start": 0,
+      "value": "maison"
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "family",
+      "kind": "covered",
+      "quote": "Rideau prêt à poser — Rideau prêt à poser vendu en panneau individuel",
+      "request_id": "q-6e130e04bab36eb0",
+      "start": 44,
+      "value": "rideau"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "role",
+      "kind": "covered",
+      "quote": "Rideau prêt à poser — Rideau prêt à poser vendu en panneau individuel",
+      "request_id": "q-6e130e04bab36eb0",
+      "start": 57,
+      "value": "demand"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Type de tête du rideau: galon fronceur",
+      "request_id": "q-6a00b02ac85fc7bc",
+      "start": 36,
+      "value": "galon fronceur"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "Nombre de panneaux fournis: un panneau",
+      "request_id": "q-6a00b02ac85fc7bc",
+      "start": 92,
+      "value": "un panneau"
+    },
+    {
+      "end": 164,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "unresolved",
+      "quote": "Doublure rapportée: sans doublure",
+      "request_id": "q-6a00b02ac85fc7bc",
+      "start": 138,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-6a00b02ac85fc7bc",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "coloris du panneau: bleu nuit",
+      "request_id": "q-1be0b43445bda963",
+      "start": 31,
+      "value": "bleu nuit"
+    },
+    {
+      "end": 43,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "tissu est proposé en bleu nuit",
+      "request_id": "q-1be0b43445bda963",
+      "start": 56,
+      "value": "bleu nuit"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "hauteur finie du bord supérieur à l’ourlet: 240 cm",
+      "request_id": "q-7b1b55b5e48c295d",
+      "start": 54,
+      "value": "240 cm"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "missing_value",
+      "quote": "Rideau doublé avec doublure fixée par couture",
+      "request_id": "q-7b1b55b5e48c295d",
+      "start": 66,
+      "value": "avec doublure"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: maison",
+      "request_id": "q-81c15d653f34997e",
+      "start": 0,
+      "value": "maison"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: rideau",
+      "request_id": "q-81c15d653f34997e",
+      "start": 0,
+      "value": "rideau"
+    },
+    {
+      "end": 103,
+      "family": "rideau",
+      "key": "category_labels",
+      "kind": "covered",
+      "quote": "category_labels: {\"poele\":\"Poêle de cuisson\",\"rideau\":\"Rideau prêt à poser\"}",
+      "request_id": "q-81c15d653f34997e",
+      "start": 0,
+      "value": "{\"poele\":\"Poêle de cuisson\",\"rideau\":\"Rideau prêt à poser\"}"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "demand_unit",
+      "kind": "covered",
+      "quote": "demand_unit: sampled_queries",
+      "request_id": "q-81c15d653f34997e",
+      "start": 0,
+      "value": "sampled_queries"
+    },
+    {
+      "end": 138,
+      "family": "rideau",
+      "key": "facets",
+      "kind": "covered",
+      "quote": "facets: [{\"aliases\":[\"diamètre de la poêle\",\"diamètre du bord\"],\"definition\":\"Diamètre au bord supérieur\",\"key\":\"diametre_poele\",\"label\":\"Diamètre au bord supérieur\",\"scopes\":[\"poele\"],\"values\":[\"20 cm\",\"24 cm\",\"28 cm\"],\"values_status\":\"observed_not_exhaustive\"},...",
+      "request_id": "q-81c15d653f34997e",
+      "start": 0,
+      "value": "[{\"aliases\":[\"diamètre de la poêle\",\"diamètre du bord\"],\"definition\":\"Diamètre au bord supérieur\",\"key\":\"diametre_poele\",\"label\":\"Diamètre au bord supérieur\",\"scopes\":[\"poele\"],\"values\":[\"20 cm\",\"24 cm\",\"28 cm\"],\"values_status\":\"observed_not_exhaustive\"},...]"
+    },
+    {
+      "end": 157,
+      "family": "rideau",
+      "key": "observation_period",
+      "kind": "covered",
+      "quote": "observation_period: synthetic",
+      "request_id": "q-81c15d653f34997e",
+      "start": 0,
+      "value": "synthetic"
+    },
+    {
+      "end": 174,
+      "family": "rideau",
+      "key": "synthetic",
+      "kind": "covered",
+      "quote": "synthetic: true",
+      "request_id": "q-81c15d653f34997e",
+      "start": 0,
+      "value": "true"
+    },
+    {
+      "end": 189,
+      "family": "rideau",
+      "key": "version",
+      "kind": "covered",
+      "quote": "version: experiment-v3",
+      "request_id": "q-81c15d653f34997e",
+      "start": 0,
+      "value": "experiment-v3"
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Rideau à passants en tissu pour tringle",
+      "request_id": "q-f85f7870adbb1e51",
+      "start": 0,
+      "value": "passants"
+    },
+    {
+      "end": 0,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-f85f7870adbb1e51",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "Coloris du panneau: écru",
+      "request_id": "q-299b4749c3d6c54d",
+      "start": 29,
+      "value": "écru"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "La vente se fait à l’unité, avec un rideau par paquet.",
+      "request_id": "q-299b4749c3d6c54d",
+      "start": 56,
+      "value": "un panneau"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "Rideaux prêts à poser en lot de deux",
+      "request_id": "q-3c3cb073897ab7ea",
+      "start": 0,
+      "value": "deux panneaux"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "quote": "Rideau prêt à poser de moins de 240 cm de haut",
+      "request_id": "q-3c3cb073897ab7ea",
+      "start": 67,
+      "value": "moins de 240 cm"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "covered",
+      "quote": "doublure rapportée: avec doublure",
+      "request_id": "q-7ff2667a3ca2f189",
+      "start": 56,
+      "value": "avec doublure"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "covered",
+      "quote": "doublure rapportée: sans doublure",
+      "request_id": "q-7ff2667a3ca2f189",
+      "start": 56,
+      "value": "sans doublure"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "hauteur finie du bord supérieur à l’ourlet: 240 cm",
+      "request_id": "q-82f6f1dcbd296927",
+      "start": 92,
+      "value": "240 cm"
+    },
+    {
+      "end": 118,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "Nombre de panneaux fournis: un panneau",
+      "request_id": "q-82f6f1dcbd296927",
+      "start": 66,
+      "value": "un panneau"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+      "request_id": "q-0a566292906855dc",
+      "start": 36,
+      "value": "240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "quote": "Quels rideaux dépassent 2,40 m, une fois la hauteur mesurée jusqu’à l’ourlet ?",
+      "request_id": "q-0a566292906855dc",
+      "start": 0,
+      "value": "plus de 240 cm"
+    },
+    {
+      "end": 0,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-0a566292906855dc",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "covered",
+      "quote": "Rideau prêt à poser sans doublure ajoutée",
+      "request_id": "q-4dd25b1cc5c5a509",
+      "start": 0,
+      "value": "sans doublure ajoutée"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "category",
+      "kind": "covered",
+      "quote": "Rideau prêt à poser sans doublure ajoutée",
+      "request_id": "q-4dd25b1cc5c5a509",
+      "start": 0,
+      "value": "maison"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "family",
+      "kind": "covered",
+      "quote": "Rideau prêt à poser sans doublure ajoutée",
+      "request_id": "q-4dd25b1cc5c5a509",
+      "start": 0,
+      "value": "rideau"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "role",
+      "kind": "covered",
+      "quote": "Rideau prêt à poser sans doublure ajoutée",
+      "request_id": "q-4dd25b1cc5c5a509",
+      "start": 0,
+      "value": "demand"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "covered",
+      "quote": "Nombre de panneaux fournis: un panneau",
+      "request_id": "q-7c6a604b7d03b3d4",
+      "start": 43,
+      "value": "un panneau"
+    },
+    {
+      "end": 103,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "Le panneau fini fait 2,40 m du haut jusqu’à l’ourlet.",
+      "request_id": "q-7c6a604b7d03b3d4",
+      "start": 66,
+      "value": "240 cm"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "covered",
+      "quote": "Longueur finie du bord supérieur à l’ourlet: 240 cm",
+      "request_id": "q-6d30601e2291df44",
+      "start": 56,
+      "value": "240 cm"
+    },
+    {
+      "end": 36,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "covered",
+      "quote": "Type de tête du rideau: œillets",
+      "request_id": "q-6d30601e2291df44",
+      "start": 24,
+      "value": "œillets"
+    },
+    {
+      "end": 0,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-6d30601e2291df44",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 56,
+      "family": "rideau",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: rideau",
+      "request_id": "q-4ff1607759c2e5e2",
+      "start": 49,
+      "value": "rideau"
+    },
+    {
+      "end": 66,
+      "family": "rideau",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: maison",
+      "request_id": "q-4ff1607759c2e5e2",
+      "start": 58,
+      "value": "maison"
+    },
+    {
+      "end": 103,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "missing_value",
+      "quote": "Type de tête du rideau: ruban fronceur",
+      "request_id": "q-4ff1607759c2e5e2",
+      "start": 0,
+      "value": "ruban fronceur"
+    },
+    {
+      "end": 0,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-4ff1607759c2e5e2",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "covered",
+      "quote": "coloris bleu nuit",
+      "request_id": "q-62d68b643fc87c90",
+      "start": 56,
+      "value": "bleu nuit"
+    },
+    {
+      "end": 83,
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "unresolved",
+      "quote": "s’enfilent sur la barre grâce à des boucles en tissu",
+      "request_id": "q-62d68b643fc87c90",
+      "start": 83,
+      "value": ""
+    }
+  ],
+  "domain": "maison",
+  "errors": [
+    {
+      "family": "poele",
+      "reason": "ValueError",
+      "request_id": "q-674d3f1d53243917",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    },
+    {
+      "family": "rideau",
+      "reason": "ValueError",
+      "request_id": "q-6665a550cd96b077",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    },
+    {
+      "family": "rideau",
+      "reason": "ValueError",
+      "request_id": "q-135535f6226f0fe0",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    }
+  ],
+  "opportunities": [
+    {
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "missing_value",
+      "value": "non"
+    },
+    {
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_value",
+      "value": "200 °C"
+    },
+    {
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "missing_value",
+      "value": "24 cm"
+    },
+    {
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "missing_value",
+      "value": "28 cm"
+    },
+    {
+      "family": "poele",
+      "key": "tete_rideau",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "lot_panneaux",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "coloris_rideau",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_value",
+      "value": "acier carbone nu"
+    },
+    {
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_value",
+      "value": "acier inoxydable sans revêtement"
+    },
+    {
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "kind": "missing_value",
+      "value": "200 °C"
+    },
+    {
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "missing_value",
+      "value": "oui"
+    },
+    {
+      "family": "poele",
+      "key": "temperature_maximale_four_avec_manche",
+      "kind": "missing_value",
+      "value": "200 °C"
+    },
+    {
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_value",
+      "value": "inox nu"
+    },
+    {
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "missing_value",
+      "value": "20 cm"
+    },
+    {
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_value",
+      "value": "230 °C"
+    },
+    {
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_value",
+      "value": "180 °C"
+    },
+    {
+      "family": "poele",
+      "key": "foyer_induction",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "fixation_du_manche",
+      "kind": "missing_value",
+      "value": "amovible"
+    },
+    {
+      "family": "poele",
+      "key": "fixation_manche",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "fixation_manche",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "fixation_du_manche",
+      "kind": "missing_value",
+      "value": "fixe"
+    },
+    {
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "missing_value",
+      "value": "fonte émaillée"
+    },
+    {
+      "family": "poele",
+      "key": "temperature_maximale_au_four_avec_manche",
+      "kind": "missing_value",
+      "value": "moins de 200 degrés"
+    },
+    {
+      "family": "poele",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "20 cm"
+    },
+    {
+      "family": "poele",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "moins de 200 degrés"
+    },
+    {
+      "family": "poele",
+      "key": "lot_panneaux",
+      "kind": "missing_value",
+      "value": "2 panneaux"
+    },
+    {
+      "family": "poele",
+      "key": "fixation_du_manche",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_value",
+      "value": "moins de 200 °C"
+    },
+    {
+      "family": "poele",
+      "key": "surface_cuisson",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "diametre_poele",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "poele",
+      "key": "temperature_four_avec_manche",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "missing_value",
+      "value": "passants"
+    },
+    {
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "missing_value",
+      "value": "deux panneaux"
+    },
+    {
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "missing_value",
+      "value": "écru"
+    },
+    {
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "value": "240 cm"
+    },
+    {
+      "family": "rideau",
+      "key": "doublure",
+      "kind": "missing_value",
+      "value": "fixée par couture"
+    },
+    {
+      "family": "rideau",
+      "key": "doublure",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "missing_value",
+      "value": "avec doublure"
+    },
+    {
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "value": "plus de 240 cm"
+    },
+    {
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "missing_value",
+      "value": "sans doublure"
+    },
+    {
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "missing_value",
+      "value": "un panneau"
+    },
+    {
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "missing_value",
+      "value": "œillets"
+    },
+    {
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "missing_value",
+      "value": "bleu nuit"
+    },
+    {
+      "family": "rideau",
+      "key": "lot_panneaux",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "missing_value",
+      "value": "ruban fronceur"
+    },
+    {
+      "family": "rideau",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "oui"
+    },
+    {
+      "family": "rideau",
+      "key": "missing_attribute",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "derivable",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "missing_value",
+      "value": "doux"
+    },
+    {
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "value": "220 cm"
+    },
+    {
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "missing_value",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "value": "> 240 cm"
+    },
+    {
+      "family": "rideau",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_value",
+      "value": "unobserved"
+    },
+    {
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "surface_cuisson",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "foyer_induction",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "temperature_four_avec_manche",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "diametre_poele",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "hauteur_finie_panneau",
+      "kind": "missing_value",
+      "value": "moins de 240 cm"
+    },
+    {
+      "family": "rideau",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "sans doublure"
+    },
+    {
+      "family": "rideau",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "bleu nuit"
+    },
+    {
+      "family": "rideau",
+      "key": "doublure_rapportee",
+      "kind": "missing_value",
+      "value": "sans doublure ajoutée"
+    },
+    {
+      "family": "rideau",
+      "key": "coloris_rideau",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "category_labels",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "observation_period",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "synthetic",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "version",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rideau",
+      "key": "tete_rideau",
+      "kind": "missing_value",
+      "value": "pattes"
+    }
+  ],
+  "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+  "split": "dev"
+}

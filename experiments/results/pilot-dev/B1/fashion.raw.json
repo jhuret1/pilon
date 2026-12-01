@@ -1,0 +1,1231 @@
+{
+  "domain": "fashion",
+  "case_ids": [
+    "q-bd98e4d1a6a7dc70",
+    "q-10e0f79652f6930d",
+    "q-e71f2ffe3e163e3a",
+    "q-b1d33009693807e0",
+    "q-8634f1cca205804a",
+    "q-0801152d42c7ad4b",
+    "q-494370f042d46dfa",
+    "q-a9b12a0bfabb83fd",
+    "q-1a49351c6d6b2964",
+    "q-2a1461fa168934fa"
+  ],
+  "prediction": {
+    "criteria": [
+      {
+        "key": "underarm_vents",
+        "value": "mesh panels",
+        "kind": "covered",
+        "quote": "underarm ventilation: mesh panels",
+        "start": 43,
+        "end": 66,
+        "family": "rain_shells",
+        "request_id": "q-bd98e4d1a6a7dc70"
+      },
+      {
+        "key": "hood_attachment",
+        "value": "detachable",
+        "kind": "covered",
+        "quote": "Hood attachment: detachable",
+        "start": 0,
+        "end": 103,
+        "family": "rain_shells",
+        "request_id": "q-bd98e4d1a6a7dc70"
+      },
+      {
+        "key": "hood_attachment",
+        "value": "detachable",
+        "kind": "covered",
+        "quote": "Hood attachment: detachable",
+        "start": 66,
+        "end": 83,
+        "family": "rain_shells",
+        "request_id": "q-e71f2ffe3e163e3a"
+      },
+      {
+        "key": "hood_attachment",
+        "value": "fixed",
+        "kind": "covered",
+        "quote": "Hood attachment: fixed",
+        "start": 66,
+        "end": 83,
+        "family": "rain_shells",
+        "request_id": "q-e71f2ffe3e163e3a"
+      },
+      {
+        "key": "hood_attachment",
+        "value": "hoodless",
+        "kind": "covered",
+        "quote": "Hood attachment: hoodless",
+        "start": 66,
+        "end": 83,
+        "family": "rain_shells",
+        "request_id": "q-e71f2ffe3e163e3a"
+      },
+      {
+        "key": "underarm_vents",
+        "value": "mesh",
+        "kind": "covered",
+        "quote": "Underarm ventilation: mesh panels",
+        "start": 41,
+        "end": 66,
+        "family": "rain_shells",
+        "request_id": "q-8634f1cca205804a"
+      },
+      {
+        "key": "underarm_vents",
+        "value": "",
+        "kind": "unresolved",
+        "quote": "Underarm ventilation: mesh panels",
+        "start": 41,
+        "end": 66,
+        "family": "rain_shells",
+        "request_id": "q-8634f1cca205804a"
+      },
+      {
+        "key": "cuff_fastening",
+        "value": "",
+        "kind": "missing_attribute",
+        "quote": "",
+        "start": 0,
+        "end": 66,
+        "family": "rain_shells",
+        "request_id": "q-8634f1cca205804a"
+      },
+      {
+        "key": "hood_attachment",
+        "value": "fixed",
+        "kind": "covered",
+        "quote": "Hood attachment: permanently attached",
+        "start": 36,
+        "end": 56,
+        "family": "rain_shells",
+        "request_id": "q-494370f042d46dfa"
+      },
+      {
+        "key": "packed_mass_with_pouch",
+        "value": "300 g",
+        "kind": "missing_value",
+        "quote": "Rain shell weighing 300 g or more with its stuff sack",
+        "start": 66,
+        "end": 83,
+        "family": "rain_shells",
+        "request_id": "q-494370f042d46dfa"
+      },
+      {
+        "key": "cuff_fastening",
+        "value": "press studs",
+        "kind": "covered",
+        "quote": "Cuff fastening: press studs",
+        "start": 49,
+        "end": 66,
+        "family": "rain_shells",
+        "request_id": "q-1a49351c6d6b2964"
+      },
+      {
+        "key": "packed_mass_with_pouch",
+        "value": "300 g",
+        "kind": "missing_value",
+        "quote": "Rain shell weighing 300 g or more with its stuff sack",
+        "start": 56,
+        "end": 83,
+        "family": "rain_shells",
+        "request_id": "q-1a49351c6d6b2964"
+      },
+      {
+        "key": "underwire",
+        "value": "wire-free",
+        "kind": "covered",
+        "quote": "Underwire construction: wire-free",
+        "start": 36,
+        "end": 56,
+        "family": "sports_bras",
+        "request_id": "q-10e0f79652f6930d"
+      },
+      {
+        "key": "shoulder_strap_width",
+        "value": "30 mm",
+        "kind": "covered",
+        "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+        "start": 56,
+        "end": 83,
+        "family": "sports_bras",
+        "request_id": "q-10e0f79652f6930d"
+      },
+      {
+        "key": "back strap layout",
+        "value": "front opening",
+        "kind": "unresolved",
+        "quote": "opens at the front",
+        "start": 30,
+        "end": 43,
+        "family": "sports_bras",
+        "request_id": "q-0801152d42c7ad4b"
+      },
+      {
+        "key": "support_level",
+        "value": "medium",
+        "kind": "covered",
+        "quote": "Manufacturer support level: medium",
+        "start": 36,
+        "end": 66,
+        "family": "sports_bras",
+        "request_id": "q-a9b12a0bfabb83fd"
+      },
+      {
+        "key": "support_level",
+        "value": "light",
+        "kind": "covered",
+        "quote": "Manufacturer support level: light",
+        "start": 36,
+        "end": 66,
+        "family": "sports_bras",
+        "request_id": "q-a9b12a0bfabb83fd"
+      },
+      {
+        "key": "support_level",
+        "value": "high",
+        "kind": "covered",
+        "quote": "Manufacturer support level: high",
+        "start": 36,
+        "end": 66,
+        "family": "sports_bras",
+        "request_id": "q-a9b12a0bfabb83fd"
+      },
+      {
+        "key": "underwire",
+        "value": "wire-free",
+        "kind": "covered",
+        "quote": "Underwire construction: wire-free",
+        "start": 36,
+        "end": 43,
+        "family": "sports_bras",
+        "request_id": "q-2a1461fa168934fa"
+      },
+      {
+        "key": "cup_padding",
+        "value": "sewn-in pads",
+        "kind": "covered",
+        "quote": "Cup padding: sewn-in pads",
+        "start": 0,
+        "end": 66,
+        "family": "sports_bras",
+        "request_id": "q-2a1461fa168934fa"
+      }
+    ],
+    "opportunities": [
+      {
+        "key": "hood_attachment",
+        "kind": "missing_value",
+        "value": "fixed",
+        "family": "rain_shells"
+      },
+      {
+        "key": "underarm_vents",
+        "kind": "missing_value",
+        "value": "mesh panels",
+        "family": "rain_shells"
+      },
+      {
+        "key": "hood_attachment",
+        "kind": "missing_value",
+        "value": "detachable",
+        "family": "rain_shells"
+      },
+      {
+        "key": "hood_attachment",
+        "kind": "missing_value",
+        "value": "hoodless",
+        "family": "rain_shells"
+      },
+      {
+        "key": "underarm_vents",
+        "kind": "missing_value",
+        "value": "mesh",
+        "family": "rain_shells"
+      },
+      {
+        "key": "cuff_fastening",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rain_shells"
+      },
+      {
+        "key": "packed_mass_with_pouch",
+        "kind": "missing_value",
+        "value": "300 g",
+        "family": "rain_shells"
+      },
+      {
+        "key": "shoulder_strap_width",
+        "kind": "missing_value",
+        "value": "25 mm or wider",
+        "family": "sports_bras"
+      },
+      {
+        "key": "underwire",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "sports_bras"
+      },
+      {
+        "key": "support_level",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "sports_bras"
+      },
+      {
+        "key": "support_level",
+        "kind": "missing_value",
+        "value": "high",
+        "family": "sports_bras"
+      },
+      {
+        "key": "support_level",
+        "kind": "missing_value",
+        "value": "medium",
+        "family": "sports_bras"
+      },
+      {
+        "key": "support_level",
+        "kind": "missing_value",
+        "value": "light",
+        "family": "sports_bras"
+      },
+      {
+        "key": "missing_value",
+        "kind": "missing_value",
+        "value": "unpadded",
+        "family": "sports_bras"
+      },
+      {
+        "key": "missing_attribute",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "sports_bras"
+      },
+      {
+        "key": "derivable",
+        "kind": "derivable",
+        "value": "",
+        "family": "sports_bras"
+      }
+    ],
+    "assignments": [],
+    "errors": [
+      {
+        "variant": "B1",
+        "stage": "b1_single_pass",
+        "request_id": "q-b1d33009693807e0",
+        "family": "sports_bras",
+        "reason": "ValueError"
+      }
+    ]
+  },
+  "replies": [
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "79a07cdc71e807214f3e8feb97f65882b7ec5e2eb0e04123355a66077492ce9f",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "underarm_vents",
+            "kind": "covered",
+            "quote": "underarm ventilation: mesh panels",
+            "start": 43,
+            "value": "mesh panels"
+          },
+          {
+            "end": 103,
+            "key": "hood_attachment",
+            "kind": "covered",
+            "quote": "Hood attachment: detachable",
+            "start": 0,
+            "value": "detachable"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "hood_attachment",
+            "kind": "missing_value",
+            "value": "fixed"
+          },
+          {
+            "key": "underarm_vents",
+            "kind": "missing_value",
+            "value": "mesh panels"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "59d6a9a054fd7308ff26f72f22f916c01044a1b86e8654af11275cd095a01863",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 83,
+            "key": "hood_attachment",
+            "kind": "covered",
+            "quote": "Hood attachment: detachable",
+            "start": 66,
+            "value": "detachable"
+          },
+          {
+            "end": 83,
+            "key": "hood_attachment",
+            "kind": "covered",
+            "quote": "Hood attachment: fixed",
+            "start": 66,
+            "value": "fixed"
+          },
+          {
+            "end": 83,
+            "key": "hood_attachment",
+            "kind": "covered",
+            "quote": "Hood attachment: hoodless",
+            "start": 66,
+            "value": "hoodless"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "hood_attachment",
+            "kind": "missing_value",
+            "value": "detachable"
+          },
+          {
+            "key": "hood_attachment",
+            "kind": "missing_value",
+            "value": "fixed"
+          },
+          {
+            "key": "hood_attachment",
+            "kind": "missing_value",
+            "value": "hoodless"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "12bb68ffb8f439342645b219c34f47ca918d5735d397fa846fa4d56b3f42ea84",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "underarm_vents",
+            "kind": "covered",
+            "quote": "Underarm ventilation: mesh panels",
+            "start": 41,
+            "value": "mesh"
+          },
+          {
+            "end": 66,
+            "key": "underarm_vents",
+            "kind": "unresolved",
+            "quote": "Underarm ventilation: mesh panels",
+            "start": 41,
+            "value": ""
+          },
+          {
+            "end": 66,
+            "key": "cuff_fastening",
+            "kind": "missing_attribute",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "underarm_vents",
+            "kind": "missing_value",
+            "value": "mesh"
+          },
+          {
+            "key": "cuff_fastening",
+            "kind": "missing_attribute",
+            "value": ""
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "6312398ca1f87a43012e86816228f834a76c6542e83ffe927198faecc36c30c5",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 56,
+            "key": "hood_attachment",
+            "kind": "covered",
+            "quote": "Hood attachment: permanently attached",
+            "start": 36,
+            "value": "fixed"
+          },
+          {
+            "end": 83,
+            "key": "packed_mass_with_pouch",
+            "kind": "missing_value",
+            "quote": "Rain shell weighing 300 g or more with its stuff sack",
+            "start": 66,
+            "value": "300 g"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "packed_mass_with_pouch",
+            "kind": "missing_value",
+            "value": "300 g"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "97a57c301a149fa661bb5819e4c963c5a571f3cdef56cddace38cbaed57ec1c1",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "cuff_fastening",
+            "kind": "covered",
+            "quote": "Cuff fastening: press studs",
+            "start": 49,
+            "value": "press studs"
+          },
+          {
+            "end": 83,
+            "key": "packed_mass_with_pouch",
+            "kind": "missing_value",
+            "quote": "Rain shell weighing 300 g or more with its stuff sack",
+            "start": 56,
+            "value": "300 g"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "packed_mass_with_pouch",
+            "kind": "missing_value",
+            "value": "300 g"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "23811a0c2a6cecb999b5d06ad316d22ab180ab02bc5f608940924bd59f036e3e",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 56,
+            "key": "underwire",
+            "kind": "covered",
+            "quote": "Underwire construction: wire-free",
+            "start": 36,
+            "value": "wire-free"
+          },
+          {
+            "end": 83,
+            "key": "shoulder_strap_width",
+            "kind": "covered",
+            "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+            "start": 56,
+            "value": "30 mm"
+          },
+          {
+            "end": 83,
+            "key": "shoulder_strap_width",
+            "kind": "covered",
+            "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+            "start": 56,
+            "value": "30 mm"
+          },
+          {
+            "end": 83,
+            "key": "shoulder_strap_width",
+            "kind": "covered",
+            "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+            "start": 56,
+            "value": "30 mm"
+          },
+          {
+            "end": 83,
+            "key": "shoulder_strap_width",
+            "kind": "covered",
+            "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+            "start": 56,
+            "value": "30 mm"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "shoulder_strap_width",
+            "kind": "missing_value",
+            "value": "25 mm or wider"
+          },
+          {
+            "key": "underwire",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "support_level",
+            "kind": "missing_attribute",
+            "value": ""
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "20d3cb833b981ab2f54c7dcd25ee8f5ffcd6283c93f245aedfecb9eb004724d9",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 43,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: medium",
+            "start": 24,
+            "value": "medium"
+          },
+          {
+            "end": 66,
+            "key": "underwire",
+            "kind": "covered",
+            "quote": "The cups are supported by underwires.",
+            "start": 43,
+            "value": "wired"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "missing_value",
+            "kind": "missing_value",
+            "value": "moderate support"
+          },
+          {
+            "key": "missing_attribute",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "derivable",
+            "kind": "derivable",
+            "value": "underwire"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "c26d48ac09dd4a363cc14699f03f7c32521e2d0229a0082e3cb2e6d918d81967",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 43,
+            "key": "back strap layout",
+            "kind": "unresolved",
+            "quote": "opens at the front",
+            "start": 30,
+            "value": "front opening"
+          }
+        ],
+        "opportunities": []
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "da67041d51b7111dd13e1123e64fb62cbe5573f3d750c4dd66b34469fb3bb189",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: medium",
+            "start": 36,
+            "value": "medium"
+          },
+          {
+            "end": 66,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: light",
+            "start": 36,
+            "value": "light"
+          },
+          {
+            "end": 66,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: high",
+            "start": 36,
+            "value": "high"
+          },
+          {
+            "end": 66,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: medium",
+            "start": 36,
+            "value": "medium"
+          },
+          {
+            "end": 66,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: high",
+            "start": 36,
+            "value": "high"
+          },
+          {
+            "end": 66,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: light",
+            "start": 36,
+            "value": "light"
+          },
+          {
+            "end": 66,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: medium",
+            "start": 36,
+            "value": "medium"
+          },
+          {
+            "end": 66,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: high",
+            "start": 36,
+            "value": "high"
+          },
+          {
+            "end": 66,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: light",
+            "start": 36,
+            "value": "light"
+          },
+          {
+            "end": 66,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: medium",
+            "start": 36,
+            "value": "medium"
+          },
+          {
+            "end": 66,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: high",
+            "start": 36,
+            "value": "high"
+          },
+          {
+            "end": 66,
+            "key": "support_level",
+            "kind": "covered",
+            "quote": "Manufacturer support level: light",
+            "start": 36,
+            "value": "light"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "support_level",
+            "kind": "missing_value",
+            "value": "high"
+          },
+          {
+            "key": "support_level",
+            "kind": "missing_value",
+            "value": "medium"
+          },
+          {
+            "key": "support_level",
+            "kind": "missing_value",
+            "value": "light"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "f627a88edfca79c10f6897e70a4e4cf304e82344cee41916d03ff053342658d3",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 43,
+            "key": "underwire",
+            "kind": "covered",
+            "quote": "Underwire construction: wire-free",
+            "start": 36,
+            "value": "wire-free"
+          },
+          {
+            "end": 66,
+            "key": "cup_padding",
+            "kind": "covered",
+            "quote": "Cup padding: sewn-in pads",
+            "start": 0,
+            "value": "sewn-in pads"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "missing_value",
+            "kind": "missing_value",
+            "value": "unpadded"
+          },
+          {
+            "key": "missing_attribute",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "derivable",
+            "kind": "derivable",
+            "value": ""
+          }
+        ]
+      }
+    }
+  ],
+  "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+  "stats": {
+    "wall_seconds": 37.4328467999585,
+    "cpu_seconds": 1.59375,
+    "memory_peak_bytes": 302544,
+    "memory_measurement": "tracemalloc peak Python allocations"
+  },
+  "billing": {
+    "billed_usd": 0.0044226,
+    "known_billed_usd": 0.0044226,
+    "unknown_cost_calls": 0,
+    "receipts": [
+      {
+        "id": 12,
+        "cache_key": "bbd3c7a85bb8c258a79935e3891451c1284db4157b8b528e34792cc76546bd46",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156533.597284,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156533.598968,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00060825",
+        "input_tokens": 3623,
+        "output_tokens": 108,
+        "reasoning_tokens": 0,
+        "elapsed": 3.1368015999905765,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 13,
+        "cache_key": "322aa8156e1117fddd049f8db39e3baee451d1d338c4456c701bc3968a7f1b3b",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156537.0134814,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156537.0155404,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00040155",
+        "input_tokens": 3621,
+        "output_tokens": 148,
+        "reasoning_tokens": 0,
+        "elapsed": 3.398887200281024,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 14,
+        "cache_key": "91805fc6eb7581733dd3dc34e1497d1facfec32ff249d2a4aa45b852f2776d4b",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156540.6647327,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156540.666535,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0003948",
+        "input_tokens": 3620,
+        "output_tokens": 137,
+        "reasoning_tokens": 0,
+        "elapsed": 3.184340300038457,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 15,
+        "cache_key": "e804342963fc451c9a345c44e639d5934a1d955196fa4029cc896378291e1765",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156544.0852516,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156544.0871396,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0003741",
+        "input_tokens": 3618,
+        "output_tokens": 103,
+        "reasoning_tokens": 0,
+        "elapsed": 2.5185202001594007,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 16,
+        "cache_key": "2112a079d97fd9928c5c5e59248ebcff33a88b13d368923e853fc650258362a8",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156546.8445706,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156546.8465087,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00037725",
+        "input_tokens": 3627,
+        "output_tokens": 106,
+        "reasoning_tokens": 0,
+        "elapsed": 2.7397704999893904,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 17,
+        "cache_key": "e7996aca80ede6143be8968574762634b52d0f1238c926f2f8c321b9dc19e4ab",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156549.8309836,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156549.8324625,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00069855",
+        "input_tokens": 3661,
+        "output_tokens": 249,
+        "reasoning_tokens": 0,
+        "elapsed": 4.72943550022319,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 18,
+        "cache_key": "b184f9ee153c1b761be4469ef42718a0543ac5f00d330f02f51bedb3025e0843",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156554.8379357,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156554.8402166,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0003606",
+        "input_tokens": 3652,
+        "output_tokens": 120,
+        "reasoning_tokens": 0,
+        "elapsed": 2.7976854001171887,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 19,
+        "cache_key": "7938bb939f34830cf5d5ab97d8972045bdc5b14d4edc74dbaa34efc1577f9417",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156557.9121082,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156557.9139059,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00031485",
+        "input_tokens": 3651,
+        "output_tokens": 44,
+        "reasoning_tokens": 0,
+        "elapsed": 1.50578449992463,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 20,
+        "cache_key": "6ac63282c291eca7f83d8744781512f7854635e7f104839b0cf944bbeb3e43f9",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156559.7090747,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156559.713209,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0005307",
+        "input_tokens": 3650,
+        "output_tokens": 404,
+        "reasoning_tokens": 0,
+        "elapsed": 7.82099620020017,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 21,
+        "cache_key": "395688873497f1450f589c8a604c35a2940175fd6803a4af92241876e2831226",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156567.8153582,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156567.8179727,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00036195",
+        "input_tokens": 3657,
+        "output_tokens": 121,
+        "reasoning_tokens": 0,
+        "elapsed": 2.8731339001096785,
+        "error": null,
+        "reserve_usd": 0.036096
+      }
+    ],
+    "cache_hits": []
+  },
+  "usage": {
+    "attempts": 10,
+    "cache_hits": 0,
+    "retries": 0,
+    "failed_calls": 0,
+    "p50_latency_s": 3.0049677500501275,
+    "p95_latency_s": 7.82099620020017,
+    "input_tokens": 36380,
+    "output_tokens": 1540,
+    "reasoning_tokens": 0
+  }
+}

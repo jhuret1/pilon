@@ -1,0 +1,906 @@
+{
+  "domain": "fashion",
+  "case_ids": [
+    "q-bd98e4d1a6a7dc70",
+    "q-10e0f79652f6930d",
+    "q-e71f2ffe3e163e3a",
+    "q-b1d33009693807e0",
+    "q-8634f1cca205804a",
+    "q-0801152d42c7ad4b",
+    "q-494370f042d46dfa",
+    "q-a9b12a0bfabb83fd",
+    "q-1a49351c6d6b2964",
+    "q-2a1461fa168934fa"
+  ],
+  "prediction": {
+    "criteria": [
+      {
+        "request_id": "q-bd98e4d1a6a7dc70",
+        "family": "rain_shells",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 102,
+        "quote": "Rain shells: Rain shell with underarm mesh vents; Which rain jacket has a hood that can’t be detached?"
+      },
+      {
+        "request_id": "q-e71f2ffe3e163e3a",
+        "family": "rain_shells",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 110,
+        "quote": "Rain shells — Rain jacket with snap-fastening cuffs; Does any rain jacket have a hood I can remove completely?"
+      },
+      {
+        "request_id": "q-8634f1cca205804a",
+        "family": "rain_shells",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 116,
+        "quote": "Is there a jacket that has mesh for ventilation under the arms?; Rain jacket with snap-fastening cuffs | Rain shells"
+      },
+      {
+        "request_id": "q-494370f042d46dfa",
+        "family": "rain_shells",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 112,
+        "quote": "Rain shell with a permanently attached hood; Rain shell weighing 300 g or more with its stuff sack | Rain shells"
+      },
+      {
+        "request_id": "q-1a49351c6d6b2964",
+        "family": "rain_shells",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 121,
+        "quote": "Which shell has cuffs I can close with a press stud?; Rain shell weighing 300 g or more with its stuff sack | Rain shells"
+      },
+      {
+        "request_id": "q-10e0f79652f6930d",
+        "family": "sports_bras",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 99,
+        "quote": "Sports bra without underwire; Sports bra with each shoulder strap 25 mm wide or wider (Sports bras)"
+      },
+      {
+        "request_id": "q-b1d33009693807e0",
+        "family": "sports_bras",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 73,
+        "quote": "Sports bra with moderate support; Sports bra with underwire (Sports bras)"
+      },
+      {
+        "request_id": "q-0801152d42c7ad4b",
+        "family": "sports_bras",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 57,
+        "quote": "I prefer something that opens at the front. | Sports bras"
+      },
+      {
+        "request_id": "q-a9b12a0bfabb83fd",
+        "family": "sports_bras",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 52,
+        "quote": "Sports bras — Do you have the one with more support?"
+      },
+      {
+        "request_id": "q-2a1461fa168934fa",
+        "family": "sports_bras",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 83,
+        "quote": "Sports bra with underwire; Which bra has the pads sewn into the cups? (Sports bras)"
+      }
+    ],
+    "opportunities": [],
+    "assignments": [],
+    "errors": [
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-bd98e4d1a6a7dc70",
+        "family": "rain_shells",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-e71f2ffe3e163e3a",
+        "family": "rain_shells",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-8634f1cca205804a",
+        "family": "rain_shells",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-494370f042d46dfa",
+        "family": "rain_shells",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-1a49351c6d6b2964",
+        "family": "rain_shells",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-10e0f79652f6930d",
+        "family": "sports_bras",
+        "reason": "2 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-b1d33009693807e0",
+        "family": "sports_bras",
+        "reason": "2 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-0801152d42c7ad4b",
+        "family": "sports_bras",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-a9b12a0bfabb83fd",
+        "family": "sports_bras",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-2a1461fa168934fa",
+        "family": "sports_bras",
+        "reason": "2 invalid semantic claims"
+      }
+    ]
+  },
+  "replies": [
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "cfa078ecfa1c54f2efd7179336d845f077cd3ecd73822115836249bfc453f983",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "rain_shells"
+            ],
+            "end": 66,
+            "fact_key": "hood_attachment",
+            "label": "Hood attachment",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Which rain jacket has a hood that can’t be detached?",
+            "rationale": "The customer is asking for a rain jacket with a hood that cannot be detached. While 'fixed' is a possible value for hood attachment, it is not explicitly listed as an observed value in the model. Therefore, the requested value is not observed in the current schema.",
+            "start": 54,
+            "value": "cannot be detached"
+          }
+        ],
+        "interpretation": "The customer is inquiring about a specific feature of a rain shell regarding the hood attachment, specifically looking for a non-detachable hood. This feature is represented in the model but the exact requested value is not observed.",
+        "record_id": "q-bd98e4d1a6a7dc70"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "287a9cbb1b797809b09296fa1daced2ea3cf6a70099f7cfbb04b76ed1d5572bd",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "rain_shells"
+            ],
+            "end": 90,
+            "fact_key": "hood_attachment",
+            "label": "Hood attachment",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Does any rain jacket have a hood I can remove completely?",
+            "rationale": "The customer is inquiring about a rain jacket with a removable hood. While the attribute 'Hood attachment' exists, the specific value 'detachable' is not observed in the current dataset, indicating a gap in available options.",
+            "start": 66,
+            "value": "removable"
+          }
+        ],
+        "interpretation": "The customer is looking for a rain jacket that features a completely removable hood, which is not currently represented in the observed values for hood attachment.",
+        "record_id": "q-e71f2ffe3e163e3a"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "6ad134f0bdb7f4017487693cef0690c1ff4f7c6ccb6e2e5f56a9e24808391dff",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "unresolved",
+            "category_refs": [
+              "rain_shells"
+            ],
+            "end": 66,
+            "fact_key": null,
+            "label": "Underarm ventilation",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Is there a jacket that has mesh for ventilation under the arms?",
+            "rationale": "The customer is asking for a specific feature (mesh for ventilation under the arms) that is not explicitly listed in the observed values for underarm ventilation, which only includes 'zippered'. Therefore, it is unclear if the requested feature is available in the current product offerings.",
+            "start": 0,
+            "value": "mesh for ventilation under the arms"
+          }
+        ],
+        "interpretation": "The customer is inquiring about a rain jacket with specific underarm ventilation features that are not clearly represented in the existing product attributes.",
+        "record_id": "q-8634f1cca205804a"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "f1ca454de65d3450f34459c1fe00de50546bcd3ef29cfe7e4e14c7c3783a2d31",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "rain_shells"
+            ],
+            "end": 66,
+            "fact_key": "packed_mass_with_pouch",
+            "label": "Combined mass of shell and pouch",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Rain shell weighing 300 g or more with its stuff sack",
+            "rationale": "The requested weight of 300 g or more is not observed in the existing values for 'Combined mass of shell and pouch', which are '245 g' and '328 g'.",
+            "start": 43,
+            "value": "300 g"
+          }
+        ],
+        "interpretation": "The customer is requesting a rain shell with a specific weight requirement that is not fully met by the observed values in the model.",
+        "record_id": "q-494370f042d46dfa"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "712f7a5c138e252d672b9047cc0c5a7cea28326f816780f8efb26194992a629d",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "unresolved",
+            "category_refs": [
+              "rain_shells"
+            ],
+            "end": 66,
+            "fact_key": null,
+            "label": "Cuff closure type",
+            "matched_value": null,
+            "proposed_key": "cuff_closure_type",
+            "quote": "Which shell has cuffs I can close with a press stud?",
+            "rationale": "The customer is inquiring about a specific feature (cuff closure type) that is not represented in the existing schema. There is no attribute related to cuff closure types in the provided model, indicating a genuine absence of this attribute.",
+            "start": 0,
+            "value": "press stud"
+          }
+        ],
+        "interpretation": "The customer is looking for a rain shell with a specific feature related to cuff closures, which is not currently captured in the existing model attributes.",
+        "record_id": "q-1a49351c6d6b2964"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "a0e99316d85e2c8cecb914afddb158afc498d633f55c29c539b1c7eb96439904",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "sports_bras"
+            ],
+            "end": 66,
+            "fact_key": "underwire",
+            "label": "Underwire construction",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Sports bra without underwire",
+            "rationale": "The requested value 'without underwire' is not observed in the existing values for the 'Underwire construction' attribute, which are 'wired' and 'wire-free'.",
+            "start": 0,
+            "value": "without underwire"
+          },
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "sports_bras"
+            ],
+            "end": 103,
+            "fact_key": "shoulder_strap_width",
+            "label": "Width of one strap at shoulder",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "shoulder strap 25 mm wide or wider",
+            "rationale": "The requested value '25 mm wide or wider' does not match the observed values for 'Width of one strap at shoulder', which are '18 mm' and '30 mm'.",
+            "start": 66,
+            "value": "25 mm wide or wider"
+          }
+        ],
+        "interpretation": "The customer is requesting a sports bra without underwire and with shoulder straps that are 25 mm wide or wider. However, the requested specifications do not match the observed values in the existing model.",
+        "record_id": "q-10e0f79652f6930d"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "a633b2e1fad76b3c0f38d82ef5a384ab11f010a6b8e89f6574e4a5fad50112b6",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "sports_bras"
+            ],
+            "end": 66,
+            "fact_key": "support_level",
+            "label": "Manufacturer support level",
+            "matched_value": "medium",
+            "proposed_key": null,
+            "quote": "Sports bra with moderate support; Sports bra with underwire (Sports bras)",
+            "rationale": "The customer requested a sports bra with 'moderate support', which corresponds to the observed value 'medium' in the support_level attribute for sports bras.",
+            "start": 0,
+            "value": "moderate support"
+          },
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "sports_bras"
+            ],
+            "end": 66,
+            "fact_key": "underwire",
+            "label": "Underwire construction",
+            "matched_value": "wired",
+            "proposed_key": null,
+            "quote": "Sports bra with moderate support; Sports bra with underwire (Sports bras)",
+            "rationale": "The customer specified 'underwire', which matches the observed value 'wired' in the underwire attribute for sports bras.",
+            "start": 0,
+            "value": "underwire"
+          }
+        ],
+        "interpretation": "The customer is looking for a sports bra that provides moderate support and includes underwire, both of which are represented in the existing model.",
+        "record_id": "q-b1d33009693807e0"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "5c56649c53dcdbcc5e678f9ba8c602a376df42688a2087f346d667a0b3cdeea1",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "sports_bras"
+            ],
+            "end": 43,
+            "fact_key": "hood_attachment",
+            "label": "Hood attachment",
+            "matched_value": "detachable",
+            "proposed_key": null,
+            "quote": "I prefer something that opens at the front.",
+            "rationale": "The customer is requesting a front-opening sports bra, which aligns with the existing attribute of hood attachment in the context of sports bras, where 'detachable' can be interpreted as a front-opening feature.",
+            "start": 0,
+            "value": "detachable"
+          }
+        ],
+        "interpretation": "The customer is looking for a sports bra that opens at the front, which can be represented by the existing attribute of hood attachment with a matched value of 'detachable'.",
+        "record_id": "q-0801152d42c7ad4b"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "069bb3a0f825b2928cfdf55228abad66781925a889b3e871a58e03c4ef995fdd",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "sports_bras"
+            ],
+            "end": 66,
+            "fact_key": "support_level",
+            "label": "Manufacturer support level",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Sports bras — Do you have the one with more support?",
+            "rationale": "The customer is requesting a sports bra with 'more support', which implies a higher level of support than what is currently available. The observed values for support level are 'light', 'medium', and 'high', but the specific requested value is not provided in the existing data.",
+            "start": 0,
+            "value": "more support"
+          }
+        ],
+        "interpretation": "The customer is looking for a sports bra that offers a higher level of support than what is currently available in the observed data.",
+        "record_id": "q-a9b12a0bfabb83fd"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "63fc0c6fc55bf1cb420e4f4ff655b00b9066b453eb524e7b32a3bd5fab434ef6",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "sports_bras"
+            ],
+            "end": 66,
+            "fact_key": "underwire",
+            "label": "Underwire construction",
+            "matched_value": "wired",
+            "proposed_key": null,
+            "quote": "Sports bra with underwire; Which bra has the pads sewn into the cups? (Sports bras)",
+            "rationale": "The customer request specifies 'Sports bra with underwire', which matches the observed value 'wired' for the attribute 'Underwire construction'.",
+            "start": 0,
+            "value": "underwire"
+          },
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "sports_bras"
+            ],
+            "end": 66,
+            "fact_key": "cup_padding",
+            "label": "Cup padding",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Sports bra with underwire; Which bra has the pads sewn into the cups? (Sports bras)",
+            "rationale": "The customer is asking for a sports bra with pads sewn into the cups, but the observed values for 'Cup padding' only include 'removable pads', which does not match the request for sewn-in pads.",
+            "start": 0,
+            "value": "pads sewn into the cups"
+          }
+        ],
+        "interpretation": "The customer is looking for a sports bra that features underwire and has pads sewn into the cups. The request aligns with the existing attribute for underwire construction but presents a value gap for the cup padding attribute.",
+        "record_id": "q-2a1461fa168934fa"
+      }
+    }
+  ],
+  "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+  "stats": {
+    "wall_seconds": 34.670549700036645,
+    "cpu_seconds": 1.65625,
+    "memory_peak_bytes": 378872,
+    "memory_measurement": "tracemalloc peak Python allocations"
+  },
+  "billing": {
+    "billed_usd": 0.0033495,
+    "known_billed_usd": 0.0033495,
+    "unknown_cost_calls": 0,
+    "receipts": [
+      {
+        "id": 42,
+        "cache_key": "05ddce68d0f52330cf6f8b36b1851420611e8de3b9adf8ae6293c71f6c09f597",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156680.117446,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156680.1195803,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0003318",
+        "input_tokens": 1448,
+        "output_tokens": 191,
+        "reasoning_tokens": 0,
+        "elapsed": 3.3110221000388265,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 43,
+        "cache_key": "8f780b3ac74fd69fb4ff70e98701d5fca4e5490cadf9d0c1fc6b1de963fe3e11",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156683.7645023,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156683.7661772,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0003156",
+        "input_tokens": 1444,
+        "output_tokens": 165,
+        "reasoning_tokens": 0,
+        "elapsed": 2.649466299917549,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 44,
+        "cache_key": "10c88e1b5314f552272c3edc29f39f6a1164b283e42909c834bbd112f8c52de0",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156686.6956239,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156686.6980498,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00031995",
+        "input_tokens": 1441,
+        "output_tokens": 173,
+        "reasoning_tokens": 0,
+        "elapsed": 2.929970800410956,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 45,
+        "cache_key": "7c08f4460484204d0709c4ca71e5a2ce046ebc190e4b773f24d2755e0d728bb0",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156689.9125164,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156689.9148018,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0003093",
+        "input_tokens": 1438,
+        "output_tokens": 156,
+        "reasoning_tokens": 0,
+        "elapsed": 2.670783399604261,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 46,
+        "cache_key": "4fc85c52cc8875f66c355343478f0b4c4ba17859605613bf82f34452ff4203f6",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156692.849767,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156692.852413,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00031965",
+        "input_tokens": 1451,
+        "output_tokens": 170,
+        "reasoning_tokens": 0,
+        "elapsed": 2.6344392001628876,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 47,
+        "cache_key": "176787b8a064aef390d07d2311602de0e6db74b51c5b6d7a356f0cee95f4576b",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156695.7772567,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156695.779329,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00037785",
+        "input_tokens": 1443,
+        "output_tokens": 269,
+        "reasoning_tokens": 0,
+        "elapsed": 3.606793100014329,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 48,
+        "cache_key": "a2de8a280bb83d63b41f2676e450ae331e8a32164f5a4f3eefd47daba5a92826",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156699.668242,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156699.6704443,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00036",
+        "input_tokens": 1432,
+        "output_tokens": 242,
+        "reasoning_tokens": 0,
+        "elapsed": 3.746871199924499,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 49,
+        "cache_key": "e57e1d4ad7997b0d0e5f6afaf6fa31926372cbe7a0d26c4d9414ce62bb0eb032",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156703.6722434,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156703.6742637,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00031215",
+        "input_tokens": 1433,
+        "output_tokens": 162,
+        "reasoning_tokens": 0,
+        "elapsed": 2.7275260002352297,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 50,
+        "cache_key": "b03e6e82361bf96ade9bfab02a186c648d34a26693f0b13df80041092fa3b8c9",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156706.6347969,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156706.6369417,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00031665",
+        "input_tokens": 1431,
+        "output_tokens": 170,
+        "reasoning_tokens": 0,
+        "elapsed": 3.4793496998026967,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 51,
+        "cache_key": "9d4dbb410c75fd62a36a1b52b5f307a63f0d7dae6634f8c844487a3575d00325",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156710.3899822,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+          "tier": "cheap"
+        },
+        "started": 1796156710.3919244,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00038655",
+        "input_tokens": 1437,
+        "output_tokens": 285,
+        "reasoning_tokens": 0,
+        "elapsed": 4.129114199895412,
+        "error": null,
+        "reserve_usd": 0.036096
+      }
+    ],
+    "cache_hits": []
+  },
+  "usage": {
+    "attempts": 10,
+    "cache_hits": 0,
+    "retries": 0,
+    "failed_calls": 0,
+    "p50_latency_s": 3.1204964502248913,
+    "p95_latency_s": 4.129114199895412,
+    "input_tokens": 14398,
+    "output_tokens": 1983,
+    "reasoning_tokens": 0
+  }
+}

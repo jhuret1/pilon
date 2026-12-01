@@ -1,0 +1,50 @@
+{
+  "stage": "pre-pilot offline development",
+  "observed_checks": {
+    "new_experiment_tests": {
+      "passed": 102,
+      "skipped": 1,
+      "skip_reason": "real BERTopic dependencies unavailable in measured interpreter"
+    },
+    "existing_and_new_tests_subset": {
+      "passed": 1443,
+      "skipped": 99,
+      "deselected": 4,
+      "excluded_module": "tests/test_sdk_presentation.py",
+      "one_initial_failure": "extension installation outside checkout requires installed pilon; separately passed after building/installing a local wheel"
+    },
+    "excluded_environment_checks": [
+      "ASGI TestClient Windows asyncio socketpair",
+      "Meilisearch HTTP loopback",
+      "snapshot hard-link publish",
+      "Windows process-tree termination in two quickstart checks"
+    ],
+    "other": [
+      "local wheel built and installed; external SDK extension test passed",
+      "frozen dev B0 predictions and scores reproduced",
+      "development stage and retrieval measurements replayed",
+      "encrypted holdout round-trip and individual SHA-256 files verified",
+      "LangExtract 1.7.1 real-library and frozen multilingual E5 CPU paths exercised without paid inference"
+    ]
+  },
+  "post_recovery_offline_checks": {
+    "experiment_tests_passed": 116,
+    "experiment_tests_skipped": 1,
+    "skip_reason": "real BERTopic dependencies unavailable in measured interpreter",
+    "full_development_baseline_cases_locked_and_replayed": 300,
+    "heldout_execution_tested_on": "invented inputs only"
+  },
+  "development_truncation_recovery_checks": {
+    "experiment_tests_passed": 120,
+    "experiment_tests_skipped": 1,
+    "skip_reason": "real BERTopic dependencies unavailable in measured interpreter",
+    "copied_live_ledger_verified": {
+      "reused_successful_replies": 57,
+      "two_billed_length_receipts_for_one_case": [4096, 12288],
+      "terminal_case_errors": 1,
+      "advanced_to_following_case": true,
+      "provider_calls": 0
+    }
+  },
+  "scope": "Pre-pilot checks refer to the first integrated snapshot. Post-recovery checks include the adaptive pilot and the full-study commands. Live billing and comparative measurements require their own receipts."
+}

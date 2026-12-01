@@ -41,6 +41,38 @@ def test_discovery_forecast_induction_usage(feed):
     assert set(conflict["competing_values"]) == {"tapered", "wide"}
 
 
+def test_measurement_conflict_preserves_both_sources_and_blocks_assignment(feed):
+    model, _ = feed
+    model["aliases"] = {"tread depth": ["lug-depth"]}
+    common = {"category": model["category"]}
+    demand = dict(common, id="q", role="demand", source="chat", text="What is the lug depth?",
+                  date=model["window_end"])
+    catalog = dict(common, role="catalog", product_id="shoe", source="pim")
+    decimal = dict(catalog, id="decimal", text="Tread-depth: 3.5 mm")
+    interval = dict(catalog, id="interval", source="manual", text="Tread depth: 3-5 mm")
+
+    candidate, = explore(model, [demand, decimal, interval])["candidates"]
+    assert candidate["demand_events"] == 1
+    assert candidate["forecast"]["assignable_products"] == 0
+    assert candidate["induction"]["assignments"] == []
+    assert candidate["usage"]["product_ids_by_value"] == {}
+    conflict, = candidate["induction"]["conflicts"]
+    assert conflict["product_id"] == "shoe"
+    competing = conflict["competing_values"]
+    assert set(competing) == {"3.5 mm", "3-5 mm"}
+    for value, row in (("3.5 mm", decimal), ("3-5 mm", interval)):
+        proof, = competing[value]
+        assert proof["record_id"] == row["id"]
+        assert proof["quote"] == row["text"][proof["start"]:proof["end"]] == row["text"]
+
+    # Textual values still tolerate punctuation and case differences across sources.
+    decimal["text"] = "Tread-depth: Low-profile"
+    interval["text"] = "Tread depth: LOW PROFILE"
+    candidate, = explore(model, [demand, decimal, interval])["candidates"]
+    assert candidate["induction"]["conflicts"] == []
+    assert candidate["usage"]["product_ids_by_value"] == {"low profile": ["shoe"]}
+
+
 def test_new_facet_reacts_to_inputs(feed):
     model, rows = feed
     model["existing_facets"].append("toe_box")

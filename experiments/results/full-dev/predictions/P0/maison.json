@@ -1,0 +1,1814 @@
+{
+  "assignments": [],
+  "case_ids": [
+    "q-f5a890c9655be361",
+    "q-42c713dddabb821b",
+    "q-a253ebc46e778b94",
+    "q-4866fb31f458d961",
+    "q-d18f3c8ddfd6b910",
+    "q-cc6e7aad2df53a72",
+    "q-80a67ef85db8ccfe",
+    "q-3dd9b6364b03d2a0",
+    "q-2d46d26e65794c7c",
+    "q-aeb7edd2c7c36aab",
+    "q-3d62ded5454ca761",
+    "q-b9cbf8579b371a7e",
+    "q-674d3f1d53243917",
+    "q-f83cc464b0b92ab0",
+    "q-a6da1453a2ad46dd",
+    "q-8eaab1effa98cfa1",
+    "q-e0ec3e6b0de09b8f",
+    "q-e0e33a65c7ece29b",
+    "q-a185f7af1fca603d",
+    "q-ac6828cda7b1de5c",
+    "q-28e1645a7dcdad60",
+    "q-56956716b380d323",
+    "q-afb82793939ea071",
+    "q-9d891e3211058182",
+    "q-cbdddf8650b3a771",
+    "q-5ebf6ab6717d28ca",
+    "q-ac9e82cc52ed68c7",
+    "q-0c2980f5f73bca26",
+    "q-e243a8b03d8f6e91",
+    "q-406401b9d299e83e",
+    "q-b2aba41835cbff6f",
+    "q-0314049c34bca42b",
+    "q-1007e47ac9bb645f",
+    "q-767121db9c947bcc",
+    "q-1e853c3d04baab64",
+    "q-cd9526851f832e58",
+    "q-cea347d5111faef6",
+    "q-7574311fccd2830b",
+    "q-fcee4eaa0ba7f147",
+    "q-c0f3dd2a6c5fb56c",
+    "q-179966a4967d9594",
+    "q-cdddab4dc1378033",
+    "q-45b2c100b2c95a0e",
+    "q-bc88f6126e91b856",
+    "q-6d6a320513fbdf42",
+    "q-d8b6015de9e1edba",
+    "q-428cb4015e3cbd69",
+    "q-6665a550cd96b077",
+    "q-56964c24a61742cb",
+    "q-4317d0c5e3242eaf",
+    "q-9f1dbb1186405e9e",
+    "q-dbdc95626df7c033",
+    "q-7f862dd107df9240",
+    "q-0a31c8cd736b926c",
+    "q-9a6b858253d4b336",
+    "q-2f386426ef1667ad",
+    "q-547ca6bfa5361d16",
+    "q-dce078b729a14f45",
+    "q-527e00cae7cbf5a0",
+    "q-2709f0558b7bdc13",
+    "q-7434c60b1bfc6e59",
+    "q-cfd61963017dcac2",
+    "q-c3dfaea5f06eedae",
+    "q-4357df07be519e49",
+    "q-dbf957a79493bbd7",
+    "q-bcf16b7912141cbd",
+    "q-5b56414dd9f5d5f5",
+    "q-6e130e04bab36eb0",
+    "q-3fa3b3a233de48b0",
+    "q-135535f6226f0fe0",
+    "q-9417b0983d7206a6",
+    "q-6a00b02ac85fc7bc",
+    "q-2def54f890f208bf",
+    "q-1be0b43445bda963",
+    "q-da7513e6268ee596",
+    "q-7b1b55b5e48c295d",
+    "q-209da2e1fa996e24",
+    "q-81c15d653f34997e",
+    "q-a850d019ec395708",
+    "q-f85f7870adbb1e51",
+    "q-5d6ca85ca9f4d911",
+    "q-299b4749c3d6c54d",
+    "q-79ee6f2d77a7c5a7",
+    "q-3c3cb073897ab7ea",
+    "q-5a111ee6c02b30d9",
+    "q-7ff2667a3ca2f189",
+    "q-bc7f25f1d179b352",
+    "q-82f6f1dcbd296927",
+    "q-bafcf183e2f89374",
+    "q-0a566292906855dc",
+    "q-de074039ce307c09",
+    "q-4dd25b1cc5c5a509",
+    "q-f9dfbf56e4fb4056",
+    "q-7c6a604b7d03b3d4",
+    "q-a6f5ffc30b068cc4",
+    "q-6d30601e2291df44",
+    "q-14deba6737520b7e",
+    "q-4ff1607759c2e5e2",
+    "q-b2ca1b296560226d",
+    "q-62d68b643fc87c90"
+  ],
+  "case_set_sha256": "3c669ddc07fc0addcbaff3643b769f716fd86fafa956cc74ae9a521f95b9fec1",
+  "criteria": [
+    {
+      "end": 64,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Poêle indiquée comme non compatible induction",
+      "request_id": "q-f5a890c9655be361",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 153,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle compatible four à 200 °C, manche en place ; Quelle poêle mesure 24 centimètres d’un bord à l’autre quand on mesure par le haut ? | Poêle de cuisson",
+      "request_id": "q-a253ebc46e778b94",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 98,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson — Sur quelle poêle puis-je enlever le manche ? ; Poêle de 28 cm mesurés au rebord",
+      "request_id": "q-d18f3c8ddfd6b910",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 87,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Dans quelle poêle peut-on cuire directement sur l’acier carbone nu ? | Poêle de cuisson",
+      "request_id": "q-80a67ef85db8ccfe",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 243,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Dans quelle poêle les aliments cuisent-ils directement sur l’acier inoxydable, sans couche de revêtement ? ; Sur quelle poêle la température maximale autorisée au four est-elle de moins de 200 degrés si je laisse le manche ?",
+      "request_id": "q-2d46d26e65794c7c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 110,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle à poignée non amovible ; Poêle dont le maximum au four avec poignée reste sous 200 °C (Poêle de cuisson)",
+      "request_id": "q-3d62ded5454ca761",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 63,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle dont l’intérieur est en fonte émaillée (Poêle de cuisson)",
+      "request_id": "q-674d3f1d53243917",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 106,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Laquelle mesure 20 centimètres de diamètre à l’ouverture ? ; Poêle compatible induction",
+      "request_id": "q-a6da1453a2ad46dd",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 90,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Poêle de 24 cm de diamètre à l’ouverture ; Poêle à poignée non amovible",
+      "request_id": "q-e0ec3e6b0de09b8f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 45,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Poêle compatible induction",
+      "request_id": "q-a185f7af1fca603d",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 118,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de 28 cm mesurés au rebord ; Quelle poêle fonctionnera sur une table de cuisson à induction ? (Poêle de cuisson)",
+      "request_id": "q-28e1645a7dcdad60",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 188,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle dont le maximum au four avec poignée reste sous 200 °C ; Dans quelle poêle les aliments cuisent-ils directement sur l’acier inoxydable, sans couche de revêtement ? (Poêle de cuisson)",
+      "request_id": "q-afb82793939ea071",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 86,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Il me faudrait quelque chose qui tienne sur le bord, vous avez ça ? (Poêle de cuisson)",
+      "request_id": "q-cbdddf8650b3a771",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 127,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle compatible four à 200 °C, manche en place ; Laquelle mesure 20 centimètres de diamètre à l’ouverture ? (Poêle de cuisson)",
+      "request_id": "q-ac9e82cc52ed68c7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 159,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson — Sur quelle poêle puis-je enlever le manche ? ; Pour quelle poêle le fabricant précise-t-il qu’elle ne convient pas aux plaques à induction ?",
+      "request_id": "q-e243a8b03d8f6e91",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 87,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Dans quelle poêle peut-on cuire directement sur l’acier carbone nu ? (Poêle de cuisson)",
+      "request_id": "q-b2aba41835cbff6f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 108,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle à surface de cuisson en inox nu ; Auriez-vous une poêle dont le manche reste fixé ? | Poêle de cuisson",
+      "request_id": "q-1007e47ac9bb645f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 135,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson — Auriez-vous une poêle dont le manche reste fixé ? ; Quelle poêle fonctionnera sur une table de cuisson à induction ?",
+      "request_id": "q-1e853c3d04baab64",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 63,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson — Poêle dont l’intérieur est en fonte émaillée",
+      "request_id": "q-cea347d5111faef6",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 164,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de 20 cm de diamètre au rebord ; Dans quelle poêle les aliments cuisent-ils directement sur l’acier inoxydable, sans couche de revêtement ? (Poêle de cuisson)",
+      "request_id": "q-fcee4eaa0ba7f147",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 122,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson — Poêle de 24 cm de diamètre à l’ouverture ; Poêle dont le maximum au four avec poignée reste sous 200 °C",
+      "request_id": "q-179966a4967d9594",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson — Quelle poêle fonctionnera sur une table de cuisson à induction ?",
+      "request_id": "q-45b2c100b2c95a0e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 82,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Poêle de 28 cm mesurés au rebord ; Poêle à poignée non amovible",
+      "request_id": "q-6d6a320513fbdf42",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 173,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Sur quelle poêle la température maximale autorisée au four est-elle de moins de 200 degrés si je laisse le manche ? ; Poêle en acier au carbone non revêtu",
+      "request_id": "q-428cb4015e3cbd69",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 112,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson — Pour quelle poêle le fabricant précise-t-il qu’elle ne convient pas aux plaques à induction ?",
+      "request_id": "q-56964c24a61742cb",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 86,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Il me faudrait quelque chose qui tienne sur le bord, vous avez ça ?",
+      "request_id": "q-9f1dbb1186405e9e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 132,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle à poignée détachable ; Quelle poêle mesure 24 centimètres d’un bord à l’autre quand on mesure par le haut ? | Poêle de cuisson",
+      "request_id": "q-7f862dd107df9240",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 55,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle en acier au carbone non revêtu (Poêle de cuisson)",
+      "request_id": "q-9a6b858253d4b336",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 192,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson — Dans quelle poêle les aliments cuisent-ils directement sur l’acier inoxydable, sans couche de revêtement ? ; Quelle poêle fonctionnera sur une table de cuisson à induction ?",
+      "request_id": "q-547ca6bfa5361d16",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 110,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle à poignée non amovible ; Poêle dont le maximum au four avec poignée reste sous 200 °C | Poêle de cuisson",
+      "request_id": "q-527e00cae7cbf5a0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 105,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Dans quelle poêle la surface en contact avec les aliments est-elle en fonte émaillée ? | Poêle de cuisson",
+      "request_id": "q-7434c60b1bfc6e59",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 129,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson — Laquelle mesure 20 centimètres de diamètre à l’ouverture ? ; Auriez-vous une poêle dont le manche reste fixé ?",
+      "request_id": "q-c3dfaea5f06eedae",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 150,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Quelle poêle mesure 24 centimètres d’un bord à l’autre quand on mesure par le haut ? ; Poêle dont l’intérieur est en fonte émaillée (Poêle de cuisson)",
+      "request_id": "q-dbf957a79493bbd7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Quelle poêle fonctionnera sur une table de cuisson à induction ? (Poêle de cuisson)",
+      "request_id": "q-5b56414dd9f5d5f5",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 173,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Avez-vous une poêle de 28 centimètres de diamètre à l’ouverture ? ; Dans quelle poêle la surface en contact avec les aliments est-elle en fonte émaillée ?",
+      "request_id": "q-3fa3b3a233de48b0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 195,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Sur quelle poêle la température maximale autorisée au four est-elle de moins de 200 degrés si je laisse le manche ? ; Laquelle mesure 20 centimètres de diamètre à l’ouverture ? | Poêle de cuisson",
+      "request_id": "q-9417b0983d7206a6",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 64,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle indiquée comme non compatible induction | Poêle de cuisson",
+      "request_id": "q-2def54f890f208bf",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 105,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle compatible four à 200 °C, manche en place ; Poêle de 20 cm de diamètre au rebord | Poêle de cuisson",
+      "request_id": "q-da7513e6268ee596",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 74,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Quand vous dites une paire, on reçoit quoi exactement ? | Poêle de cuisson",
+      "request_id": "q-209da2e1fa996e24",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 55,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle en acier au carbone non revêtu | Poêle de cuisson",
+      "request_id": "q-a850d019ec395708",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 160,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Dans quelle poêle les aliments cuisent-ils directement sur l’acier inoxydable, sans couche de revêtement ? ; Poêle de 28 cm mesurés au rebord",
+      "request_id": "q-5d6ca85ca9f4d911",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 118,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Poêle à poignée non amovible ; Dans quelle poêle peut-on cuire directement sur l’acier carbone nu ?",
+      "request_id": "q-79ee6f2d77a7c5a7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 63,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Poêle dont l’intérieur est en fonte émaillée",
+      "request_id": "q-5a111ee6c02b30d9",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 173,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de 20 cm de diamètre au rebord ; Sur quelle poêle la température maximale autorisée au four est-elle de moins de 200 degrés si je laisse le manche ? (Poêle de cuisson)",
+      "request_id": "q-bc7f25f1d179b352",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 170,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle de cuisson : Quelle poêle mesure 24 centimètres d’un bord à l’autre quand on mesure par le haut ? ; Quelle poêle fonctionnera sur une table de cuisson à induction ?",
+      "request_id": "q-bafcf183e2f89374",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 45,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle compatible induction | Poêle de cuisson",
+      "request_id": "q-de074039ce307c09",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 173,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Avez-vous une poêle de 28 centimètres de diamètre à l’ouverture ? ; Dans quelle poêle la surface en contact avec les aliments est-elle en fonte émaillée ? | Poêle de cuisson",
+      "request_id": "q-f9dfbf56e4fb4056",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 177,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Sur quelle poêle la température maximale autorisée au four est-elle de moins de 200 degrés si je laisse le manche ? ; Poêle de 24 cm de diamètre à l’ouverture | Poêle de cuisson",
+      "request_id": "q-a6f5ffc30b068cc4",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 64,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle indiquée comme non compatible induction (Poêle de cuisson)",
+      "request_id": "q-14deba6737520b7e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 175,
+      "family": "poele",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Poêle compatible four à 200 °C, manche en place ; Dans quelle poêle les aliments cuisent-ils directement sur l’acier inoxydable, sans couche de revêtement ? | Poêle de cuisson",
+      "request_id": "q-b2ca1b296560226d",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 61,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Rideau à passants en tissu pour tringle",
+      "request_id": "q-42c713dddabb821b",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 104,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Rideau prêt à poser écru ; Puis-je acheter ces rideaux par deux dans le même lot ?",
+      "request_id": "q-4866fb31f458d961",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 110,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Rideaux prêts à poser en lot de deux ; Rideau prêt à poser, hauteur finie de 240 cm pile",
+      "request_id": "q-cc6e7aad2df53a72",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 67,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau doublé avec doublure fixée par couture | Rideau prêt à poser",
+      "request_id": "q-3dd9b6364b03d2a0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 154,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Avez-vous un rideau dont la hauteur finie reste en dessous de deux mètres quarante ? ; Rideau doublé avec doublure fixée par couture",
+      "request_id": "q-aeb7edd2c7c36aab",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 109,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser de plus de 240 cm de haut ; Rideau à passants en tissu pour tringle (Rideau prêt à poser)",
+      "request_id": "q-b9cbf8579b371a7e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 98,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Avez-vous un rideau sans deuxième épaisseur rapportée en guise de doublure ?",
+      "request_id": "q-f83cc464b0b92ab0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 117,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser vendu en panneau individuel ; Rideau doublé avec doublure fixée par couture | Rideau prêt à poser",
+      "request_id": "q-8eaab1effa98cfa1",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 132,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Quels rideaux ont des œillets dans lesquels je peux enfiler ma barre ? ; Rideau prêt à poser coloris bleu nuit",
+      "request_id": "q-e0e33a65c7ece29b",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 58,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser à ruban fronceur | Rideau prêt à poser",
+      "request_id": "q-ac6828cda7b1de5c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 91,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Rideau prêt à poser coloris bleu nuit ; Rideau à œillets pour tringle",
+      "request_id": "q-56956716b380d323",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 165,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Avez-vous un rideau qui mesure précisément 2,40 m entre le bord du haut et le bas de l’ourlet ? ; Rideau doublé avec doublure fixée par couture (Rideau prêt à poser)",
+      "request_id": "q-9d891e3211058182",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 72,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Chez vous, doux, ça correspond à quoi exactement ?",
+      "request_id": "q-5ebf6ab6717d28ca",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 140,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Rideau à passants en tissu pour tringle ; Avez-vous un rideau sans deuxième épaisseur rapportée en guise de doublure ?",
+      "request_id": "q-0c2980f5f73bca26",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 133,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Rideau prêt à poser écru ; Avez-vous un rideau dont la hauteur finie reste en dessous de deux mètres quarante ?",
+      "request_id": "q-406401b9d299e83e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 58,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideaux prêts à poser en lot de deux (Rideau prêt à poser)",
+      "request_id": "q-0314049c34bca42b",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 115,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Rideau doublé avec doublure fixée par couture ; Rideau prêt à poser de plus de 240 cm de haut",
+      "request_id": "q-767121db9c947bcc",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 164,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Avez-vous un rideau dont la hauteur finie reste en dessous de deux mètres quarante ? ; Puis-je acheter ces rideaux par deux dans le même lot ? (Rideau prêt à poser)",
+      "request_id": "q-cd9526851f832e58",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 67,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Rideau prêt à poser de plus de 240 cm de haut",
+      "request_id": "q-7574311fccd2830b",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 111,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser sans doublure ajoutée ; Rideau prêt à poser de plus de 240 cm de haut (Rideau prêt à poser)",
+      "request_id": "q-c0f3dd2a6c5fb56c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 128,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Est-ce que je peux acheter un seul panneau de ce rideau ? ; Existe-t-il un modèle de rideau en bleu nuit ? (Rideau prêt à poser)",
+      "request_id": "q-cdddab4dc1378033",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 51,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Rideau à œillets pour tringle",
+      "request_id": "q-bc88f6126e91b856",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 92,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Rideau prêt à poser à ruban fronceur ; Ce rideau existe-t-il en écru ?",
+      "request_id": "q-d8b6015de9e1edba",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 128,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser coloris bleu nuit ; Sur lequel de vos rideaux la doublure est-elle cousue au panneau ? | Rideau prêt à poser",
+      "request_id": "q-6665a550cd96b077",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 71,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Rideau prêt à poser, hauteur finie de 240 cm pile",
+      "request_id": "q-4317d0c5e3242eaf",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 62,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Ça supporte la chaleur jusqu’à combien ?",
+      "request_id": "q-dbdc95626df7c033",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 101,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Rideau à passants en tissu pour tringle ; Rideau prêt à poser coloris bleu nuit",
+      "request_id": "q-0a31c8cd736b926c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 46,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser écru (Rideau prêt à poser)",
+      "request_id": "q-2f386426ef1667ad",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 102,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideaux prêts à poser en lot de deux ; Rideau prêt à poser sans doublure ajoutée | Rideau prêt à poser",
+      "request_id": "q-dce078b729a14f45",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 116,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau doublé avec doublure fixée par couture ; Rideau prêt à poser de moins de 240 cm de haut (Rideau prêt à poser)",
+      "request_id": "q-2709f0558b7bdc13",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 106,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Avez-vous un rideau dont la hauteur finie reste en dessous de deux mètres quarante ? | Rideau prêt à poser",
+      "request_id": "q-cfd61963017dcac2",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 132,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Quels rideaux dépassent 2,40 m, une fois la hauteur mesurée jusqu’à l’ourlet ? ; Rideau à œillets pour tringle",
+      "request_id": "q-4357df07be519e49",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 146,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Avez-vous un rideau sans deuxième épaisseur rapportée en guise de doublure ? ; Rideau prêt à poser de plus de 240 cm de haut",
+      "request_id": "q-bcf16b7912141cbd",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 69,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Rideau prêt à poser vendu en panneau individuel",
+      "request_id": "q-6e130e04bab36eb0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 171,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Quels rideaux ont des œillets dans lesquels je peux enfiler ma barre ? ; Avez-vous un rideau sans deuxième épaisseur rapportée en guise de doublure ?",
+      "request_id": "q-135535f6226f0fe0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 127,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser à ruban fronceur ; Sur lequel de vos rideaux la doublure est-elle cousue au panneau ? (Rideau prêt à poser)",
+      "request_id": "q-6a00b02ac85fc7bc",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 59,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser coloris bleu nuit | Rideau prêt à poser",
+      "request_id": "q-1be0b43445bda963",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 119,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Rideau prêt à poser, hauteur finie de 240 cm pile ; Rideau doublé avec doublure fixée par couture",
+      "request_id": "q-7b1b55b5e48c295d",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 54,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Est-ce que ça passe pour un 30 ?",
+      "request_id": "q-81c15d653f34997e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 61,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau à passants en tissu pour tringle (Rideau prêt à poser)",
+      "request_id": "q-f85f7870adbb1e51",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 103,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Ce rideau existe-t-il en écru ? ; Rideau prêt à poser vendu en panneau individuel (Rideau prêt à poser)",
+      "request_id": "q-299b4749c3d6c54d",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 107,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideaux prêts à poser en lot de deux ; Rideau prêt à poser de moins de 240 cm de haut | Rideau prêt à poser",
+      "request_id": "q-3c3cb073897ab7ea",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 88,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Sur lequel de vos rideaux la doublure est-elle cousue au panneau ? (Rideau prêt à poser)",
+      "request_id": "q-7ff2667a3ca2f189",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 166,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Avez-vous un rideau dont la hauteur finie reste en dessous de deux mètres quarante ? ; Est-ce que je peux acheter un seul panneau de ce rideau ?",
+      "request_id": "q-82f6f1dcbd296927",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 160,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Quels rideaux dépassent 2,40 m, une fois la hauteur mesurée jusqu’à l’ourlet ? ; Est-ce que je peux acheter un seul panneau de ce rideau ?",
+      "request_id": "q-0a566292906855dc",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 63,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser sans doublure ajoutée (Rideau prêt à poser)",
+      "request_id": "q-4dd25b1cc5c5a509",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 127,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser : Est-ce que je peux acheter un seul panneau de ce rideau ? ; Rideau prêt à poser de plus de 240 cm de haut",
+      "request_id": "q-7c6a604b7d03b3d4",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 144,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Quels rideaux ont des œillets dans lesquels je peux enfiler ma barre ? ; Rideau prêt à poser, hauteur finie de 240 cm pile | Rideau prêt à poser",
+      "request_id": "q-6d30601e2291df44",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 58,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser à ruban fronceur (Rideau prêt à poser)",
+      "request_id": "q-4ff1607759c2e5e2",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 130,
+      "family": "rideau",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Rideau prêt à poser — Rideau prêt à poser coloris bleu nuit ; Quels rideaux s’enfilent sur la barre grâce à des boucles en tissu ?",
+      "request_id": "q-62d68b643fc87c90",
+      "start": 0,
+      "value": ""
+    }
+  ],
+  "domain": "maison",
+  "errors": [
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-f5a890c9655be361",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-a253ebc46e778b94",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-d18f3c8ddfd6b910",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-80a67ef85db8ccfe",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-2d46d26e65794c7c",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-3d62ded5454ca761",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-674d3f1d53243917",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-a6da1453a2ad46dd",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-e0ec3e6b0de09b8f",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-a185f7af1fca603d",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-28e1645a7dcdad60",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-afb82793939ea071",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-cbdddf8650b3a771",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-ac9e82cc52ed68c7",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-e243a8b03d8f6e91",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-b2aba41835cbff6f",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-1007e47ac9bb645f",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-1e853c3d04baab64",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-cea347d5111faef6",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-fcee4eaa0ba7f147",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-179966a4967d9594",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-45b2c100b2c95a0e",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-6d6a320513fbdf42",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-428cb4015e3cbd69",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-56964c24a61742cb",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-9f1dbb1186405e9e",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-7f862dd107df9240",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-9a6b858253d4b336",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-547ca6bfa5361d16",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-527e00cae7cbf5a0",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-7434c60b1bfc6e59",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-c3dfaea5f06eedae",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-dbf957a79493bbd7",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-5b56414dd9f5d5f5",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-3fa3b3a233de48b0",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-9417b0983d7206a6",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-2def54f890f208bf",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-da7513e6268ee596",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-209da2e1fa996e24",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-a850d019ec395708",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-5d6ca85ca9f4d911",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-79ee6f2d77a7c5a7",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-5a111ee6c02b30d9",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-bc7f25f1d179b352",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-bafcf183e2f89374",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-de074039ce307c09",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-f9dfbf56e4fb4056",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-a6f5ffc30b068cc4",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-14deba6737520b7e",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "poele",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-b2ca1b296560226d",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-42c713dddabb821b",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-4866fb31f458d961",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-cc6e7aad2df53a72",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "3 invalid semantic claims",
+      "request_id": "q-3dd9b6364b03d2a0",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-aeb7edd2c7c36aab",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-b9cbf8579b371a7e",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-f83cc464b0b92ab0",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-8eaab1effa98cfa1",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-e0e33a65c7ece29b",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-ac6828cda7b1de5c",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-56956716b380d323",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-9d891e3211058182",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-5ebf6ab6717d28ca",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-0c2980f5f73bca26",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-406401b9d299e83e",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-0314049c34bca42b",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-767121db9c947bcc",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-cd9526851f832e58",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-7574311fccd2830b",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-c0f3dd2a6c5fb56c",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-cdddab4dc1378033",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-bc88f6126e91b856",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-d8b6015de9e1edba",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-6665a550cd96b077",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-4317d0c5e3242eaf",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-dbdc95626df7c033",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-0a31c8cd736b926c",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-2f386426ef1667ad",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "3 invalid semantic claims",
+      "request_id": "q-dce078b729a14f45",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-2709f0558b7bdc13",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-cfd61963017dcac2",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-4357df07be519e49",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-bcf16b7912141cbd",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-6e130e04bab36eb0",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-135535f6226f0fe0",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-6a00b02ac85fc7bc",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-1be0b43445bda963",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-7b1b55b5e48c295d",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-81c15d653f34997e",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-f85f7870adbb1e51",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-299b4749c3d6c54d",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-3c3cb073897ab7ea",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-7ff2667a3ca2f189",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-82f6f1dcbd296927",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-0a566292906855dc",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-4dd25b1cc5c5a509",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-7c6a604b7d03b3d4",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-6d30601e2291df44",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-4ff1607759c2e5e2",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "rideau",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-62d68b643fc87c90",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    }
+  ],
+  "opportunities": [],
+  "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+  "split": "dev"
+}

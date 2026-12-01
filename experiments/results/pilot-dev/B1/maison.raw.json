@@ -1,0 +1,2152 @@
+{
+  "domain": "maison",
+  "case_ids": [
+    "q-a850d019ec395708",
+    "q-767121db9c947bcc",
+    "q-3d62ded5454ca761",
+    "q-4357df07be519e49",
+    "q-14deba6737520b7e",
+    "q-4dd25b1cc5c5a509",
+    "q-ac9e82cc52ed68c7",
+    "q-42c713dddabb821b",
+    "q-e243a8b03d8f6e91",
+    "q-dce078b729a14f45"
+  ],
+  "prediction": {
+    "criteria": [
+      {
+        "key": "family",
+        "value": "poele",
+        "kind": "covered",
+        "quote": "family: poele",
+        "start": 44,
+        "end": 56,
+        "family": "poele",
+        "request_id": "q-a850d019ec395708"
+      },
+      {
+        "key": "category",
+        "value": "maison",
+        "kind": "covered",
+        "quote": "category: maison",
+        "start": 56,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-a850d019ec395708"
+      },
+      {
+        "key": "surface_cuisson",
+        "value": "",
+        "kind": "unresolved",
+        "quote": "Surface en contact avec les aliments: acier carbone nu",
+        "start": 66,
+        "end": 83,
+        "family": "poele",
+        "request_id": "q-a850d019ec395708"
+      },
+      {
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "quote": "",
+        "start": 0,
+        "end": 0,
+        "family": "poele",
+        "request_id": "q-a850d019ec395708"
+      },
+      {
+        "key": "fixation_du_manche",
+        "value": "amovible",
+        "kind": "covered",
+        "quote": "Fixation du manche: amovible",
+        "start": 30,
+        "end": 43,
+        "family": "poele",
+        "request_id": "q-3d62ded5454ca761"
+      },
+      {
+        "key": "temperature_maximale_au_four_avec_manche",
+        "value": "200 °C",
+        "kind": "missing_value",
+        "quote": "maximum au four avec poignée reste sous 200 °C",
+        "start": 56,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-3d62ded5454ca761"
+      },
+      {
+        "key": "foyer_induction",
+        "value": "non",
+        "kind": "covered",
+        "quote": "Compatibilité induction: non",
+        "start": 43,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-14deba6737520b7e"
+      },
+      {
+        "key": "temperature_four_avec_manche",
+        "value": "200 °C",
+        "kind": "missing_value",
+        "quote": "200 °C",
+        "start": 41,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-ac9e82cc52ed68c7"
+      },
+      {
+        "key": "foyer_induction",
+        "value": "",
+        "kind": "missing_attribute",
+        "quote": "",
+        "start": 0,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-ac9e82cc52ed68c7"
+      },
+      {
+        "key": "surface_cuisson",
+        "value": "",
+        "kind": "missing_attribute",
+        "quote": "",
+        "start": 0,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-ac9e82cc52ed68c7"
+      },
+      {
+        "key": "lot_panneaux",
+        "value": "",
+        "kind": "missing_attribute",
+        "quote": "",
+        "start": 0,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-ac9e82cc52ed68c7"
+      },
+      {
+        "key": "tete_rideau",
+        "value": "",
+        "kind": "missing_attribute",
+        "quote": "",
+        "start": 0,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-ac9e82cc52ed68c7"
+      },
+      {
+        "key": "fixation_du_manche",
+        "value": "fixe",
+        "kind": "covered",
+        "quote": "Fixation du manche: fixe",
+        "start": 54,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-e243a8b03d8f6e91"
+      },
+      {
+        "key": "fixation_du_manche",
+        "value": "amovible",
+        "kind": "covered",
+        "quote": "Fixation du manche: amovible",
+        "start": 54,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-e243a8b03d8f6e91"
+      },
+      {
+        "key": "foyer_induction",
+        "value": "oui",
+        "kind": "covered",
+        "quote": "Compatibilité induction: oui",
+        "start": 54,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-e243a8b03d8f6e91"
+      },
+      {
+        "key": "foyer_induction",
+        "value": "non",
+        "kind": "covered",
+        "quote": "Compatibilité induction: non",
+        "start": 54,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-e243a8b03d8f6e91"
+      },
+      {
+        "key": "temperature_four_avec_manche",
+        "value": "230 °C",
+        "kind": "covered",
+        "quote": "Température maximale au four avec manche: 230 °C",
+        "start": 54,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-e243a8b03d8f6e91"
+      },
+      {
+        "key": "temperature_four_avec_manche",
+        "value": "180 °C",
+        "kind": "covered",
+        "quote": "Température maximale au four avec manche: 180 °C",
+        "start": 54,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-e243a8b03d8f6e91"
+      },
+      {
+        "key": "diametre_poele",
+        "value": "20 cm",
+        "kind": "covered",
+        "quote": "Diamètre au bord supérieur: 20 cm",
+        "start": 54,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-e243a8b03d8f6e91"
+      },
+      {
+        "key": "diametre_poele",
+        "value": "24 cm",
+        "kind": "covered",
+        "quote": "Diamètre au bord supérieur: 24 cm",
+        "start": 54,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-e243a8b03d8f6e91"
+      },
+      {
+        "key": "diametre_poele",
+        "value": "28 cm",
+        "kind": "covered",
+        "quote": "Diamètre au bord supérieur: 28 cm",
+        "start": 54,
+        "end": 66,
+        "family": "poele",
+        "request_id": "q-e243a8b03d8f6e91"
+      },
+      {
+        "key": "category",
+        "value": "maison",
+        "kind": "covered",
+        "quote": "category: maison",
+        "start": 0,
+        "end": 66,
+        "family": "rideau",
+        "request_id": "q-767121db9c947bcc"
+      },
+      {
+        "key": "family",
+        "value": "rideau",
+        "kind": "covered",
+        "quote": "family: rideau",
+        "start": 0,
+        "end": 73,
+        "family": "rideau",
+        "request_id": "q-767121db9c947bcc"
+      },
+      {
+        "key": "role",
+        "value": "demand",
+        "kind": "covered",
+        "quote": "role: demand",
+        "start": 0,
+        "end": 83,
+        "family": "rideau",
+        "request_id": "q-767121db9c947bcc"
+      },
+      {
+        "key": "text",
+        "value": "Rideau prêt à poser — Rideau doublé avec doublure fixée par couture ; Rideau prêt à poser de plus de 240 cm de haut",
+        "kind": "covered",
+        "quote": "text: Rideau prêt à poser — Rideau doublé avec doublure fixée par couture ; Rideau prêt à poser de plus de 240 cm de haut",
+        "start": 0,
+        "end": 103,
+        "family": "rideau",
+        "request_id": "q-767121db9c947bcc"
+      },
+      {
+        "key": "lot_panneaux",
+        "value": "deux panneaux",
+        "kind": "missing_value",
+        "quote": "Nombre de panneaux fournis: deux panneaux",
+        "start": 0,
+        "end": 118,
+        "family": "rideau",
+        "request_id": "q-767121db9c947bcc"
+      },
+      {
+        "key": "temperature_four_avec_manche",
+        "value": "",
+        "kind": "missing_attribute",
+        "quote": "",
+        "start": 0,
+        "end": 118,
+        "family": "rideau",
+        "request_id": "q-767121db9c947bcc"
+      },
+      {
+        "key": "surface_cuisson",
+        "value": "",
+        "kind": "missing_attribute",
+        "quote": "",
+        "start": 0,
+        "end": 118,
+        "family": "rideau",
+        "request_id": "q-767121db9c947bcc"
+      },
+      {
+        "key": "foyer_induction",
+        "value": "",
+        "kind": "missing_attribute",
+        "quote": "",
+        "start": 0,
+        "end": 118,
+        "family": "rideau",
+        "request_id": "q-767121db9c947bcc"
+      },
+      {
+        "key": "diametre_poele",
+        "value": "",
+        "kind": "missing_attribute",
+        "quote": "",
+        "start": 0,
+        "end": 118,
+        "family": "rideau",
+        "request_id": "q-767121db9c947bcc"
+      },
+      {
+        "key": "hauteur_finie_panneau",
+        "value": "240 cm",
+        "kind": "missing_value",
+        "quote": "Le panneau fait 240 cm de haut, ourlet compris.",
+        "start": 0,
+        "end": 118,
+        "family": "rideau",
+        "request_id": "q-767121db9c947bcc"
+      },
+      {
+        "key": "hauteur_finie_panneau",
+        "value": "240 cm",
+        "kind": "covered",
+        "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+        "start": 56,
+        "end": 66,
+        "family": "rideau",
+        "request_id": "q-4357df07be519e49"
+      },
+      {
+        "key": "tete_rideau",
+        "value": "œillets",
+        "kind": "missing_value",
+        "quote": "",
+        "start": 0,
+        "end": 66,
+        "family": "rideau",
+        "request_id": "q-4357df07be519e49"
+      },
+      {
+        "key": "hauteur_finie_panneau",
+        "value": "> 240 cm",
+        "kind": "missing_value",
+        "quote": "",
+        "start": 0,
+        "end": 66,
+        "family": "rideau",
+        "request_id": "q-4357df07be519e49"
+      },
+      {
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "quote": "",
+        "start": 0,
+        "end": 0,
+        "family": "rideau",
+        "request_id": "q-4357df07be519e49"
+      },
+      {
+        "key": "doublure_rapportee",
+        "value": "sans doublure ajoutée",
+        "kind": "covered",
+        "quote": "Rideau prêt à poser sans doublure ajoutée",
+        "start": 0,
+        "end": 66,
+        "family": "rideau",
+        "request_id": "q-4dd25b1cc5c5a509"
+      },
+      {
+        "key": "category",
+        "value": "maison",
+        "kind": "covered",
+        "quote": "Rideau prêt à poser sans doublure ajoutée",
+        "start": 0,
+        "end": 66,
+        "family": "rideau",
+        "request_id": "q-4dd25b1cc5c5a509"
+      },
+      {
+        "key": "family",
+        "value": "rideau",
+        "kind": "covered",
+        "quote": "Rideau prêt à poser sans doublure ajoutée",
+        "start": 0,
+        "end": 66,
+        "family": "rideau",
+        "request_id": "q-4dd25b1cc5c5a509"
+      },
+      {
+        "key": "role",
+        "value": "demand",
+        "kind": "covered",
+        "quote": "Rideau prêt à poser sans doublure ajoutée",
+        "start": 0,
+        "end": 66,
+        "family": "rideau",
+        "request_id": "q-4dd25b1cc5c5a509"
+      },
+      {
+        "key": "category",
+        "value": "maison",
+        "kind": "covered",
+        "quote": "category: maison",
+        "start": 0,
+        "end": 56,
+        "family": "rideau",
+        "request_id": "q-42c713dddabb821b"
+      },
+      {
+        "key": "family",
+        "value": "rideau",
+        "kind": "covered",
+        "quote": "family: rideau",
+        "start": 0,
+        "end": 66,
+        "family": "rideau",
+        "request_id": "q-42c713dddabb821b"
+      },
+      {
+        "key": "role",
+        "value": "demand",
+        "kind": "covered",
+        "quote": "role: demand",
+        "start": 0,
+        "end": 69,
+        "family": "rideau",
+        "request_id": "q-42c713dddabb821b"
+      },
+      {
+        "key": "tete_rideau",
+        "value": "passants",
+        "kind": "missing_value",
+        "quote": "Rideau à passants en tissu pour tringle",
+        "start": 0,
+        "end": 43,
+        "family": "rideau",
+        "request_id": "q-42c713dddabb821b"
+      },
+      {
+        "key": "lot_panneaux",
+        "value": "deux panneaux",
+        "kind": "covered",
+        "quote": "en lot de deux",
+        "start": 36,
+        "end": 56,
+        "family": "rideau",
+        "request_id": "q-dce078b729a14f45"
+      },
+      {
+        "key": "doublure_rapportee",
+        "value": "sans doublure",
+        "kind": "covered",
+        "quote": "sans doublure ajoutée",
+        "start": 66,
+        "end": 83,
+        "family": "rideau",
+        "request_id": "q-dce078b729a14f45"
+      }
+    ],
+    "opportunities": [
+      {
+        "key": "surface_cuisson",
+        "kind": "missing_value",
+        "value": "acier carbone nu",
+        "family": "poele"
+      },
+      {
+        "key": "temperature_maximale_au_four_avec_manche",
+        "kind": "missing_value",
+        "value": "200 °C",
+        "family": "poele"
+      },
+      {
+        "key": "foyer_induction",
+        "kind": "missing_value",
+        "value": "non",
+        "family": "poele"
+      },
+      {
+        "key": "temperature_four_avec_manche",
+        "kind": "missing_value",
+        "value": "180 °C",
+        "family": "poele"
+      },
+      {
+        "key": "surface_cuisson",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "poele"
+      },
+      {
+        "key": "diametre_poele",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "poele"
+      },
+      {
+        "key": "lot_panneaux",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "poele"
+      },
+      {
+        "key": "tete_rideau",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "poele"
+      },
+      {
+        "key": "coloris_rideau",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "poele"
+      },
+      {
+        "key": "hauteur_finie_panneau",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "poele"
+      },
+      {
+        "key": "diametre_poele",
+        "kind": "derivable",
+        "value": "",
+        "family": "poele"
+      },
+      {
+        "key": "surface_cuisson",
+        "kind": "derivable",
+        "value": "",
+        "family": "poele"
+      },
+      {
+        "key": "temperature_four_avec_manche",
+        "kind": "derivable",
+        "value": "",
+        "family": "poele"
+      },
+      {
+        "key": "temperature_four_avec_manche",
+        "kind": "missing_value",
+        "value": "200 °C",
+        "family": "poele"
+      },
+      {
+        "key": "foyer_induction",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "poele"
+      },
+      {
+        "key": "fixation_du_manche",
+        "kind": "missing_value",
+        "value": "amovible",
+        "family": "poele"
+      },
+      {
+        "key": "temperature_four_avec_manche",
+        "kind": "missing_value",
+        "value": "230 °C",
+        "family": "poele"
+      },
+      {
+        "key": "lot_panneaux",
+        "kind": "missing_value",
+        "value": "deux panneaux",
+        "family": "rideau"
+      },
+      {
+        "key": "hauteur_finie_panneau",
+        "kind": "missing_value",
+        "value": "240 cm",
+        "family": "rideau"
+      },
+      {
+        "key": "tete_rideau",
+        "kind": "missing_value",
+        "value": "œillets",
+        "family": "rideau"
+      },
+      {
+        "key": "hauteur_finie_panneau",
+        "kind": "missing_value",
+        "value": "> 240 cm",
+        "family": "rideau"
+      },
+      {
+        "key": "doublure_rapportee",
+        "kind": "missing_value",
+        "value": "sans doublure ajoutée",
+        "family": "rideau"
+      },
+      {
+        "key": "lot_panneaux",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rideau"
+      },
+      {
+        "key": "coloris_rideau",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rideau"
+      },
+      {
+        "key": "hauteur_finie_panneau",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rideau"
+      },
+      {
+        "key": "tete_rideau",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rideau"
+      },
+      {
+        "key": "temperature_four_avec_manche",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rideau"
+      },
+      {
+        "key": "foyer_induction",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rideau"
+      },
+      {
+        "key": "diametre_poele",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rideau"
+      },
+      {
+        "key": "surface_cuisson",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rideau"
+      },
+      {
+        "key": "category_labels",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rideau"
+      },
+      {
+        "key": "observation_period",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rideau"
+      },
+      {
+        "key": "synthetic",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rideau"
+      },
+      {
+        "key": "version",
+        "kind": "missing_attribute",
+        "value": "",
+        "family": "rideau"
+      },
+      {
+        "key": "tete_rideau",
+        "kind": "missing_value",
+        "value": "passants",
+        "family": "rideau"
+      },
+      {
+        "key": "doublure_rapportee",
+        "kind": "missing_value",
+        "value": "sans doublure",
+        "family": "rideau"
+      }
+    ],
+    "assignments": [
+      {
+        "key": "fixation_du_manche",
+        "value": "amovible",
+        "product_id": "1cb4282496a20ad2",
+        "record_id": "doc-1cb4282496a20ad2",
+        "quote": "Fixation du manche: amovible",
+        "start": 30,
+        "end": 43,
+        "family": "poele"
+      },
+      {
+        "key": "fixation_du_manche",
+        "value": "amovible",
+        "product_id": "b263e16bcf3d4a04",
+        "record_id": "doc-b263e16bcf3d4a04",
+        "quote": "Fixation du manche: amovible",
+        "start": 30,
+        "end": 43,
+        "family": "poele"
+      },
+      {
+        "key": "fixation_du_manche",
+        "value": "amovible",
+        "product_id": "ad3bd6cdea377dc0",
+        "record_id": "doc-ad3bd6cdea377dc0",
+        "quote": "Fixation du manche: amovible",
+        "start": 30,
+        "end": 43,
+        "family": "poele"
+      },
+      {
+        "key": "diametre_poele",
+        "value": "20 cm",
+        "product_id": "ab694fd2c0928289",
+        "record_id": "doc-ab694fd2c0928289",
+        "quote": "Diamètre au bord supérieur: 20 cm",
+        "start": 36,
+        "end": 66,
+        "family": "poele"
+      },
+      {
+        "key": "diametre_poele",
+        "value": "20 cm",
+        "product_id": "72749f0d7fd36b3f",
+        "record_id": "doc-72749f0d7fd36b3f",
+        "quote": "Le bord supérieur mesure 20 cm de diamètre.",
+        "start": 36,
+        "end": 66,
+        "family": "poele"
+      },
+      {
+        "key": "diametre_poele",
+        "value": "20 cm",
+        "product_id": "1cb4282496a20ad2",
+        "record_id": "doc-1cb4282496a20ad2",
+        "quote": "Le bord supérieur mesure 20 cm de diamètre.",
+        "start": 36,
+        "end": 66,
+        "family": "poele"
+      },
+      {
+        "key": "diametre_poele",
+        "value": "20 cm",
+        "product_id": "0c2d30bc31c55d57",
+        "record_id": "doc-0c2d30bc31c55d57",
+        "quote": "Mesurée en haut, la poêle fait 20 cm.",
+        "start": 36,
+        "end": 66,
+        "family": "poele"
+      },
+      {
+        "key": "hauteur_finie_panneau",
+        "value": "240 cm",
+        "product_id": "c52148b576b6b1d2",
+        "record_id": "doc-c52148b576b6b1d2",
+        "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+        "start": 56,
+        "end": 66,
+        "family": "rideau"
+      },
+      {
+        "key": "hauteur_finie_panneau",
+        "value": "240 cm",
+        "product_id": "c6d79f81d74070be",
+        "record_id": "doc-c6d79f81d74070be",
+        "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+        "start": 56,
+        "end": 66,
+        "family": "rideau"
+      },
+      {
+        "key": "hauteur_finie_panneau",
+        "value": "240 cm",
+        "product_id": "3eab259fda8a3268",
+        "record_id": "doc-3eab259fda8a3268",
+        "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+        "start": 56,
+        "end": 66,
+        "family": "rideau"
+      }
+    ],
+    "errors": []
+  },
+  "replies": [
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "c1437e9dd78bdc5ff4f227cb503116412054e11871f3409d14691a53e717cfd5",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 56,
+            "key": "family",
+            "kind": "covered",
+            "quote": "family: poele",
+            "start": 44,
+            "value": "poele"
+          },
+          {
+            "end": 66,
+            "key": "category",
+            "kind": "covered",
+            "quote": "category: maison",
+            "start": 56,
+            "value": "maison"
+          },
+          {
+            "end": 83,
+            "key": "surface_cuisson",
+            "kind": "unresolved",
+            "quote": "Surface en contact avec les aliments: acier carbone nu",
+            "start": 66,
+            "value": ""
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "surface_cuisson",
+            "kind": "missing_value",
+            "value": "acier carbone nu"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "0167dc7a432cea644cbd99b7b624023ddc47709cae576c687409213b3ff22de8",
+      "response": {
+        "assignments": [
+          {
+            "end": 43,
+            "key": "fixation_du_manche",
+            "product_id": "1cb4282496a20ad2",
+            "quote": "Fixation du manche: amovible",
+            "record_id": "doc-1cb4282496a20ad2",
+            "start": 30,
+            "value": "amovible"
+          },
+          {
+            "end": 43,
+            "key": "fixation_du_manche",
+            "product_id": "b263e16bcf3d4a04",
+            "quote": "Fixation du manche: amovible",
+            "record_id": "doc-b263e16bcf3d4a04",
+            "start": 30,
+            "value": "amovible"
+          },
+          {
+            "end": 43,
+            "key": "fixation_du_manche",
+            "product_id": "ad3bd6cdea377dc0",
+            "quote": "Fixation du manche: amovible",
+            "record_id": "doc-ad3bd6cdea377dc0",
+            "start": 30,
+            "value": "amovible"
+          }
+        ],
+        "criteria": [
+          {
+            "end": 43,
+            "key": "fixation_du_manche",
+            "kind": "covered",
+            "quote": "Fixation du manche: amovible",
+            "start": 30,
+            "value": "amovible"
+          },
+          {
+            "end": 66,
+            "key": "temperature_maximale_au_four_avec_manche",
+            "kind": "missing_value",
+            "quote": "maximum au four avec poignée reste sous 200 °C",
+            "start": 56,
+            "value": "200 °C"
+          },
+          {
+            "end": 43,
+            "key": "fixation_du_manche",
+            "kind": "covered",
+            "quote": "Fixation du manche: amovible",
+            "start": 30,
+            "value": "amovible"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "temperature_maximale_au_four_avec_manche",
+            "kind": "missing_value",
+            "value": "200 °C"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "ab1938dcff355cf2c9e0f5bedac812152103bc0691b3b73b147eb1208d0bacd1",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 43,
+            "value": "non"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "foyer_induction",
+            "kind": "missing_value",
+            "value": "non"
+          },
+          {
+            "key": "temperature_four_avec_manche",
+            "kind": "missing_value",
+            "value": "180 °C"
+          },
+          {
+            "key": "surface_cuisson",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "diametre_poele",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "lot_panneaux",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "tete_rideau",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "coloris_rideau",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "hauteur_finie_panneau",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "diametre_poele",
+            "kind": "derivable",
+            "value": ""
+          },
+          {
+            "key": "surface_cuisson",
+            "kind": "derivable",
+            "value": ""
+          },
+          {
+            "key": "temperature_four_avec_manche",
+            "kind": "derivable",
+            "value": ""
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "e485dee8c3a44dea6643eb3bde5355a332cb0d270ba7352899512158ad49514c",
+      "response": {
+        "assignments": [
+          {
+            "end": 66,
+            "key": "diametre_poele",
+            "product_id": "ab694fd2c0928289",
+            "quote": "Diamètre au bord supérieur: 20 cm",
+            "record_id": "doc-ab694fd2c0928289",
+            "start": 36,
+            "value": "20 cm"
+          },
+          {
+            "end": 66,
+            "key": "diametre_poele",
+            "product_id": "72749f0d7fd36b3f",
+            "quote": "Le bord supérieur mesure 20 cm de diamètre.",
+            "record_id": "doc-72749f0d7fd36b3f",
+            "start": 36,
+            "value": "20 cm"
+          },
+          {
+            "end": 66,
+            "key": "diametre_poele",
+            "product_id": "1cb4282496a20ad2",
+            "quote": "Le bord supérieur mesure 20 cm de diamètre.",
+            "record_id": "doc-1cb4282496a20ad2",
+            "start": 36,
+            "value": "20 cm"
+          },
+          {
+            "end": 66,
+            "key": "diametre_poele",
+            "product_id": "0c2d30bc31c55d57",
+            "quote": "Mesurée en haut, la poêle fait 20 cm.",
+            "record_id": "doc-0c2d30bc31c55d57",
+            "start": 36,
+            "value": "20 cm"
+          }
+        ],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "temperature_four_avec_manche",
+            "kind": "missing_value",
+            "quote": "200 °C",
+            "start": 41,
+            "value": "200 °C"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "missing_attribute",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 66,
+            "key": "surface_cuisson",
+            "kind": "missing_attribute",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 66,
+            "key": "lot_panneaux",
+            "kind": "missing_attribute",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 66,
+            "key": "tete_rideau",
+            "kind": "missing_attribute",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "temperature_four_avec_manche",
+            "kind": "missing_value",
+            "value": "200 °C"
+          },
+          {
+            "key": "foyer_induction",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "surface_cuisson",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "lot_panneaux",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "tete_rideau",
+            "kind": "missing_attribute",
+            "value": ""
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "0c1ccdc10862c41e54f05107cbd6c3bed97cd115f1d2d093ccb7fd3802b79f30",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "fixation_du_manche",
+            "kind": "covered",
+            "quote": "Fixation du manche: fixe",
+            "start": 54,
+            "value": "fixe"
+          },
+          {
+            "end": 66,
+            "key": "fixation_du_manche",
+            "kind": "covered",
+            "quote": "Fixation du manche: amovible",
+            "start": 54,
+            "value": "amovible"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: oui",
+            "start": 54,
+            "value": "oui"
+          },
+          {
+            "end": 66,
+            "key": "foyer_induction",
+            "kind": "covered",
+            "quote": "Compatibilité induction: non",
+            "start": 54,
+            "value": "non"
+          },
+          {
+            "end": 66,
+            "key": "temperature_four_avec_manche",
+            "kind": "covered",
+            "quote": "Température maximale au four avec manche: 230 °C",
+            "start": 54,
+            "value": "230 °C"
+          },
+          {
+            "end": 66,
+            "key": "temperature_four_avec_manche",
+            "kind": "covered",
+            "quote": "Température maximale au four avec manche: 180 °C",
+            "start": 54,
+            "value": "180 °C"
+          },
+          {
+            "end": 66,
+            "key": "diametre_poele",
+            "kind": "covered",
+            "quote": "Diamètre au bord supérieur: 20 cm",
+            "start": 54,
+            "value": "20 cm"
+          },
+          {
+            "end": 66,
+            "key": "diametre_poele",
+            "kind": "covered",
+            "quote": "Diamètre au bord supérieur: 24 cm",
+            "start": 54,
+            "value": "24 cm"
+          },
+          {
+            "end": 66,
+            "key": "diametre_poele",
+            "kind": "covered",
+            "quote": "Diamètre au bord supérieur: 28 cm",
+            "start": 54,
+            "value": "28 cm"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "fixation_du_manche",
+            "kind": "missing_value",
+            "value": "amovible"
+          },
+          {
+            "key": "foyer_induction",
+            "kind": "missing_value",
+            "value": "non"
+          },
+          {
+            "key": "temperature_four_avec_manche",
+            "kind": "missing_value",
+            "value": "230 °C"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "ecdc72cc0c7ddfbfd69fdb5b828cd8796a6232a2da2206f31df9595345745be9",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "category",
+            "kind": "covered",
+            "quote": "category: maison",
+            "start": 0,
+            "value": "maison"
+          },
+          {
+            "end": 73,
+            "key": "family",
+            "kind": "covered",
+            "quote": "family: rideau",
+            "start": 0,
+            "value": "rideau"
+          },
+          {
+            "end": 83,
+            "key": "role",
+            "kind": "covered",
+            "quote": "role: demand",
+            "start": 0,
+            "value": "demand"
+          },
+          {
+            "end": 103,
+            "key": "text",
+            "kind": "covered",
+            "quote": "text: Rideau prêt à poser — Rideau doublé avec doublure fixée par couture ; Rideau prêt à poser de plus de 240 cm de haut",
+            "start": 0,
+            "value": "Rideau prêt à poser — Rideau doublé avec doublure fixée par couture ; Rideau prêt à poser de plus de 240 cm de haut"
+          },
+          {
+            "end": 118,
+            "key": "lot_panneaux",
+            "kind": "missing_value",
+            "quote": "Nombre de panneaux fournis: deux panneaux",
+            "start": 0,
+            "value": "deux panneaux"
+          },
+          {
+            "end": 118,
+            "key": "temperature_four_avec_manche",
+            "kind": "missing_attribute",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 118,
+            "key": "surface_cuisson",
+            "kind": "missing_attribute",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 118,
+            "key": "foyer_induction",
+            "kind": "missing_attribute",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 118,
+            "key": "diametre_poele",
+            "kind": "missing_attribute",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          },
+          {
+            "end": 118,
+            "key": "hauteur_finie_panneau",
+            "kind": "missing_value",
+            "quote": "Le panneau fait 240 cm de haut, ourlet compris.",
+            "start": 0,
+            "value": "240 cm"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "lot_panneaux",
+            "kind": "missing_value",
+            "value": "deux panneaux"
+          },
+          {
+            "key": "hauteur_finie_panneau",
+            "kind": "missing_value",
+            "value": "240 cm"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "e560d03edc2bd1cd77fd49d437bc74bd25c7185961301628d29b366e6fcf94e9",
+      "response": {
+        "assignments": [
+          {
+            "end": 66,
+            "key": "hauteur_finie_panneau",
+            "product_id": "c52148b576b6b1d2",
+            "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+            "record_id": "doc-c52148b576b6b1d2",
+            "start": 56,
+            "value": "240 cm"
+          },
+          {
+            "end": 66,
+            "key": "hauteur_finie_panneau",
+            "product_id": "c6d79f81d74070be",
+            "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+            "record_id": "doc-c6d79f81d74070be",
+            "start": 56,
+            "value": "240 cm"
+          },
+          {
+            "end": 66,
+            "key": "hauteur_finie_panneau",
+            "product_id": "3eab259fda8a3268",
+            "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+            "record_id": "doc-3eab259fda8a3268",
+            "start": 56,
+            "value": "240 cm"
+          }
+        ],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "hauteur_finie_panneau",
+            "kind": "covered",
+            "quote": "La longueur finie du bord supérieur à l’ourlet est de 2,40 m.",
+            "start": 56,
+            "value": "240 cm"
+          },
+          {
+            "end": 66,
+            "key": "tete_rideau",
+            "kind": "missing_value",
+            "quote": "",
+            "start": 0,
+            "value": "œillets"
+          },
+          {
+            "end": 66,
+            "key": "hauteur_finie_panneau",
+            "kind": "missing_value",
+            "quote": "",
+            "start": 0,
+            "value": "> 240 cm"
+          },
+          {
+            "end": 0,
+            "key": "",
+            "kind": "unresolved",
+            "quote": "",
+            "start": 0,
+            "value": ""
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "tete_rideau",
+            "kind": "missing_value",
+            "value": "œillets"
+          },
+          {
+            "key": "hauteur_finie_panneau",
+            "kind": "missing_value",
+            "value": "> 240 cm"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "090cc03c9cf49e194dfc4d1bb46327c4189c71f1eb465aaeac0836b98fba5bcc",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 66,
+            "key": "doublure_rapportee",
+            "kind": "covered",
+            "quote": "Rideau prêt à poser sans doublure ajoutée",
+            "start": 0,
+            "value": "sans doublure ajoutée"
+          },
+          {
+            "end": 66,
+            "key": "category",
+            "kind": "covered",
+            "quote": "Rideau prêt à poser sans doublure ajoutée",
+            "start": 0,
+            "value": "maison"
+          },
+          {
+            "end": 66,
+            "key": "family",
+            "kind": "covered",
+            "quote": "Rideau prêt à poser sans doublure ajoutée",
+            "start": 0,
+            "value": "rideau"
+          },
+          {
+            "end": 66,
+            "key": "role",
+            "kind": "covered",
+            "quote": "Rideau prêt à poser sans doublure ajoutée",
+            "start": 0,
+            "value": "demand"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "doublure_rapportee",
+            "kind": "missing_value",
+            "value": "sans doublure ajoutée"
+          },
+          {
+            "key": "lot_panneaux",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "coloris_rideau",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "hauteur_finie_panneau",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "tete_rideau",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "temperature_four_avec_manche",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "foyer_induction",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "diametre_poele",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "surface_cuisson",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "category_labels",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "observation_period",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "synthetic",
+            "kind": "missing_attribute",
+            "value": ""
+          },
+          {
+            "key": "version",
+            "kind": "missing_attribute",
+            "value": ""
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "c5b88e8bd217496b214659f23a0ac22c8f5fe05b198d3177ed42babadb2abedc",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 56,
+            "key": "category",
+            "kind": "covered",
+            "quote": "category: maison",
+            "start": 0,
+            "value": "maison"
+          },
+          {
+            "end": 66,
+            "key": "family",
+            "kind": "covered",
+            "quote": "family: rideau",
+            "start": 0,
+            "value": "rideau"
+          },
+          {
+            "end": 69,
+            "key": "role",
+            "kind": "covered",
+            "quote": "role: demand",
+            "start": 0,
+            "value": "demand"
+          },
+          {
+            "end": 43,
+            "key": "tete_rideau",
+            "kind": "missing_value",
+            "quote": "Rideau à passants en tissu pour tringle",
+            "start": 0,
+            "value": "passants"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "tete_rideau",
+            "kind": "missing_value",
+            "value": "passants"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "b1_single_pass",
+      "request_sha256": "64c3e22c1a849fc06cdd1d94c46d2557198883a83f5b74a8d7a8a53cad20c642",
+      "response": {
+        "assignments": [],
+        "criteria": [
+          {
+            "end": 56,
+            "key": "lot_panneaux",
+            "kind": "covered",
+            "quote": "en lot de deux",
+            "start": 36,
+            "value": "deux panneaux"
+          },
+          {
+            "end": 83,
+            "key": "doublure_rapportee",
+            "kind": "covered",
+            "quote": "sans doublure ajoutée",
+            "start": 66,
+            "value": "sans doublure"
+          }
+        ],
+        "opportunities": [
+          {
+            "key": "lot_panneaux",
+            "kind": "missing_value",
+            "value": "deux panneaux"
+          },
+          {
+            "key": "doublure_rapportee",
+            "kind": "missing_value",
+            "value": "sans doublure"
+          }
+        ]
+      }
+    }
+  ],
+  "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+  "stats": {
+    "wall_seconds": 70.59637330006808,
+    "cpu_seconds": 1.734375,
+    "memory_peak_bytes": 450649,
+    "memory_measurement": "tracemalloc peak Python allocations"
+  },
+  "billing": {
+    "billed_usd": 0.0059727,
+    "known_billed_usd": 0.0059727,
+    "unknown_cost_calls": 0,
+    "receipts": [
+      {
+        "id": 22,
+        "cache_key": "a25e6a7625e7be073bec7823894bfed153f63d7171a9e312df733bce9947ca9e",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156570.9910917,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156570.9930897,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0006915",
+        "input_tokens": 4030,
+        "output_tokens": 145,
+        "reasoning_tokens": 0,
+        "elapsed": 3.2464688001200557,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 23,
+        "cache_key": "126a847e2df3f2f2fdf7325b3e62b58e3a96fb9037c7c8054b0f1fcda7ea2a72",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156574.545222,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156574.547382,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00052665",
+        "input_tokens": 4047,
+        "output_tokens": 346,
+        "reasoning_tokens": 0,
+        "elapsed": 6.744632099755108,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 24,
+        "cache_key": "6fbcf99a88df6b5e653d177569e79ac7958b0f39cb70d7aaf8d83981a24f86ff",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156581.5409422,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156581.5425882,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0008466",
+        "input_tokens": 4032,
+        "output_tokens": 883,
+        "reasoning_tokens": 0,
+        "elapsed": 14.40438889991492,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 25,
+        "cache_key": "455ebeedd5156f6445fa59803a6e270cbb50b7f3de79388ad53e051f3bf9e654",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156596.239335,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156596.2420678,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.000612",
+        "input_tokens": 4052,
+        "output_tokens": 487,
+        "reasoning_tokens": 0,
+        "elapsed": 8.314709600061178,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 26,
+        "cache_key": "ff591e2c14b9747be7ed18f8398dc3e766c4aa98672d463eb3d9df73d04cd01b",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156604.8199396,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156604.8220634,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00055665",
+        "input_tokens": 4055,
+        "output_tokens": 394,
+        "reasoning_tokens": 0,
+        "elapsed": 6.2433747998438776,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 27,
+        "cache_key": "d4b4daa3778dd78c4081cf330bf1a7cd7c53c16a081d03c0197d10704d9c2fdf",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156611.4146545,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156611.4190545,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00079335",
+        "input_tokens": 4177,
+        "output_tokens": 406,
+        "reasoning_tokens": 0,
+        "elapsed": 6.840297800023109,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 28,
+        "cache_key": "56137ff1c428671597c0480bcf1534028efdff1e0acdde776020d987617f1a8d",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156618.5402772,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156618.545366,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00057765",
+        "input_tokens": 4187,
+        "output_tokens": 412,
+        "reasoning_tokens": 0,
+        "elapsed": 6.850301799830049,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 29,
+        "cache_key": "fbeddd9f2b59f1b73fc476ad8e6ef7002aff6da4d2433fbcdfdd66f1e2146ec0",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156625.6153123,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156625.617042,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00055005",
+        "input_tokens": 4167,
+        "output_tokens": 371,
+        "reasoning_tokens": 0,
+        "elapsed": 8.605122199747711,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 30,
+        "cache_key": "a2e7b3e6194e62156970a64bd7ddb119002084109db0cbc6db7d853e2de10339",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156634.5523596,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156634.5551236,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0004185",
+        "input_tokens": 4162,
+        "output_tokens": 153,
+        "reasoning_tokens": 0,
+        "elapsed": 3.7356265000998974,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 31,
+        "cache_key": "5a57da0d1934d5c2b0b57a295af0b2584a2e98bf095b048824ebe9ceb2783c3e",
+        "stage": "b1_single_pass",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156638.5856948,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156638.5885532,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00039975",
+        "input_tokens": 4173,
+        "output_tokens": 119,
+        "reasoning_tokens": 0,
+        "elapsed": 2.692235099617392,
+        "error": null,
+        "reserve_usd": 0.036096
+      }
+    ],
+    "cache_hits": []
+  },
+  "usage": {
+    "attempts": 10,
+    "cache_hits": 0,
+    "retries": 0,
+    "failed_calls": 0,
+    "p50_latency_s": 6.7924649498891085,
+    "p95_latency_s": 14.40438889991492,
+    "input_tokens": 41082,
+    "output_tokens": 3716,
+    "reasoning_tokens": 0
+  }
+}

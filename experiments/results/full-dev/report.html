@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Évaluation expérimentale de PILON</title><style>
+html{font:16px/1.5 system-ui,sans-serif;color:#142d37;background:#f4f6f5}
+body{margin:0}main{max-width:92rem;margin:auto;padding:2rem clamp(1rem,4vw,4.5rem) 4rem}
+h1,h2,h3{line-height:1.22;color:#123e43}h1{font-size:clamp(2rem,4vw,3.8rem);margin:.35em 0}
+h2{margin:2rem 0 1rem;border-top:3px solid #236663;padding-top:1rem}
+h3{margin:1.5rem 0 .65rem}p{max-width:83ch}.table-wrap{overflow-x:auto;border:1px solid #aebfb9}
+table{width:100%;border-collapse:collapse;font-size:.88rem;background:white}
+th,td{text-align:left;padding:.48rem .6rem;border-bottom:1px solid #d5dfdb;vertical-align:top}
+td{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}th{background:#164a4b;color:white}
+tbody tr:nth-child(even){background:#eff4f1}@media print{main{padding:0}.table-wrap{overflow:visible}
+table{font-size:8pt}h2,h3{break-after:avoid}tr{break-inside:avoid}}
+</style></head><body><main>
+<h1>Évaluation expérimentale de PILON</h1>
+<p>9 exécution(s) évaluée(s) sur 3 domaine(s). Les coûts correspondent à la facturation d’inférence déclarée en USD.</p>
+<h2>Lecture des résultats</h2>
+<p>Le score exact repose sur les identités canoniques et un appariement un à un. Les équivalences sémantiques attendent une adjudication indépendante à l’aveugle.</p>
+<p>Le micro regroupe les vrais positifs, les prédictions et les faits attendus. Le macro donne le même poids à chaque domaine du périmètre, y compris les domaines sans fait de la classe. Le scoreur attribue zéro aux ratios de dénominateur nul.</p>
+<p>Les scores portent sur des cas synthétiques. Un petit nombre de familles ou d’opportunités limite la précision. La validité textuelle d’une citation ne suffit pas à valider son interprétation.</p>
+<p>Les fronts de Pareto comparent le F1 micro des opportunités et le coût total facturé en USD sur les mêmes cas. Le rang 1 est le premier front. Les ex æquo restent au même rang. Les coûts inconnus excluent une variante du classement.</p>
+<p>Le protocole réserve la sélection au développement sur cas complets avec 100 % de citations acceptées valides. Les cibles par classe d’écart sont 80 % de précision et 70 % de rappel. Un rang descriptif ne constitue pas une recommandation de déploiement.</p>
+<h2>Développement · dev · common · warm</h2>
+<h3>Opportunités et coût facturé</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">Variante</th><th scope="col">Périmètre</th><th scope="col">F1 opportunités</th><th scope="col">F1 affectations</th><th scope="col">USD facturés</th><th scope="col">USD pour 1 000 demandes¹</th><th scope="col">Coûts inconnus</th></tr></thead><tbody>
+<tr><td>B0</td><td>diy · 100 cas · 34b1e244</td><td>0,250</td><td>0,065</td><td>0,000000</td><td>0,000000</td><td>0</td></tr>
+<tr><td>B0</td><td>fashion · 100 cas · d2a74cf3</td><td>0,545</td><td>0,330</td><td>0,000000</td><td>0,000000</td><td>0</td></tr>
+<tr><td>B0</td><td>maison · 100 cas · 2cb82dc5</td><td>0,364</td><td>0,105</td><td>0,000000</td><td>0,000000</td><td>0</td></tr>
+<tr><td>B1</td><td>diy · 100 cas · 34b1e244</td><td>0,042</td><td>0,000</td><td>0,074164</td><td>0,741639</td><td>0</td></tr>
+<tr><td>B1</td><td>fashion · 100 cas · d2a74cf3</td><td>0,133</td><td>0,000</td><td>0,048447</td><td>0,484475</td><td>0</td></tr>
+<tr><td>B1</td><td>maison · 100 cas · 2cb82dc5</td><td>0,071</td><td>0,000</td><td>0,048567</td><td>0,485672</td><td>0</td></tr>
+<tr><td>P0</td><td>diy · 100 cas · 34b1e244</td><td>0,000</td><td>0,000</td><td>0,031019</td><td>0,310193</td><td>0</td></tr>
+<tr><td>P0</td><td>fashion · 100 cas · d2a74cf3</td><td>0,000</td><td>0,000</td><td>0,029782</td><td>0,297819</td><td>0</td></tr>
+<tr><td>P0</td><td>maison · 100 cas · 2cb82dc5</td><td>0,000</td><td>0,000</td><td>0,033806</td><td>0,338063</td><td>0</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>0,400</td><td>0,174</td><td>0,000000</td><td>0,000000</td><td>0</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>0,081</td><td>0,000</td><td>0,171179</td><td>0,570595</td><td>0</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>0,000</td><td>0,000</td><td>0,094607</td><td>0,315358</td><td>0</td></tr>
+</tbody></table></div>
+<p>¹ Coût observé divisé par le nombre de demandes puis multiplié par 1 000. « n.d. » indique une valeur indisponible.</p>
+<h3>Comparaisons à cas identiques</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">Périmètre</th><th scope="col">Variante</th><th scope="col">Rang de Pareto</th></tr></thead><tbody>
+<tr><td>diy · 100 cas · 34b1e244</td><td>B0</td><td>1</td></tr>
+<tr><td>diy · 100 cas · 34b1e244</td><td>B1</td><td>2</td></tr>
+<tr><td>diy · 100 cas · 34b1e244</td><td>P0</td><td>2</td></tr>
+<tr><td>fashion · 100 cas · d2a74cf3</td><td>B0</td><td>1</td></tr>
+<tr><td>fashion · 100 cas · d2a74cf3</td><td>B1</td><td>2</td></tr>
+<tr><td>fashion · 100 cas · d2a74cf3</td><td>P0</td><td>2</td></tr>
+<tr><td>maison · 100 cas · 2cb82dc5</td><td>B0</td><td>1</td></tr>
+<tr><td>maison · 100 cas · 2cb82dc5</td><td>B1</td><td>2</td></tr>
+<tr><td>maison · 100 cas · 2cb82dc5</td><td>P0</td><td>2</td></tr>
+<tr><td>diy, fashion, maison · 300 cas · c6deebde</td><td>B0</td><td>1</td></tr>
+<tr><td>diy, fashion, maison · 300 cas · c6deebde</td><td>B1</td><td>2</td></tr>
+<tr><td>diy, fashion, maison · 300 cas · c6deebde</td><td>P0</td><td>2</td></tr>
+</tbody></table></div>
+<p>Les écarts sont calculés dans le sens candidate moins référence. L’intervalle à 95 % rééchantillonne les mêmes familles pour les deux variantes dans chaque domaine, sur 1 000 tirages. Les faux positifs sans famille restent fixes.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Périmètre</th><th scope="col">Candidate</th><th scope="col">Référence</th><th scope="col">Unité</th><th scope="col">Écart F1</th><th scope="col">Familles</th><th scope="col">IC apparié à 95 %</th></tr></thead><tbody>
+<tr><td>diy · 100 cas · 34b1e244</td><td>B1</td><td>B0</td><td>Opportunités de schéma</td><td>-0,208</td><td>2</td><td>[-0,357 ; 0,041]</td></tr>
+<tr><td>diy · 100 cas · 34b1e244</td><td>B1</td><td>B0</td><td>Critères</td><td>-0,213</td><td>2</td><td>[-0,239 ; -0,188]</td></tr>
+<tr><td>diy · 100 cas · 34b1e244</td><td>B1</td><td>B0</td><td>Affectations SKU</td><td>-0,065</td><td>2</td><td>[-0,115 ; 0,000]</td></tr>
+<tr><td>diy · 100 cas · 34b1e244</td><td>P0</td><td>B0</td><td>Opportunités de schéma</td><td>-0,250</td><td>2</td><td>[-0,400 ; 0,000]</td></tr>
+<tr><td>diy · 100 cas · 34b1e244</td><td>P0</td><td>B0</td><td>Critères</td><td>-0,171</td><td>2</td><td>[-0,193 ; -0,150]</td></tr>
+<tr><td>diy · 100 cas · 34b1e244</td><td>P0</td><td>B0</td><td>Affectations SKU</td><td>-0,065</td><td>2</td><td>[-0,115 ; 0,000]</td></tr>
+<tr><td>diy · 100 cas · 34b1e244</td><td>P0</td><td>B1</td><td>Opportunités de schéma</td><td>-0,042</td><td>2</td><td>[-0,043 ; -0,041]</td></tr>
+<tr><td>diy · 100 cas · 34b1e244</td><td>P0</td><td>B1</td><td>Critères</td><td>0,042</td><td>2</td><td>[0,038 ; 0,046]</td></tr>
+<tr><td>diy · 100 cas · 34b1e244</td><td>P0</td><td>B1</td><td>Affectations SKU</td><td>0,000</td><td>2</td><td>[0,000 ; 0,000]</td></tr>
+<tr><td>fashion · 100 cas · d2a74cf3</td><td>B1</td><td>B0</td><td>Opportunités de schéma</td><td>-0,412</td><td>2</td><td>[-0,524 ; -0,275]</td></tr>
+<tr><td>fashion · 100 cas · d2a74cf3</td><td>B1</td><td>B0</td><td>Critères</td><td>-0,279</td><td>2</td><td>[-0,313 ; -0,244]</td></tr>
+<tr><td>fashion · 100 cas · d2a74cf3</td><td>B1</td><td>B0</td><td>Affectations SKU</td><td>-0,330</td><td>2</td><td>[-0,373 ; -0,286]</td></tr>
+<tr><td>fashion · 100 cas · d2a74cf3</td><td>P0</td><td>B0</td><td>Opportunités de schéma</td><td>-0,545</td><td>2</td><td>[-0,667 ; -0,400]</td></tr>
+<tr><td>fashion · 100 cas · d2a74cf3</td><td>P0</td><td>B0</td><td>Critères</td><td>-0,234</td><td>2</td><td>[-0,268 ; -0,199]</td></tr>
+<tr><td>fashion · 100 cas · d2a74cf3</td><td>P0</td><td>B0</td><td>Affectations SKU</td><td>-0,330</td><td>2</td><td>[-0,373 ; -0,286]</td></tr>
+<tr><td>fashion · 100 cas · d2a74cf3</td><td>P0</td><td>B1</td><td>Opportunités de schéma</td><td>-0,133</td><td>2</td><td>[-0,143 ; -0,125]</td></tr>
+<tr><td>fashion · 100 cas · d2a74cf3</td><td>P0</td><td>B1</td><td>Critères</td><td>0,046</td><td>2</td><td>[0,045 ; 0,046]</td></tr>
+<tr><td>fashion · 100 cas · d2a74cf3</td><td>P0</td><td>B1</td><td>Affectations SKU</td><td>0,000</td><td>2</td><td>[0,000 ; 0,000]</td></tr>
+<tr><td>maison · 100 cas · 2cb82dc5</td><td>B1</td><td>B0</td><td>Opportunités de schéma</td><td>-0,293</td><td>2</td><td>[-0,469 ; 0,043]</td></tr>
+<tr><td>maison · 100 cas · 2cb82dc5</td><td>B1</td><td>B0</td><td>Critères</td><td>-0,230</td><td>2</td><td>[-0,278 ; -0,183]</td></tr>
+<tr><td>maison · 100 cas · 2cb82dc5</td><td>B1</td><td>B0</td><td>Affectations SKU</td><td>-0,105</td><td>2</td><td>[-0,194 ; 0,000]</td></tr>
+<tr><td>maison · 100 cas · 2cb82dc5</td><td>P0</td><td>B0</td><td>Opportunités de schéma</td><td>-0,364</td><td>2</td><td>[-0,571 ; 0,000]</td></tr>
+<tr><td>maison · 100 cas · 2cb82dc5</td><td>P0</td><td>B0</td><td>Critères</td><td>-0,192</td><td>2</td><td>[-0,240 ; -0,145]</td></tr>
+<tr><td>maison · 100 cas · 2cb82dc5</td><td>P0</td><td>B0</td><td>Affectations SKU</td><td>-0,105</td><td>2</td><td>[-0,194 ; 0,000]</td></tr>
+<tr><td>maison · 100 cas · 2cb82dc5</td><td>P0</td><td>B1</td><td>Opportunités de schéma</td><td>-0,071</td><td>2</td><td>[-0,103 ; -0,043]</td></tr>
+<tr><td>maison · 100 cas · 2cb82dc5</td><td>P0</td><td>B1</td><td>Critères</td><td>0,038</td><td>2</td><td>[0,038 ; 0,038]</td></tr>
+<tr><td>maison · 100 cas · 2cb82dc5</td><td>P0</td><td>B1</td><td>Affectations SKU</td><td>0,000</td><td>2</td><td>[0,000 ; 0,000]</td></tr>
+<tr><td>diy, fashion, maison · 300 cas · c6deebde</td><td>B1</td><td>B0</td><td>Opportunités de schéma</td><td>-0,319</td><td>6</td><td>[-0,436 ; -0,160]</td></tr>
+<tr><td>diy, fashion, maison · 300 cas · c6deebde</td><td>B1</td><td>B0</td><td>Critères</td><td>-0,241</td><td>6</td><td>[-0,268 ; -0,213]</td></tr>
+<tr><td>diy, fashion, maison · 300 cas · c6deebde</td><td>B1</td><td>B0</td><td>Affectations SKU</td><td>-0,174</td><td>6</td><td>[-0,222 ; -0,123]</td></tr>
+<tr><td>diy, fashion, maison · 300 cas · c6deebde</td><td>P0</td><td>B0</td><td>Opportunités de schéma</td><td>-0,400</td><td>6</td><td>[-0,529 ; -0,231]</td></tr>
+<tr><td>diy, fashion, maison · 300 cas · c6deebde</td><td>P0</td><td>B0</td><td>Critères</td><td>-0,199</td><td>6</td><td>[-0,226 ; -0,172]</td></tr>
+<tr><td>diy, fashion, maison · 300 cas · c6deebde</td><td>P0</td><td>B0</td><td>Affectations SKU</td><td>-0,174</td><td>6</td><td>[-0,222 ; -0,123]</td></tr>
+<tr><td>diy, fashion, maison · 300 cas · c6deebde</td><td>P0</td><td>B1</td><td>Opportunités de schéma</td><td>-0,081</td><td>6</td><td>[-0,093 ; -0,070]</td></tr>
+<tr><td>diy, fashion, maison · 300 cas · c6deebde</td><td>P0</td><td>B1</td><td>Critères</td><td>0,042</td><td>6</td><td>[0,040 ; 0,043]</td></tr>
+<tr><td>diy, fashion, maison · 300 cas · c6deebde</td><td>P0</td><td>B1</td><td>Affectations SKU</td><td>0,000</td><td>6</td><td>[0,000 ; 0,000]</td></tr>
+</tbody></table></div>
+<h3>Scores micro</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">Variante</th><th scope="col">Périmètre</th><th scope="col">Unité</th><th scope="col">VP</th><th scope="col">FP</th><th scope="col">FN</th><th scope="col">Prédits</th><th scope="col">Attendus</th><th scope="col">Précision</th><th scope="col">Rappel</th><th scope="col">F1</th></tr></thead><tbody>
+<tr><td>B0</td><td>diy · 100 cas · 34b1e244</td><td>Opportunités de schéma</td><td>1</td><td>1</td><td>5</td><td>2</td><td>6</td><td>0,500</td><td>0,167</td><td>0,250</td></tr>
+<tr><td>B0</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>29</td><td>76</td><td>133</td><td>105</td><td>162</td><td>0,276</td><td>0,179</td><td>0,217</td></tr>
+<tr><td>B0</td><td>diy · 100 cas · 34b1e244</td><td>Affectations SKU</td><td>3</td><td>9</td><td>77</td><td>12</td><td>80</td><td>0,250</td><td>0,037</td><td>0,065</td></tr>
+<tr><td>B0</td><td>fashion · 100 cas · d2a74cf3</td><td>Opportunités de schéma</td><td>3</td><td>0</td><td>5</td><td>3</td><td>8</td><td>1,000</td><td>0,375</td><td>0,545</td></tr>
+<tr><td>B0</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>37</td><td>66</td><td>125</td><td>103</td><td>162</td><td>0,359</td><td>0,228</td><td>0,279</td></tr>
+<tr><td>B0</td><td>fashion · 100 cas · d2a74cf3</td><td>Affectations SKU</td><td>19</td><td>2</td><td>75</td><td>21</td><td>94</td><td>0,905</td><td>0,202</td><td>0,330</td></tr>
+<tr><td>B0</td><td>maison · 100 cas · 2cb82dc5</td><td>Opportunités de schéma</td><td>2</td><td>2</td><td>5</td><td>4</td><td>7</td><td>0,500</td><td>0,286</td><td>0,364</td></tr>
+<tr><td>B0</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>32</td><td>75</td><td>130</td><td>107</td><td>162</td><td>0,299</td><td>0,198</td><td>0,238</td></tr>
+<tr><td>B0</td><td>maison · 100 cas · 2cb82dc5</td><td>Affectations SKU</td><td>6</td><td>18</td><td>84</td><td>24</td><td>90</td><td>0,250</td><td>0,067</td><td>0,105</td></tr>
+<tr><td>B1</td><td>diy · 100 cas · 34b1e244</td><td>Opportunités de schéma</td><td>2</td><td>88</td><td>4</td><td>90</td><td>6</td><td>0,022</td><td>0,333</td><td>0,042</td></tr>
+<tr><td>B1</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>1</td><td>325</td><td>161</td><td>326</td><td>162</td><td>0,003</td><td>0,006</td><td>0,004</td></tr>
+<tr><td>B1</td><td>diy · 100 cas · 34b1e244</td><td>Affectations SKU</td><td>0</td><td>9</td><td>80</td><td>9</td><td>80</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>B1</td><td>fashion · 100 cas · d2a74cf3</td><td>Opportunités de schéma</td><td>6</td><td>76</td><td>2</td><td>82</td><td>8</td><td>0,073</td><td>0,750</td><td>0,133</td></tr>
+<tr><td>B1</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>0</td><td>270</td><td>162</td><td>270</td><td>162</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>B1</td><td>fashion · 100 cas · d2a74cf3</td><td>Affectations SKU</td><td>0</td><td>145</td><td>94</td><td>145</td><td>94</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>B1</td><td>maison · 100 cas · 2cb82dc5</td><td>Opportunités de schéma</td><td>3</td><td>75</td><td>4</td><td>78</td><td>7</td><td>0,038</td><td>0,429</td><td>0,071</td></tr>
+<tr><td>B1</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>2</td><td>350</td><td>160</td><td>352</td><td>162</td><td>0,006</td><td>0,012</td><td>0,008</td></tr>
+<tr><td>B1</td><td>maison · 100 cas · 2cb82dc5</td><td>Affectations SKU</td><td>0</td><td>81</td><td>90</td><td>81</td><td>90</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>P0</td><td>diy · 100 cas · 34b1e244</td><td>Opportunités de schéma</td><td>0</td><td>0</td><td>6</td><td>0</td><td>6</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>P0</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>6</td><td>94</td><td>156</td><td>100</td><td>162</td><td>0,060</td><td>0,037</td><td>0,046</td></tr>
+<tr><td>P0</td><td>diy · 100 cas · 34b1e244</td><td>Affectations SKU</td><td>0</td><td>0</td><td>80</td><td>0</td><td>80</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>P0</td><td>fashion · 100 cas · d2a74cf3</td><td>Opportunités de schéma</td><td>0</td><td>0</td><td>8</td><td>0</td><td>8</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>P0</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>6</td><td>95</td><td>156</td><td>101</td><td>162</td><td>0,059</td><td>0,037</td><td>0,046</td></tr>
+<tr><td>P0</td><td>fashion · 100 cas · d2a74cf3</td><td>Affectations SKU</td><td>0</td><td>0</td><td>94</td><td>0</td><td>94</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>P0</td><td>maison · 100 cas · 2cb82dc5</td><td>Opportunités de schéma</td><td>0</td><td>0</td><td>7</td><td>0</td><td>7</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>P0</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>6</td><td>94</td><td>156</td><td>100</td><td>162</td><td>0,060</td><td>0,037</td><td>0,046</td></tr>
+<tr><td>P0</td><td>maison · 100 cas · 2cb82dc5</td><td>Affectations SKU</td><td>0</td><td>0</td><td>90</td><td>0</td><td>90</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>6</td><td>3</td><td>15</td><td>9</td><td>21</td><td>0,667</td><td>0,286</td><td>0,400</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>98</td><td>217</td><td>388</td><td>315</td><td>486</td><td>0,311</td><td>0,202</td><td>0,245</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Affectations SKU</td><td>28</td><td>29</td><td>236</td><td>57</td><td>264</td><td>0,491</td><td>0,106</td><td>0,174</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>11</td><td>239</td><td>10</td><td>250</td><td>21</td><td>0,044</td><td>0,524</td><td>0,081</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>3</td><td>945</td><td>483</td><td>948</td><td>486</td><td>0,003</td><td>0,006</td><td>0,004</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Affectations SKU</td><td>0</td><td>235</td><td>264</td><td>235</td><td>264</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>0</td><td>0</td><td>21</td><td>0</td><td>21</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>18</td><td>283</td><td>468</td><td>301</td><td>486</td><td>0,060</td><td>0,037</td><td>0,046</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Affectations SKU</td><td>0</td><td>0</td><td>264</td><td>0</td><td>264</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+</tbody></table></div>
+<h3>Scores macro interdomaines</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">Variante</th><th scope="col">Périmètre</th><th scope="col">Unité</th><th scope="col">Domaines actifs</th><th scope="col">Domaines moyennés</th><th scope="col">Précision</th><th scope="col">Rappel</th><th scope="col">F1</th></tr></thead><tbody>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>3</td><td>3</td><td>0,667</td><td>0,276</td><td>0,386</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>3</td><td>3</td><td>0,311</td><td>0,202</td><td>0,245</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Affectations SKU</td><td>3</td><td>3</td><td>0,468</td><td>0,102</td><td>0,167</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>3</td><td>3</td><td>0,045</td><td>0,504</td><td>0,082</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>3</td><td>3</td><td>0,003</td><td>0,006</td><td>0,004</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Affectations SKU</td><td>3</td><td>3</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>3</td><td>3</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>3</td><td>3</td><td>0,060</td><td>0,037</td><td>0,046</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Affectations SKU</td><td>3</td><td>3</td><td>0,000</td><td>0,000</td><td>0,000</td></tr>
+</tbody></table></div>
+<h3>Résultats micro par classe</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">Variante</th><th scope="col">Périmètre</th><th scope="col">Unité</th><th scope="col">Classe</th><th scope="col">VP</th><th scope="col">Prédits</th><th scope="col">Attendus</th><th scope="col">Précision</th><th scope="col">Rappel</th><th scope="col">F1</th><th scope="col">Cible d’écart</th></tr></thead><tbody>
+<tr><td>B0</td><td>diy · 100 cas · 34b1e244</td><td>Opportunités de schéma</td><td>derivable</td><td>0</td><td>0</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>B0</td><td>diy · 100 cas · 34b1e244</td><td>Opportunités de schéma</td><td>missing_attribute</td><td>0</td><td>1</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>B0</td><td>diy · 100 cas · 34b1e244</td><td>Opportunités de schéma</td><td>missing_value</td><td>1</td><td>1</td><td>2</td><td>1,000</td><td>0,500</td><td>0,667</td><td>Sous le seuil</td></tr>
+<tr><td>B0</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>covered</td><td>21</td><td>22</td><td>89</td><td>0,955</td><td>0,236</td><td>0,378</td><td>—</td></tr>
+<tr><td>B0</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>derivable</td><td>0</td><td>0</td><td>22</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B0</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>missing_attribute</td><td>0</td><td>41</td><td>30</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B0</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>missing_value</td><td>3</td><td>3</td><td>15</td><td>1,000</td><td>0,200</td><td>0,333</td><td>—</td></tr>
+<tr><td>B0</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>unresolved</td><td>5</td><td>39</td><td>6</td><td>0,128</td><td>0,833</td><td>0,222</td><td>—</td></tr>
+<tr><td>B0</td><td>fashion · 100 cas · d2a74cf3</td><td>Opportunités de schéma</td><td>derivable</td><td>0</td><td>0</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>B0</td><td>fashion · 100 cas · d2a74cf3</td><td>Opportunités de schéma</td><td>missing_attribute</td><td>2</td><td>2</td><td>2</td><td>1,000</td><td>1,000</td><td>1,000</td><td>Atteint</td></tr>
+<tr><td>B0</td><td>fashion · 100 cas · d2a74cf3</td><td>Opportunités de schéma</td><td>missing_value</td><td>1</td><td>1</td><td>4</td><td>1,000</td><td>0,250</td><td>0,400</td><td>Sous le seuil</td></tr>
+<tr><td>B0</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>covered</td><td>23</td><td>31</td><td>79</td><td>0,742</td><td>0,291</td><td>0,418</td><td>—</td></tr>
+<tr><td>B0</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>derivable</td><td>0</td><td>0</td><td>26</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B0</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>missing_attribute</td><td>6</td><td>30</td><td>25</td><td>0,200</td><td>0,240</td><td>0,218</td><td>—</td></tr>
+<tr><td>B0</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>missing_value</td><td>2</td><td>2</td><td>26</td><td>1,000</td><td>0,077</td><td>0,143</td><td>—</td></tr>
+<tr><td>B0</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>unresolved</td><td>6</td><td>40</td><td>6</td><td>0,150</td><td>1,000</td><td>0,261</td><td>—</td></tr>
+<tr><td>B0</td><td>maison · 100 cas · 2cb82dc5</td><td>Opportunités de schéma</td><td>derivable</td><td>0</td><td>0</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>B0</td><td>maison · 100 cas · 2cb82dc5</td><td>Opportunités de schéma</td><td>missing_attribute</td><td>0</td><td>2</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>B0</td><td>maison · 100 cas · 2cb82dc5</td><td>Opportunités de schéma</td><td>missing_value</td><td>2</td><td>2</td><td>3</td><td>1,000</td><td>0,667</td><td>0,800</td><td>Sous le seuil</td></tr>
+<tr><td>B0</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>covered</td><td>22</td><td>35</td><td>76</td><td>0,629</td><td>0,289</td><td>0,396</td><td>—</td></tr>
+<tr><td>B0</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>derivable</td><td>0</td><td>0</td><td>33</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B0</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>missing_attribute</td><td>0</td><td>36</td><td>28</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B0</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>missing_value</td><td>7</td><td>7</td><td>19</td><td>1,000</td><td>0,368</td><td>0,538</td><td>—</td></tr>
+<tr><td>B0</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>unresolved</td><td>3</td><td>29</td><td>6</td><td>0,103</td><td>0,500</td><td>0,171</td><td>—</td></tr>
+<tr><td>B1</td><td>diy · 100 cas · 34b1e244</td><td>Opportunités de schéma</td><td>derivable</td><td>0</td><td>15</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>B1</td><td>diy · 100 cas · 34b1e244</td><td>Opportunités de schéma</td><td>missing_attribute</td><td>0</td><td>24</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>B1</td><td>diy · 100 cas · 34b1e244</td><td>Opportunités de schéma</td><td>missing_value</td><td>2</td><td>51</td><td>2</td><td>0,039</td><td>1,000</td><td>0,075</td><td>Sous le seuil</td></tr>
+<tr><td>B1</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>covered</td><td>0</td><td>266</td><td>89</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>derivable</td><td>0</td><td>4</td><td>22</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>missing_attribute</td><td>0</td><td>3</td><td>30</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>missing_value</td><td>0</td><td>23</td><td>15</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>unresolved</td><td>1</td><td>30</td><td>6</td><td>0,033</td><td>0,167</td><td>0,056</td><td>—</td></tr>
+<tr><td>B1</td><td>fashion · 100 cas · d2a74cf3</td><td>Opportunités de schéma</td><td>derivable</td><td>0</td><td>8</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>B1</td><td>fashion · 100 cas · d2a74cf3</td><td>Opportunités de schéma</td><td>missing_attribute</td><td>2</td><td>16</td><td>2</td><td>0,125</td><td>1,000</td><td>0,222</td><td>Sous le seuil</td></tr>
+<tr><td>B1</td><td>fashion · 100 cas · d2a74cf3</td><td>Opportunités de schéma</td><td>missing_value</td><td>4</td><td>58</td><td>4</td><td>0,069</td><td>1,000</td><td>0,129</td><td>Sous le seuil</td></tr>
+<tr><td>B1</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>covered</td><td>0</td><td>191</td><td>79</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>derivable</td><td>0</td><td>4</td><td>26</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>missing_attribute</td><td>0</td><td>14</td><td>25</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>missing_value</td><td>0</td><td>28</td><td>26</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>unresolved</td><td>0</td><td>33</td><td>6</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>maison · 100 cas · 2cb82dc5</td><td>Opportunités de schéma</td><td>derivable</td><td>0</td><td>9</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>B1</td><td>maison · 100 cas · 2cb82dc5</td><td>Opportunités de schéma</td><td>missing_attribute</td><td>0</td><td>25</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>B1</td><td>maison · 100 cas · 2cb82dc5</td><td>Opportunités de schéma</td><td>missing_value</td><td>3</td><td>44</td><td>3</td><td>0,068</td><td>1,000</td><td>0,128</td><td>Sous le seuil</td></tr>
+<tr><td>B1</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>covered</td><td>0</td><td>231</td><td>76</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>derivable</td><td>0</td><td>5</td><td>33</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>missing_attribute</td><td>0</td><td>27</td><td>28</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>missing_value</td><td>0</td><td>50</td><td>19</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>unresolved</td><td>2</td><td>39</td><td>6</td><td>0,051</td><td>0,333</td><td>0,089</td><td>—</td></tr>
+<tr><td>P0</td><td>diy · 100 cas · 34b1e244</td><td>Opportunités de schéma</td><td>derivable</td><td>0</td><td>0</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>P0</td><td>diy · 100 cas · 34b1e244</td><td>Opportunités de schéma</td><td>missing_attribute</td><td>0</td><td>0</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>P0</td><td>diy · 100 cas · 34b1e244</td><td>Opportunités de schéma</td><td>missing_value</td><td>0</td><td>0</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>P0</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>covered</td><td>0</td><td>0</td><td>89</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>derivable</td><td>0</td><td>0</td><td>22</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>missing_attribute</td><td>0</td><td>0</td><td>30</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>missing_value</td><td>0</td><td>0</td><td>15</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>diy · 100 cas · 34b1e244</td><td>Critères</td><td>unresolved</td><td>6</td><td>100</td><td>6</td><td>0,060</td><td>1,000</td><td>0,113</td><td>—</td></tr>
+<tr><td>P0</td><td>fashion · 100 cas · d2a74cf3</td><td>Opportunités de schéma</td><td>derivable</td><td>0</td><td>0</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>P0</td><td>fashion · 100 cas · d2a74cf3</td><td>Opportunités de schéma</td><td>missing_attribute</td><td>0</td><td>0</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>P0</td><td>fashion · 100 cas · d2a74cf3</td><td>Opportunités de schéma</td><td>missing_value</td><td>0</td><td>0</td><td>4</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>P0</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>covered</td><td>0</td><td>0</td><td>79</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>derivable</td><td>0</td><td>0</td><td>26</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>missing_attribute</td><td>0</td><td>0</td><td>25</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>missing_value</td><td>0</td><td>2</td><td>26</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>fashion · 100 cas · d2a74cf3</td><td>Critères</td><td>unresolved</td><td>6</td><td>99</td><td>6</td><td>0,061</td><td>1,000</td><td>0,114</td><td>—</td></tr>
+<tr><td>P0</td><td>maison · 100 cas · 2cb82dc5</td><td>Opportunités de schéma</td><td>derivable</td><td>0</td><td>0</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>P0</td><td>maison · 100 cas · 2cb82dc5</td><td>Opportunités de schéma</td><td>missing_attribute</td><td>0</td><td>0</td><td>2</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>P0</td><td>maison · 100 cas · 2cb82dc5</td><td>Opportunités de schéma</td><td>missing_value</td><td>0</td><td>0</td><td>3</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>P0</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>covered</td><td>0</td><td>0</td><td>76</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>derivable</td><td>0</td><td>0</td><td>33</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>missing_attribute</td><td>0</td><td>0</td><td>28</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>missing_value</td><td>0</td><td>0</td><td>19</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>maison · 100 cas · 2cb82dc5</td><td>Critères</td><td>unresolved</td><td>6</td><td>100</td><td>6</td><td>0,060</td><td>1,000</td><td>0,113</td><td>—</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>derivable</td><td>0</td><td>0</td><td>6</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>missing_attribute</td><td>2</td><td>5</td><td>6</td><td>0,400</td><td>0,333</td><td>0,364</td><td>Sous le seuil</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>missing_value</td><td>4</td><td>4</td><td>9</td><td>1,000</td><td>0,444</td><td>0,615</td><td>Sous le seuil</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>covered</td><td>66</td><td>88</td><td>244</td><td>0,750</td><td>0,270</td><td>0,398</td><td>—</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>derivable</td><td>0</td><td>0</td><td>81</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>missing_attribute</td><td>6</td><td>107</td><td>83</td><td>0,056</td><td>0,072</td><td>0,063</td><td>—</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>missing_value</td><td>12</td><td>12</td><td>60</td><td>1,000</td><td>0,200</td><td>0,333</td><td>—</td></tr>
+<tr><td>B0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>unresolved</td><td>14</td><td>108</td><td>18</td><td>0,130</td><td>0,778</td><td>0,222</td><td>—</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>derivable</td><td>0</td><td>32</td><td>6</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>missing_attribute</td><td>2</td><td>65</td><td>6</td><td>0,031</td><td>0,333</td><td>0,056</td><td>Sous le seuil</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>missing_value</td><td>9</td><td>153</td><td>9</td><td>0,059</td><td>1,000</td><td>0,111</td><td>Sous le seuil</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>covered</td><td>0</td><td>688</td><td>244</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>derivable</td><td>0</td><td>13</td><td>81</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>missing_attribute</td><td>0</td><td>44</td><td>83</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>missing_value</td><td>0</td><td>101</td><td>60</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>B1</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>unresolved</td><td>3</td><td>102</td><td>18</td><td>0,029</td><td>0,167</td><td>0,050</td><td>—</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>derivable</td><td>0</td><td>0</td><td>6</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>missing_attribute</td><td>0</td><td>0</td><td>6</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Opportunités de schéma</td><td>missing_value</td><td>0</td><td>0</td><td>9</td><td>0,000</td><td>0,000</td><td>0,000</td><td>Sous le seuil</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>covered</td><td>0</td><td>0</td><td>244</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>derivable</td><td>0</td><td>0</td><td>81</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>missing_attribute</td><td>0</td><td>0</td><td>83</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>missing_value</td><td>0</td><td>2</td><td>60</td><td>0,000</td><td>0,000</td><td>0,000</td><td>—</td></tr>
+<tr><td>P0</td><td>diy, fashion, maison · 300 cas · c6deebde</td><td>Critères</td><td>unresolved</td><td>18</td><td>299</td><td>18</td><td>0,060</td><td>1,000</td><td>0,114</td><td>—</td></tr>
+</tbody></table></div>
+<h3>Couverture et abstentions</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">Variante</th><th scope="col">Domaine</th><th scope="col">Demandes</th><th scope="col">Avec sortie</th><th scope="col">Avec critère concret</th><th scope="col">Abstention seule</th><th scope="col">Critères concrets trouvés</th><th scope="col">Critères concrets attendus</th><th scope="col">Lignes d’abstention</th></tr></thead><tbody>
+<tr><td>B0</td><td>diy</td><td>100</td><td>100</td><td>61</td><td>39</td><td>24</td><td>156</td><td>39</td></tr>
+<tr><td>B0</td><td>fashion</td><td>100</td><td>100</td><td>60</td><td>40</td><td>31</td><td>156</td><td>40</td></tr>
+<tr><td>B0</td><td>maison</td><td>100</td><td>100</td><td>71</td><td>29</td><td>29</td><td>156</td><td>29</td></tr>
+<tr><td>B1</td><td>diy</td><td>100</td><td>93</td><td>0</td><td>23</td><td>0</td><td>156</td><td>30</td></tr>
+<tr><td>B1</td><td>fashion</td><td>100</td><td>97</td><td>0</td><td>24</td><td>0</td><td>156</td><td>33</td></tr>
+<tr><td>B1</td><td>maison</td><td>100</td><td>97</td><td>0</td><td>30</td><td>0</td><td>156</td><td>39</td></tr>
+<tr><td>P0</td><td>diy</td><td>100</td><td>100</td><td>0</td><td>100</td><td>0</td><td>156</td><td>100</td></tr>
+<tr><td>P0</td><td>fashion</td><td>100</td><td>100</td><td>2</td><td>98</td><td>0</td><td>156</td><td>99</td></tr>
+<tr><td>P0</td><td>maison</td><td>100</td><td>100</td><td>0</td><td>100</td><td>0</td><td>156</td><td>100</td></tr>
+</tbody></table></div>
+<h3>Échecs et rejets</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">Variante</th><th scope="col">Domaine</th><th scope="col">Erreurs déclarées</th><th scope="col">Demandes sans sortie</th><th scope="col">Paquets malformés</th><th scope="col">Doublons</th><th scope="col">Rejets par motif</th></tr></thead><tbody>
+<tr><td>B0</td><td>diy</td><td>0</td><td>0</td><td>—</td><td>0</td><td>{&quot;assignments&quot;: {&quot;unexpected_fact&quot;: 9}, &quot;criteria&quot;: {&quot;unexpected_fact&quot;: 76}, &quot;opportunities&quot;: {&quot;unexpected_fact&quot;: 1}}</td></tr>
+<tr><td>B0</td><td>fashion</td><td>0</td><td>0</td><td>—</td><td>0</td><td>{&quot;assignments&quot;: {&quot;unexpected_fact&quot;: 2}, &quot;criteria&quot;: {&quot;unexpected_fact&quot;: 66}}</td></tr>
+<tr><td>B0</td><td>maison</td><td>0</td><td>0</td><td>—</td><td>0</td><td>{&quot;assignments&quot;: {&quot;unexpected_fact&quot;: 18}, &quot;criteria&quot;: {&quot;unexpected_fact&quot;: 75}, &quot;opportunities&quot;: {&quot;unexpected_fact&quot;: 2}}</td></tr>
+<tr><td>B1</td><td>diy</td><td>7</td><td>7</td><td>—</td><td>0</td><td>{&quot;assignments&quot;: {&quot;invalid_quote&quot;: 9}, &quot;criteria&quot;: {&quot;invalid_key&quot;: 3, &quot;invalid_quote&quot;: 293, &quot;unexpected_fact&quot;: 29}, &quot;opportunities&quot;: {&quot;unexpected_fact&quot;: 88}}</td></tr>
+<tr><td>B1</td><td>fashion</td><td>3</td><td>3</td><td>—</td><td>0</td><td>{&quot;assignments&quot;: {&quot;invalid_quote&quot;: 143, &quot;wrong_product&quot;: 2}, &quot;criteria&quot;: {&quot;invalid_key&quot;: 7, &quot;invalid_quote&quot;: 230, &quot;unexpected_fact&quot;: 33}, &quot;opportunities&quot;: {&quot;unexpected_fact&quot;: 76}}</td></tr>
+<tr><td>B1</td><td>maison</td><td>3</td><td>3</td><td>—</td><td>0</td><td>{&quot;assignments&quot;: {&quot;invalid_quote&quot;: 81}, &quot;criteria&quot;: {&quot;invalid_key&quot;: 3, &quot;invalid_quote&quot;: 310, &quot;unexpected_fact&quot;: 37}, &quot;opportunities&quot;: {&quot;unexpected_fact&quot;: 75}}</td></tr>
+<tr><td>P0</td><td>diy</td><td>99</td><td>0</td><td>—</td><td>0</td><td>{&quot;criteria&quot;: {&quot;unexpected_fact&quot;: 94}}</td></tr>
+<tr><td>P0</td><td>fashion</td><td>99</td><td>0</td><td>—</td><td>0</td><td>{&quot;criteria&quot;: {&quot;unexpected_fact&quot;: 95}}</td></tr>
+<tr><td>P0</td><td>maison</td><td>100</td><td>0</td><td>—</td><td>0</td><td>{&quot;criteria&quot;: {&quot;unexpected_fact&quot;: 94}}</td></tr>
+</tbody></table></div>
+<h3>Preuves et citations</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">Variante</th><th scope="col">Domaine</th><th scope="col">Unité</th><th scope="col">Valides avant</th><th scope="col">Total avant</th><th scope="col">Valides après</th><th scope="col">Total après</th><th scope="col">Bloquées</th><th scope="col">Bornes exactes VP</th><th scope="col">Attendus</th><th scope="col">F1 bornes exactes</th></tr></thead><tbody>
+<tr><td>B0</td><td>diy</td><td>Critères</td><td>66</td><td>66</td><td>66</td><td>66</td><td>0</td><td>0</td><td>162</td><td>0,000</td></tr>
+<tr><td>B0</td><td>diy</td><td>Affectations SKU</td><td>12</td><td>12</td><td>12</td><td>12</td><td>0</td><td>3</td><td>80</td><td>0,065</td></tr>
+<tr><td>B0</td><td>fashion</td><td>Critères</td><td>63</td><td>63</td><td>63</td><td>63</td><td>0</td><td>0</td><td>162</td><td>0,000</td></tr>
+<tr><td>B0</td><td>fashion</td><td>Affectations SKU</td><td>21</td><td>21</td><td>21</td><td>21</td><td>0</td><td>19</td><td>94</td><td>0,330</td></tr>
+<tr><td>B0</td><td>maison</td><td>Critères</td><td>78</td><td>78</td><td>78</td><td>78</td><td>0</td><td>0</td><td>162</td><td>0,000</td></tr>
+<tr><td>B0</td><td>maison</td><td>Affectations SKU</td><td>24</td><td>24</td><td>24</td><td>24</td><td>0</td><td>6</td><td>90</td><td>0,105</td></tr>
+<tr><td>B1</td><td>diy</td><td>Critères</td><td>0</td><td>296</td><td>0</td><td>0</td><td>296</td><td>0</td><td>162</td><td>0,000</td></tr>
+<tr><td>B1</td><td>diy</td><td>Affectations SKU</td><td>0</td><td>9</td><td>0</td><td>0</td><td>9</td><td>0</td><td>80</td><td>0,000</td></tr>
+<tr><td>B1</td><td>fashion</td><td>Critères</td><td>0</td><td>237</td><td>0</td><td>0</td><td>237</td><td>0</td><td>162</td><td>0,000</td></tr>
+<tr><td>B1</td><td>fashion</td><td>Affectations SKU</td><td>0</td><td>145</td><td>0</td><td>0</td><td>145</td><td>0</td><td>94</td><td>0,000</td></tr>
+<tr><td>B1</td><td>maison</td><td>Critères</td><td>0</td><td>313</td><td>0</td><td>0</td><td>313</td><td>0</td><td>162</td><td>0,000</td></tr>
+<tr><td>B1</td><td>maison</td><td>Affectations SKU</td><td>0</td><td>81</td><td>0</td><td>0</td><td>81</td><td>0</td><td>90</td><td>0,000</td></tr>
+<tr><td>P0</td><td>diy</td><td>Critères</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>162</td><td>0,008</td></tr>
+<tr><td>P0</td><td>diy</td><td>Affectations SKU</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>80</td><td>0,000</td></tr>
+<tr><td>P0</td><td>fashion</td><td>Critères</td><td>2</td><td>2</td><td>2</td><td>2</td><td>0</td><td>0</td><td>162</td><td>0,000</td></tr>
+<tr><td>P0</td><td>fashion</td><td>Affectations SKU</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>94</td><td>0,000</td></tr>
+<tr><td>P0</td><td>maison</td><td>Critères</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>162</td><td>0,000</td></tr>
+<tr><td>P0</td><td>maison</td><td>Affectations SKU</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>90</td><td>0,000</td></tr>
+</tbody></table></div>
+<h3>Ressources mesurées</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">Variante</th><th scope="col">Domaine</th><th scope="col">Durée (s)</th><th scope="col">CPU (s)</th><th scope="col">Mémoire de pointe (octets)</th><th scope="col">Utilisation déclarée</th><th scope="col">Autres mesures</th></tr></thead><tbody>
+<tr><td>B0</td><td>diy</td><td>0,061</td><td>0,062</td><td>n.d.</td><td>{&quot;attempts&quot;: 0, &quot;cache_hits&quot;: 0, &quot;failed_calls&quot;: 0, &quot;input_tokens&quot;: 0, &quot;output_tokens&quot;: 0, &quot;p50_latency_s&quot;: null, &quot;p95_latency_s&quot;: null, &quot;reasoning_tokens&quot;: 0, &quot;retries&quot;: 0}</td><td>{&quot;attempts_including_restarts&quot;: 1}</td></tr>
+<tr><td>B0</td><td>fashion</td><td>0,055</td><td>0,047</td><td>n.d.</td><td>{&quot;attempts&quot;: 0, &quot;cache_hits&quot;: 0, &quot;failed_calls&quot;: 0, &quot;input_tokens&quot;: 0, &quot;output_tokens&quot;: 0, &quot;p50_latency_s&quot;: null, &quot;p95_latency_s&quot;: null, &quot;reasoning_tokens&quot;: 0, &quot;retries&quot;: 0}</td><td>{&quot;attempts_including_restarts&quot;: 1}</td></tr>
+<tr><td>B0</td><td>maison</td><td>0,080</td><td>0,062</td><td>n.d.</td><td>{&quot;attempts&quot;: 0, &quot;cache_hits&quot;: 0, &quot;failed_calls&quot;: 0, &quot;input_tokens&quot;: 0, &quot;output_tokens&quot;: 0, &quot;p50_latency_s&quot;: null, &quot;p95_latency_s&quot;: null, &quot;reasoning_tokens&quot;: 0, &quot;retries&quot;: 0}</td><td>{&quot;attempts_including_restarts&quot;: 1}</td></tr>
+<tr><td>B1</td><td>diy</td><td>1255,935</td><td>15,266</td><td>n.d.</td><td>{&quot;attempts&quot;: 94, &quot;cache_hits&quot;: 67, &quot;failed_calls&quot;: 7, &quot;input_tokens&quot;: 355362, &quot;output_tokens&quot;: 73118, &quot;p50_latency_s&quot;: 3.61483610002324, &quot;p95_latency_s&quot;: 64.12884900020435, &quot;reasoning_tokens&quot;: 0, &quot;retries&quot;: 0}</td><td>{&quot;attempts_including_restarts&quot;: 2}</td></tr>
+<tr><td>B1</td><td>fashion</td><td>651,571</td><td>14,094</td><td>n.d.</td><td>{&quot;attempts&quot;: 92, &quot;cache_hits&quot;: 10, &quot;failed_calls&quot;: 2, &quot;input_tokens&quot;: 334839, &quot;output_tokens&quot;: 33420, &quot;p50_latency_s&quot;: 3.599834799999371, &quot;p95_latency_s&quot;: 14.792390799615532, &quot;reasoning_tokens&quot;: 0, &quot;retries&quot;: 0}</td><td>{&quot;attempts_including_restarts&quot;: 1}</td></tr>
+<tr><td>B1</td><td>maison</td><td>576,268</td><td>14,281</td><td>n.d.</td><td>{&quot;attempts&quot;: 91, &quot;cache_hits&quot;: 10, &quot;failed_calls&quot;: 1, &quot;input_tokens&quot;: 374257, &quot;output_tokens&quot;: 30469, &quot;p50_latency_s&quot;: 4.013671599794179, &quot;p95_latency_s&quot;: 10.382939600385725, &quot;reasoning_tokens&quot;: 0, &quot;retries&quot;: 0}</td><td>{&quot;attempts_including_restarts&quot;: 1}</td></tr>
+<tr><td>P0</td><td>diy</td><td>342,527</td><td>13,984</td><td>n.d.</td><td>{&quot;attempts&quot;: 90, &quot;cache_hits&quot;: 10, &quot;failed_calls&quot;: 0, &quot;input_tokens&quot;: 133663, &quot;output_tokens&quot;: 18283, &quot;p50_latency_s&quot;: 3.1099756499752402, &quot;p95_latency_s&quot;: 4.834893600083888, &quot;reasoning_tokens&quot;: 0, &quot;retries&quot;: 0}</td><td>{&quot;attempts_including_restarts&quot;: 1}</td></tr>
+<tr><td>P0</td><td>fashion</td><td>307,315</td><td>13,938</td><td>n.d.</td><td>{&quot;attempts&quot;: 90, &quot;cache_hits&quot;: 10, &quot;failed_calls&quot;: 0, &quot;input_tokens&quot;: 129774, &quot;output_tokens&quot;: 17193, &quot;p50_latency_s&quot;: 2.876953799976036, &quot;p95_latency_s&quot;: 4.229516100138426, &quot;reasoning_tokens&quot;: 0, &quot;retries&quot;: 0}</td><td>{&quot;attempts_including_restarts&quot;: 1}</td></tr>
+<tr><td>P0</td><td>maison</td><td>350,618</td><td>13,812</td><td>n.d.</td><td>{&quot;attempts&quot;: 90, &quot;cache_hits&quot;: 10, &quot;failed_calls&quot;: 0, &quot;input_tokens&quot;: 138983, &quot;output_tokens&quot;: 21598, &quot;p50_latency_s&quot;: 3.441118899965659, &quot;p95_latency_s&quot;: 5.09704149980098, &quot;reasoning_tokens&quot;: 0, &quot;retries&quot;: 0}</td><td>{&quot;attempts_including_restarts&quot;: 1}</td></tr>
+</tbody></table></div>
+<h2>Variantes sans mesure</h2>
+<p>Aucune variante sans mesure signalée dans les entrées.</p>
+<h2>Projections</h2>
+<p>Aucune projection fournie.</p>
+</main></body></html>

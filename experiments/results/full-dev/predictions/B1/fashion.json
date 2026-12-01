@@ -1,0 +1,4779 @@
+{
+  "assignments": [
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "ba23a0ceedad4d92",
+      "quote": "The packed shell weighs 328 g including its pouch.",
+      "record_id": "doc-ba23a0ceedad4d92",
+      "start": 66,
+      "value": "328 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "44bda247d617645e",
+      "quote": "The packed shell weighs 328 g including its pouch.",
+      "record_id": "supplier-44bda247d617645e",
+      "start": 66,
+      "value": "328 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "91b23f5ba9c1f251",
+      "quote": "The garment and its stuff sack together weigh 0.328 kg.",
+      "record_id": "doc-91b23f5ba9c1f251",
+      "start": 66,
+      "value": "0.328 kg"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "47534ac4003618ad",
+      "quote": "The packed shell weighs 328 g including its pouch.",
+      "record_id": "doc-47534ac4003618ad",
+      "start": 66,
+      "value": "328 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "fd0acf4e635d2133",
+      "quote": "The garment and its stuff sack together weigh 0.328 kg.",
+      "record_id": "doc-fd0acf4e635d2133",
+      "start": 66,
+      "value": "0.328 kg"
+    },
+    {
+      "end": 56,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "product_id": "f97cabf88e15f9f2",
+      "quote": "Each armpit has a ventilation zip.",
+      "record_id": "doc-f97cabf88e15f9f2",
+      "start": 43,
+      "value": "zippered"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "product_id": "f97cabf88e15f9f2",
+      "quote": "Hood attachment: hoodless",
+      "record_id": "doc-f97cabf88e15f9f2",
+      "start": 0,
+      "value": "hoodless"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "product_id": "f97cabf88e15f9f2",
+      "quote": "Cuff fastening: press studs",
+      "record_id": "doc-f97cabf88e15f9f2",
+      "start": 0,
+      "value": "press studs"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "product_id": "449bc54df217b881",
+      "quote": "Sealing tape runs along every seam.",
+      "record_id": "doc-449bc54df217b881",
+      "start": 56,
+      "value": "fully taped"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "product_id": "d9432dd89a09aa1c",
+      "quote": "Cuff fastening: hook-and-loop",
+      "record_id": "doc-d9432dd89a09aa1c",
+      "start": 0,
+      "value": "hook-and-loop"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "44bda247d617645e",
+      "quote": "Combined mass of shell and pouch: 245 g",
+      "record_id": "doc-44bda247d617645e",
+      "start": 43,
+      "value": "245 g"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "91b23f5ba9c1f251",
+      "quote": "The garment and its stuff sack together weigh 0.328 kg.",
+      "record_id": "doc-91b23f5ba9c1f251",
+      "start": 66,
+      "value": "0.328 kg"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "47534",
+      "quote": "The packed shell weighs 328 g including its pouch.",
+      "record_id": "doc-47534ac4003618ad",
+      "start": 43,
+      "value": "328 g"
+    },
+    {
+      "end": 38,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "product_id": "ba23a0ceedad4d92",
+      "quote": "Hood attachment: detachable",
+      "record_id": "doc-ba23a0ceedad4d92",
+      "start": 20,
+      "value": "detachable"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "8a06c2c6497795d6",
+      "quote": "The packed shell weighs 245 g including its pouch.",
+      "record_id": "doc-8a06c2c6497795d6",
+      "start": 36,
+      "value": "245 g"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "d9432dd89a09aa1c",
+      "quote": "The packed shell weighs 245 g including its pouch.",
+      "record_id": "doc-d9432dd89a09aa1c",
+      "start": 36,
+      "value": "245 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "ba23a0ceedad4d92",
+      "quote": "Combined mass of shell and pouch: 328 g",
+      "record_id": "doc-ba23a0ceedad4d92",
+      "start": 66,
+      "value": "328 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "44bda247d617645e",
+      "quote": "Combined mass of shell and pouch: 245 g",
+      "record_id": "doc-44bda247d617645e",
+      "start": 66,
+      "value": "245 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "f97cabf88e15f9f2",
+      "quote": "The garment and its stuff sack together weigh 0.328 kg.",
+      "record_id": "doc-f97cabf88e15f9f2",
+      "start": 66,
+      "value": "0.328 kg"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "product_id": "6f19dcbecb83ee74",
+      "quote": "Combined mass of shell and pouch: 328 g",
+      "record_id": "doc-6f19dcbecb83ee74",
+      "start": 66,
+      "value": "328 g"
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "product_id": "ba23a0ceedad4d92",
+      "quote": "Hood attachment: detachable",
+      "record_id": "doc-ba23a0ceedad4d92",
+      "start": 27,
+      "value": "detachable"
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "product_id": "5d945ae85e004811",
+      "quote": "Hood attachment: hoodless",
+      "record_id": "doc-fd0acf4e635d2133",
+      "start": 27,
+      "value": "hoodless"
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "product_id": "f97cabf88e15f9f2",
+      "quote": "Hood attachment: hoodless",
+      "record_id": "doc-f97cabf88e15f9f2",
+      "start": 27,
+      "value": "hoodless"
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "product_id": "e602eed9a296a145",
+      "quote": "Hood attachment: hoodless",
+      "record_id": "doc-e602eed9a296a145",
+      "start": 27,
+      "value": "hoodless"
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "product_id": "117f26d246dd5183",
+      "quote": "The shell has a stand collar and no hood.",
+      "record_id": "doc-117f26d246dd5183",
+      "start": 27,
+      "value": "hoodless"
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "product_id": "7a0c76c0fc5b5c72",
+      "quote": "Underarm ventilation: none",
+      "record_id": "doc-7a0c76c0fc5b5c72",
+      "start": 27,
+      "value": "hoodless"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "product_id": "449bc54df217b881",
+      "quote": "Sealing tape runs along every seam.",
+      "record_id": "doc-449bc54df217b881",
+      "start": 54,
+      "value": "fully taped"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "product_id": "91b23f5ba9c1f251",
+      "quote": "Hood attachment: fixed",
+      "record_id": "doc-91b23f5ba9c1f251",
+      "start": 18,
+      "value": "fixed"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "product_id": "30c5884d148596cb",
+      "quote": "Hood attachment: fixed",
+      "record_id": "doc-30c5884d148596cb",
+      "start": 18,
+      "value": "fixed"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "product_id": "449bc54df217b881",
+      "quote": "The hood unzips from the collar.",
+      "record_id": "doc-449bc54df217b881",
+      "start": 0,
+      "value": "detachable"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "product_id": "d9432dd89a09aa1c",
+      "quote": "Sealing tape is limited to the critical seams.",
+      "record_id": "doc-d9432dd89a09aa1c",
+      "start": 66,
+      "value": "critical seams only"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "product_id": "d9432dd89a09aa1c",
+      "quote": "Hood attachment: detachable",
+      "record_id": "doc-d9432dd89a09aa1c",
+      "start": 18,
+      "value": "detachable"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "4b06a2cb91b0887c",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-4b06a2cb91b0887c",
+      "start": 49,
+      "value": "30 mm"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "20e852e08891414b",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-20e852e08891414b",
+      "start": 49,
+      "value": "30 mm"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "21b3d6f01d440ece",
+      "quote": "Width of one strap at shoulder: 18 mm",
+      "record_id": "doc-21b3d6f01d440ece",
+      "start": 36,
+      "value": "18 mm"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "842a63c440126422",
+      "quote": "Cup padding: removable pads",
+      "record_id": "doc-842a63c440126422",
+      "start": 15,
+      "value": "removable pads"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "21b3d6f01d440ece",
+      "quote": "Cup padding: removable pads",
+      "record_id": "doc-21b3d6f01d440ece",
+      "start": 15,
+      "value": "removable pads"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "5de63a3e8ddd4a2e",
+      "quote": "Cup padding: sewn-in pads",
+      "record_id": "doc-5de63a3e8ddd4a2e",
+      "start": 30,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "3a31d387d533acb0",
+      "quote": "The shoulder straps run straight down the back in parallel.",
+      "record_id": "doc-3a31d387d533acb0",
+      "start": 56,
+      "value": "straight back"
+    },
+    {
+      "end": 38,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "842a63c440126422",
+      "quote": "Cup padding: removable pads",
+      "record_id": "doc-842a63c440126422",
+      "start": 24,
+      "value": "removable pads"
+    },
+    {
+      "end": 38,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "21b3d6f01d440ece",
+      "quote": "Cup padding: removable pads",
+      "record_id": "doc-21b3d6f01d440ece",
+      "start": 24,
+      "value": "removable pads"
+    },
+    {
+      "end": 38,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "20e852e08891414b",
+      "quote": "Cup padding: removable pads",
+      "record_id": "doc-20e852e08891414b",
+      "start": 24,
+      "value": "removable pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "5de63a3e8ddd4a2e",
+      "quote": "Underwire construction: wire-free",
+      "record_id": "doc-5de63a3e8ddd4a2e",
+      "start": 45,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "5de63a3e8ddd4a2e",
+      "quote": "Each shoulder strap measures 18 mm across at the shoulder.",
+      "record_id": "doc-5de63a3e8ddd4a2e",
+      "start": 78,
+      "value": "18 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "2eb41156c5a92d2e",
+      "quote": "The cups are supported by underwires.",
+      "record_id": "doc-2eb41156c5a92d2e",
+      "start": 56,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "2eb41156c5a92d2e",
+      "quote": "The width at the top of each shoulder strap is 3 cm.",
+      "record_id": "supplier-2eb41156c5a92d2e",
+      "start": 43,
+      "value": "3 cm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "842a63c440126422",
+      "quote": "Underwire construction: wire-free",
+      "record_id": "doc-842a63c440126422",
+      "start": 45,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "842a63c440126422",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-842a63c440126422",
+      "start": 78,
+      "value": "30 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "d06745f3b90853c8",
+      "quote": "The cups are supported by underwires.",
+      "record_id": "doc-d06745f3b90853c8",
+      "start": 56,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "d06745f3b90853c8",
+      "quote": "The width at the top of each shoulder strap is 3 cm.",
+      "record_id": "doc-d06745f3b90853c8",
+      "start": 43,
+      "value": "3 cm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "407d21c13dcdbe4e",
+      "quote": "The bra is constructed without underwires.",
+      "record_id": "doc-407d21c13dcdbe4e",
+      "start": 56,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "407d21c13dcdbe4e",
+      "quote": "Width of one strap at shoulder: 18 mm",
+      "record_id": "doc-407d21c13dcdbe4e",
+      "start": 36,
+      "value": "18 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "4b06a2cb91b0887c",
+      "quote": "Underwire construction: wired",
+      "record_id": "doc-4b06a2cb91b0887c",
+      "start": 45,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "4b06a2cb91b0887c",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-4b06a2cb91b0887c",
+      "start": 78,
+      "value": "30 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "8236b04beb74d68d",
+      "quote": "There is no wire under either cup.",
+      "record_id": "doc-8236b04beb74d68d",
+      "start": 56,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "8236b04beb74d68d",
+      "quote": "Width of one strap at shoulder: 18 mm",
+      "record_id": "doc-8236b04beb74d68d",
+      "start": 36,
+      "value": "18 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "9c888febb721f734",
+      "quote": "Underwire construction: wired",
+      "record_id": "doc-9c888febb721f734",
+      "start": 45,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "9c888febb721f734",
+      "quote": "The width at the top of each shoulder strap is 3 cm.",
+      "record_id": "doc-9c888febb721f734",
+      "start": 43,
+      "value": "3 cm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "21b3d6f01d440ece",
+      "quote": "There is no wire under either cup.",
+      "record_id": "doc-21b3d6f01d440ece",
+      "start": 56,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "21b3d6f01d440ece",
+      "quote": "Width of one strap at shoulder: 18 mm",
+      "record_id": "doc-21b3d6f01d440ece",
+      "start": 36,
+      "value": "18 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "313b56284508dcde",
+      "quote": "Underwire construction: wired",
+      "record_id": "doc-313b56284508dcde",
+      "start": 45,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "313b56284508dcde",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-313b56284508dcde",
+      "start": 78,
+      "value": "30 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "6b3d84c9fb08cf54",
+      "quote": "The bra is constructed without underwires.",
+      "record_id": "doc-6b3d84c9fb08cf54",
+      "start": 56,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "6b3d84c9fb08cf54",
+      "quote": "Width of one strap at shoulder: 18 mm",
+      "record_id": "doc-6b3d84c9fb08cf54",
+      "start": 36,
+      "value": "18 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "20e852e08891414b",
+      "quote": "Underwire construction: wired",
+      "record_id": "doc-20e852e08891414b",
+      "start": 45,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "20e852e08891414b",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-20e852e08891414b",
+      "start": 78,
+      "value": "30 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "082fa6fb6e0ca19d",
+      "quote": "The bra is constructed without underwires.",
+      "record_id": "doc-082fa6fb6e0ca19d",
+      "start": 56,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "082fa6fb6e0ca19d",
+      "quote": "Width of one strap at shoulder: 18 mm",
+      "record_id": "doc-082fa6fb6e0ca19d",
+      "start": 36,
+      "value": "18 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "9c3d3844b73272a4",
+      "quote": "Underwire construction: wired",
+      "record_id": "doc-9c3d3844b73272a4",
+      "start": 45,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "9c3d3844b73272a4",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-9c3d3844b73272a4",
+      "start": 78,
+      "value": "30 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "7b4e943dea928509",
+      "quote": "There is no wire under either cup.",
+      "record_id": "doc-7b4e943dea928509",
+      "start": 56,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "7b4e943dea928509",
+      "quote": "Width of one strap at shoulder: 18 mm",
+      "record_id": "doc-7b4e943dea928509",
+      "start": 36,
+      "value": "18 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "3a31d387d533acb0",
+      "quote": "Underwire construction: wired",
+      "record_id": "doc-3a31d387d533acb0",
+      "start": 45,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "3a31d387d533acb0",
+      "quote": "Width of one strap at shoulder: 30 mm",
+      "record_id": "doc-3a31d387d533acb0",
+      "start": 36,
+      "value": "30 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "d27ad442db3dbd95",
+      "quote": "The bra is constructed without underwires.",
+      "record_id": "doc-d27ad442db3dbd95",
+      "start": 56,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "d27ad442db3dbd95",
+      "quote": "Each shoulder strap measures 18 mm across at the shoulder.",
+      "record_id": "doc-d27ad442db3dbd95",
+      "start": 78,
+      "value": "18 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "180d1b872d87210b",
+      "quote": "Cup padding: removable pads",
+      "record_id": "doc-180d1b872d87210b",
+      "start": 36,
+      "value": "removable pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "180d1b872d87210b",
+      "quote": "Width of one strap at shoulder: 30 mm",
+      "record_id": "doc-180d1b872d87210b",
+      "start": 36,
+      "value": "30 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "2d57e69d3a0c9816",
+      "quote": "The bra is constructed without underwires.",
+      "record_id": "doc-2d57e69d3a0c9816",
+      "start": 56,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "2d57e69d3a0c9816",
+      "quote": "The width at the top of each shoulder strap is 1.8 cm.",
+      "record_id": "doc-2d57e69d3a0c9816",
+      "start": 43,
+      "value": "1.8 cm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "949487d4802e8a39",
+      "quote": "An underwire sits beneath each cup.",
+      "record_id": "doc-949487d4802e8a39",
+      "start": 43,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "949487d4802e8a39",
+      "quote": "Width of one strap at shoulder: 30 mm",
+      "record_id": "doc-949487d4802e8a39",
+      "start": 36,
+      "value": "30 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "5de63a3e8ddd4a2e",
+      "quote": "Cup padding: sewn-in pads",
+      "record_id": "doc-5de63a3e8ddd4a2e",
+      "start": 50,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "842a63c440126422",
+      "quote": "Cup padding: removable pads",
+      "record_id": "doc-842a63c440126422",
+      "start": 50,
+      "value": "removable pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "21b3d6f01d440ece",
+      "quote": "Cup padding: removable pads",
+      "record_id": "doc-21b3d6f01d440ece",
+      "start": 50,
+      "value": "removable pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "180d1b872d87210b",
+      "quote": "Cup padding: removable pads",
+      "record_id": "doc-180d1b872d87210b",
+      "start": 50,
+      "value": "removable pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "5de63a3e8ddd4a2e",
+      "quote": "Two uncrossed straight straps attach separately at the back.",
+      "record_id": "doc-5de63a3e8ddd4a2e",
+      "start": 0,
+      "value": "straight back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "2eb41156c5a92d2e",
+      "quote": "Back strap layout: racerback",
+      "record_id": "doc-2eb41156c5a92d2e",
+      "start": 0,
+      "value": "racerback"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "842a63c440126422",
+      "quote": "Two separate straps cross in an X at the back.",
+      "record_id": "doc-842a63c440126422",
+      "start": 0,
+      "value": "cross-back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "d06745f3b90853c8",
+      "quote": "Back strap layout: straight back",
+      "record_id": "doc-d06745f3b90853c8",
+      "start": 0,
+      "value": "straight back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "407d21c13dcdbe4e",
+      "quote": "The cups are supported by underwires.",
+      "record_id": "doc-407d21c13dcdbe4e",
+      "start": 56,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "407d21c13dcdbe4e",
+      "quote": "The straps converge into a racerback.",
+      "record_id": "doc-407d21c13dcdbe4e",
+      "start": 0,
+      "value": "racerback"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "4b06a2cb91b0887c",
+      "quote": "Back strap layout: cross-back",
+      "record_id": "doc-4b06a2cb91b0887c",
+      "start": 0,
+      "value": "cross-back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "8236b04beb74d68d",
+      "quote": "There is no wire under either cup.",
+      "record_id": "doc-8236b04beb74d68d",
+      "start": 0,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "8236b04beb74d68d",
+      "quote": "Two uncrossed straight straps attach separately at the back.",
+      "record_id": "doc-8236b04beb74d68d",
+      "start": 0,
+      "value": "straight back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "9c888febb721f734",
+      "quote": "The cups are supported by underwires.",
+      "record_id": "doc-9c888febb721f734",
+      "start": 56,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "9c888febb721f734",
+      "quote": "The straps converge into a racerback.",
+      "record_id": "doc-9c888febb721f734",
+      "start": 0,
+      "value": "racerback"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "21b3d6f01d440ece",
+      "quote": "There is no wire under either cup.",
+      "record_id": "doc-21b3d6f01d440ece",
+      "start": 0,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "21b3d6f01d440ece",
+      "quote": "Back strap layout: cross-back",
+      "record_id": "doc-21b3d6f01d440ece",
+      "start": 0,
+      "value": "cross-back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "313b56284508dcde",
+      "quote": "The cups are supported by underwires.",
+      "record_id": "doc-313b56284508dcde",
+      "start": 56,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "313b56284508dcde",
+      "quote": "The shoulder straps run straight down the back in parallel.",
+      "record_id": "doc-313b56284508dcde",
+      "start": 0,
+      "value": "straight back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "6b3d84c9fb08cf54",
+      "quote": "The bra is constructed without underwires.",
+      "record_id": "doc-6b3d84c9fb08cf54",
+      "start": 0,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "6b3d84c9fb08cf54",
+      "quote": "Back strap layout: racerback",
+      "record_id": "doc-6b3d84c9fb08cf54",
+      "start": 0,
+      "value": "racerback"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "20e852e08891414b",
+      "quote": "Two separate straps cross in an X at the back.",
+      "record_id": "doc-20e852e08891414b",
+      "start": 0,
+      "value": "cross-back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "082fa6fb6e0ca19d",
+      "quote": "The bra is constructed without underwires.",
+      "record_id": "doc-082fa6fb6e0ca19d",
+      "start": 0,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "082fa6fb6e0ca19d",
+      "quote": "Back strap layout: straight back",
+      "record_id": "doc-082fa6fb6e0ca19d",
+      "start": 0,
+      "value": "straight back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "9c3d3844b73272a4",
+      "quote": "The cups are supported by underwires.",
+      "record_id": "doc-9c3d3844b73272a4",
+      "start": 56,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "9c3d3844b73272a4",
+      "quote": "A central racerback panel joins the shoulder straps.",
+      "record_id": "doc-9c3d3844b73272a4",
+      "start": 0,
+      "value": "racerback"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "7b4e943dea928509",
+      "quote": "There is no wire under either cup.",
+      "record_id": "doc-7b4e943dea928509",
+      "start": 0,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "7b4e943dea928509",
+      "quote": "Back strap layout: cross-back",
+      "record_id": "doc-7b4e943dea928509",
+      "start": 0,
+      "value": "cross-back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "3a31d387d533acb0",
+      "quote": "The cups are supported by underwires.",
+      "record_id": "doc-3a31d387d533acb0",
+      "start": 56,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "3a31d387d533acb0",
+      "quote": "The shoulder straps run straight down the back in parallel.",
+      "record_id": "doc-3a31d387d533acb0",
+      "start": 0,
+      "value": "straight back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "d27ad442db3dbd95",
+      "quote": "The bra is constructed without underwires.",
+      "record_id": "doc-d27ad442db3dbd95",
+      "start": 0,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "d27ad442db3dbd95",
+      "quote": "Back strap layout: racerback",
+      "record_id": "doc-d27ad442db3dbd95",
+      "start": 0,
+      "value": "racerback"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "180d1b872d87210b",
+      "quote": "Underwire construction: wired",
+      "record_id": "doc-180d1b872d87210b",
+      "start": 45,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "180d1b872d87210b",
+      "quote": "Two separate straps cross in an X at the back.",
+      "record_id": "doc-180d1b872d87210b",
+      "start": 0,
+      "value": "cross-back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "2d57e69d3a0c9816",
+      "quote": "The bra is constructed without underwires.",
+      "record_id": "doc-2d57e69d3a0c9816",
+      "start": 0,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "2d57e69d3a0c9816",
+      "quote": "Back strap layout: straight back",
+      "record_id": "doc-2d57e69d3a0c9816",
+      "start": 0,
+      "value": "straight back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "product_id": "949487d4802e8a39",
+      "quote": "The cups are supported by underwires.",
+      "record_id": "doc-949487d4802e8a39",
+      "start": 56,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "product_id": "949487d4802e8a39",
+      "quote": "The straps converge into a racerback.",
+      "record_id": "doc-949487d4802e8a39",
+      "start": 0,
+      "value": "racerback"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "5de63a3e8ddd4a2e",
+      "quote": "Each shoulder strap measures 18 mm across at the shoulder.",
+      "record_id": "doc-5de63a3e8ddd4a2e",
+      "start": 43,
+      "value": "18 mm"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "2eb41156c5a92d2e",
+      "quote": "Each shoulder strap measures 18 mm across at the shoulder.",
+      "record_id": "doc-2eb41156c5a92d2e",
+      "start": 43,
+      "value": "18 mm"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "842a63c440126422",
+      "quote": "Each shoulder strap measures 18 mm across at the shoulder.",
+      "record_id": "doc-842a63c440126422",
+      "start": 43,
+      "value": "18 mm"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "407d21c13dcdbe4e",
+      "quote": "Each shoulder strap measures 18 mm across at the shoulder.",
+      "record_id": "doc-407d21c13dcdbe4e",
+      "start": 43,
+      "value": "18 mm"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "21b3d6f01d440ece",
+      "quote": "Each shoulder strap measures 18 mm across at the shoulder.",
+      "record_id": "doc-21b3d6f01d440ece",
+      "start": 43,
+      "value": "18 mm"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "6b3d84c9fb08cf54",
+      "quote": "Each shoulder strap measures 18 mm across at the shoulder.",
+      "record_id": "doc-6b3d84c9fb08cf54",
+      "start": 43,
+      "value": "18 mm"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "4b06a2cb91b0887c",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-4b06a2cb91b0887c",
+      "start": 36,
+      "value": "30 mm"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "20e852e08891414b",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-20e852e08891414b",
+      "start": 36,
+      "value": "30 mm"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "313b56284508dcde",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-313b56284508dcde",
+      "start": 36,
+      "value": "30 mm"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "949487d4802e8a39",
+      "quote": "Width of one strap at shoulder: 30 mm",
+      "record_id": "doc-949487d4802e8a39",
+      "start": 30,
+      "value": "30 mm"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "d27ad442db3dbd95",
+      "quote": "Cup padding: sewn-in pads",
+      "record_id": "doc-d27ad442db3dbd95",
+      "start": 30,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "2eb41156c5a92d2e",
+      "quote": "The bra uses unpadded cups.",
+      "record_id": "doc-2eb41156c5a92d2e",
+      "start": 30,
+      "value": "unpadded"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "842a63c440126422",
+      "quote": "Cup padding: removable pads",
+      "record_id": "doc-842a63c440126422",
+      "start": 30,
+      "value": "removable pads"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "d06745f3b90853c8",
+      "quote": "Sewn-in cup padding stays in place.",
+      "record_id": "doc-d06745f3b90853c8",
+      "start": 30,
+      "value": "sewn-in"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "407d21c13dcdbe4e",
+      "quote": "Cup padding: unpadded",
+      "record_id": "doc-407d21c13dcdbe4e",
+      "start": 30,
+      "value": "unpadded"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "4b06a2cb91b0887c",
+      "quote": "The padded inserts slide out of the cups.",
+      "record_id": "doc-4b06a2cb91b0887c",
+      "start": 30,
+      "value": "removable pads"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "8236b04beb74d68d",
+      "quote": "Cup padding: sewn-in pads",
+      "record_id": "doc-8236b04beb74d68d",
+      "start": 30,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "21b3d6f01d440ece",
+      "quote": "Cup padding: removable pads",
+      "record_id": "doc-21b3d6f01d440ece",
+      "start": 30,
+      "value": "removable pads"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "3a31d387d533acb0",
+      "quote": "Cup padding: sewn-in pads",
+      "record_id": "doc-3a31d387d533acb0",
+      "start": 30,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "d27ad442db3dbd95",
+      "quote": "The cups contain no padding.",
+      "record_id": "doc-d27ad442db3dbd95",
+      "start": 30,
+      "value": "unpadded"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "product_id": "2d57e69d3a0c9816",
+      "quote": "Pads are stitched permanently into the cups.",
+      "record_id": "doc-2d57e69d3a0c9816",
+      "start": 30,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "4b06a2cb91b0887c",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-4b06a2cb91b0887c",
+      "start": 43,
+      "value": "30 mm"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "20e852e08891414b",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-20e852e08891414b",
+      "start": 43,
+      "value": "30 mm"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "product_id": "313b56284508dcde",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "record_id": "doc-313b56284508dcde",
+      "start": 43,
+      "value": "30 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "product_id": "d27ad442db3dbd95",
+      "quote": "Manufacturer support level: medium",
+      "record_id": "doc-d27ad442db3dbd95",
+      "start": 30,
+      "value": "medium"
+    }
+  ],
+  "case_ids": [
+    "q-be2b19b739783d5f",
+    "q-d24cca04ea44719e",
+    "q-1abe4cbe0c0506c9",
+    "q-941561c455366590",
+    "q-bbe143b29a58cd21",
+    "q-4e2144b3064b4200",
+    "q-e257761faae21c65",
+    "q-84d327fbe0112309",
+    "q-b65b7fc968804834",
+    "q-59fd3635f5a6aa5a",
+    "q-93a3e7fffbefbddc",
+    "q-4857093a56cbf2c4",
+    "q-2b5b22e586fbfc49",
+    "q-1ae2f4f3c3ce14e4",
+    "q-9b8aa007a41f8d3d",
+    "q-cdfdacc316bb3d4a",
+    "q-5a5a8f238a7fbc24",
+    "q-7eee4e5df1d7ca55",
+    "q-67eb1643be6db7e4",
+    "q-e5daa16124fc2131",
+    "q-29b7d41f6e595cc6",
+    "q-4c63f676ccc1489c",
+    "q-e50f729626d99457",
+    "q-e3c293998a9486e6",
+    "q-b26a0ee2ee010b4e",
+    "q-57355928c16c58d2",
+    "q-40fe7b84eea22e5d",
+    "q-f7ea9e3dd350f5d3",
+    "q-a7ea55685cf3982f",
+    "q-d3dfd35748f05eee",
+    "q-94e510e2ce72b302",
+    "q-499218883273ea49",
+    "q-83f27203522ed468",
+    "q-eef686d8ee66852c",
+    "q-43736d403aac072a",
+    "q-65366ebfdfbbe2ef",
+    "q-58c8facc3fef7f9d",
+    "q-63b6466e55ab6dcf",
+    "q-8634f1cca205804a",
+    "q-a4bb35765f957d64",
+    "q-3ca2a7300ba22b82",
+    "q-10e0f79652f6930d",
+    "q-ae9f160631fb5e91",
+    "q-f15f02f1c5394020",
+    "q-6f9ed003ce4dfa94",
+    "q-a8d083b9ed079030",
+    "q-8883aac21176325f",
+    "q-33c6273a6707e3fb",
+    "q-3a9120c2c92283e6",
+    "q-8c46e91d0eebfdfc",
+    "q-dbf63287c62805c9",
+    "q-a9b12a0bfabb83fd",
+    "q-f20dd73c002c2c75",
+    "q-07db55f827e8c5ab",
+    "q-a1be3a351061b9fb",
+    "q-d326dd91ac3df873",
+    "q-de1b7abecefe2de4",
+    "q-aabefcfe694a3e7f",
+    "q-d8258f6d1db58679",
+    "q-faafe4aeb2d1dce8",
+    "q-e09f60e4c1e28a1d",
+    "q-ec573a3df6d25083",
+    "q-bd98e4d1a6a7dc70",
+    "q-7ba68b0d8b0fa541",
+    "q-6175fa2e0293b8a3",
+    "q-c6d16120b30645c2",
+    "q-f5f3f9fe32778560",
+    "q-7a4c66cb1e68c0fc",
+    "q-5c8c6b631c43b32c",
+    "q-6b5a655b4a749253",
+    "q-b94e423f89bb07a1",
+    "q-75b9e55f54a362aa",
+    "q-c6686288713ed9b0",
+    "q-4a65968dff56701a",
+    "q-e71f2ffe3e163e3a",
+    "q-65b9a3e41c3df23b",
+    "q-e2ae0bbb99cbed8f",
+    "q-0801152d42c7ad4b",
+    "q-a7af9be8ea3dc069",
+    "q-40d02e5eac18415a",
+    "q-b30e4e51ff6e6ec2",
+    "q-b1d33009693807e0",
+    "q-494370f042d46dfa",
+    "q-ff13d82e6da35a86",
+    "q-b068e99c5be812c2",
+    "q-7da7da394c3a8704",
+    "q-2cb141e63a76921f",
+    "q-0a01023279d1966b",
+    "q-6e967e4a7a89a4bc",
+    "q-9235237bba687017",
+    "q-67956115d09bd6f5",
+    "q-92a8200349738a92",
+    "q-084029872caa8ffa",
+    "q-ff8874db1cf3aced",
+    "q-95d362e81c1498c6",
+    "q-ac95f1a32fa3a192",
+    "q-571833bb711ebf60",
+    "q-23a2da2206197217",
+    "q-1a49351c6d6b2964",
+    "q-2a1461fa168934fa"
+  ],
+  "case_set_sha256": "3c669ddc07fc0addcbaff3643b769f716fd86fafa956cc74ae9a521f95b9fec1",
+  "criteria": [
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "covered",
+      "quote": "Cuff fastening: press studs",
+      "request_id": "q-1abe4cbe0c0506c9",
+      "start": 50,
+      "value": "press studs"
+    },
+    {
+      "end": 103,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "There are no underarm vents.",
+      "request_id": "q-1abe4cbe0c0506c9",
+      "start": 36,
+      "value": "none"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "The packed shell weighs 245 g including its pouch.",
+      "request_id": "q-bbe143b29a58cd21",
+      "start": 56,
+      "value": "245 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "The packed shell weighs 328 g including its pouch.",
+      "request_id": "q-bbe143b29a58cd21",
+      "start": 56,
+      "value": "328 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: hoodless",
+      "request_id": "q-bbe143b29a58cd21",
+      "start": 0,
+      "value": "hoodless"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-bbe143b29a58cd21",
+      "start": 0,
+      "value": "detachable"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: fixed",
+      "request_id": "q-bbe143b29a58cd21",
+      "start": 0,
+      "value": "fixed"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: none",
+      "request_id": "q-bbe143b29a58cd21",
+      "start": 0,
+      "value": "none"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: zippered",
+      "request_id": "q-bbe143b29a58cd21",
+      "start": 0,
+      "value": "zippered"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: mesh panels",
+      "request_id": "q-bbe143b29a58cd21",
+      "start": 0,
+      "value": "mesh panels"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: none",
+      "request_id": "q-e257761faae21c65",
+      "start": 62,
+      "value": "none"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "fully taped seams",
+      "request_id": "q-b65b7fc968804834",
+      "start": 36,
+      "value": "fully taped"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "underarm zippers",
+      "request_id": "q-b65b7fc968804834",
+      "start": 56,
+      "value": "zippered"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "hood that can’t be detached",
+      "request_id": "q-93a3e7fffbefbddc",
+      "start": 43,
+      "value": "fixed"
+    },
+    {
+      "end": 118,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "taping on critical seams only",
+      "request_id": "q-93a3e7fffbefbddc",
+      "start": 92,
+      "value": "critical seams only"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: hoodless",
+      "request_id": "q-2b5b22e586fbfc49",
+      "start": 50,
+      "value": "hoodless"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-2b5b22e586fbfc49",
+      "start": 50,
+      "value": "detachable"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: fixed",
+      "request_id": "q-2b5b22e586fbfc49",
+      "start": 50,
+      "value": "fixed"
+    },
+    {
+      "end": 56,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: mesh panels",
+      "request_id": "q-9b8aa007a41f8d3d",
+      "start": 34,
+      "value": "mesh panels"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-9b8aa007a41f8d3d",
+      "start": 0,
+      "value": "detachable"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "quote": "Which rain jacket weighs at least 300 grams when you weigh it together with its sack?",
+      "request_id": "q-5a5a8f238a7fbc24",
+      "start": 56,
+      "value": "300 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_value",
+      "quote": "Which shell lets me unzip vents under my arms on the climb?",
+      "request_id": "q-5a5a8f238a7fbc24",
+      "start": 56,
+      "value": "zippered"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "covered",
+      "quote": "Cuff fastening: hook-and-loop",
+      "request_id": "q-67eb1643be6db7e4",
+      "start": 66,
+      "value": "hook-and-loop"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "Seam taping: critical seams only",
+      "request_id": "q-29b7d41f6e595cc6",
+      "start": 66,
+      "value": "critical seams only"
+    },
+    {
+      "end": 118,
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "unresolved",
+      "quote": "Cuff fastening: hook-and-loop wrist tabs",
+      "request_id": "q-29b7d41f6e595cc6",
+      "start": 99,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: zippered",
+      "request_id": "q-e50f729626d99457",
+      "start": 0,
+      "value": "zippered"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "covered",
+      "quote": "Cuff fastening: hook-and-loop",
+      "request_id": "q-e50f729626d99457",
+      "start": 0,
+      "value": "hook-and-loop"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-e50f729626d99457",
+      "start": 0,
+      "value": "detachable"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "support rating",
+      "request_id": "q-b26a0ee2ee010b4e",
+      "start": 56,
+      "value": "unresolved"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "support_level",
+      "kind": "missing_value",
+      "quote": "support rating",
+      "request_id": "q-b26a0ee2ee010b4e",
+      "start": 56,
+      "value": "high"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "support_level",
+      "kind": "unresolved",
+      "quote": "support rating",
+      "request_id": "q-b26a0ee2ee010b4e",
+      "start": 56,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "unresolved",
+      "quote": "snap-fastening cuffs",
+      "request_id": "q-40fe7b84eea22e5d",
+      "start": 36,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "unresolved",
+      "quote": "underarm mesh vents",
+      "request_id": "q-40fe7b84eea22e5d",
+      "start": 43,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "The packed shell weighs 245 g including its pouch.",
+      "request_id": "q-a7ea55685cf3982f",
+      "start": 56,
+      "value": "245 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "The packed shell weighs 328 g including its pouch.",
+      "request_id": "q-a7ea55685cf3982f",
+      "start": 56,
+      "value": "328 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: mesh panels",
+      "request_id": "q-a7ea55685cf3982f",
+      "start": 36,
+      "value": "mesh panels"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: zippered",
+      "request_id": "q-a7ea55685cf3982f",
+      "start": 36,
+      "value": "zippered"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: none",
+      "request_id": "q-a7ea55685cf3982f",
+      "start": 36,
+      "value": "none"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: none",
+      "request_id": "q-94e510e2ce72b302",
+      "start": 43,
+      "value": "none"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_value",
+      "quote": "Underarm ventilation: none",
+      "request_id": "q-94e510e2ce72b302",
+      "start": 43,
+      "value": "none"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: hoodless",
+      "request_id": "q-94e510e2ce72b302",
+      "start": 0,
+      "value": "hoodless"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "missing_value",
+      "quote": "Hood attachment: hoodless",
+      "request_id": "q-94e510e2ce72b302",
+      "start": 0,
+      "value": "hoodless"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "Sealing tape runs along every seam.",
+      "request_id": "q-83f27203522ed468",
+      "start": 56,
+      "value": "fully taped"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "covered",
+      "quote": "Cuff fastening: hook-and-loop",
+      "request_id": "q-83f27203522ed468",
+      "start": 0,
+      "value": "hook-and-loop"
+    },
+    {
+      "end": 0,
+      "family": "rain_shells",
+      "key": "",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-83f27203522ed468",
+      "start": 0,
+      "value": "fully taped"
+    },
+    {
+      "end": 0,
+      "family": "rain_shells",
+      "key": "",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-83f27203522ed468",
+      "start": 0,
+      "value": "hook-and-loop"
+    },
+    {
+      "end": 0,
+      "family": "rain_shells",
+      "key": "",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-83f27203522ed468",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "rain_shells",
+      "key": "",
+      "kind": "derivable",
+      "quote": "",
+      "request_id": "q-83f27203522ed468",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "rain_shells",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-83f27203522ed468",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 56,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: permanently attached",
+      "request_id": "q-43736d403aac072a",
+      "start": 36,
+      "value": "fixed"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "fully taped seams",
+      "request_id": "q-43736d403aac072a",
+      "start": 66,
+      "value": "fully taped"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: hoodless",
+      "request_id": "q-58c8facc3fef7f9d",
+      "start": 50,
+      "value": "hoodless"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "missing_value",
+      "quote": "Hood attachment: hoodless",
+      "request_id": "q-58c8facc3fef7f9d",
+      "start": 50,
+      "value": "hoodless"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-58c8facc3fef7f9d",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-58c8facc3fef7f9d",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-58c8facc3fef7f9d",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: mesh panels",
+      "request_id": "q-8634f1cca205804a",
+      "start": 41,
+      "value": "mesh"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "unresolved",
+      "quote": "Underarm ventilation: mesh panels",
+      "request_id": "q-8634f1cca205804a",
+      "start": 41,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-8634f1cca205804a",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "quote": "Rain shell weighing 300 g or more with its stuff sack",
+      "request_id": "q-3ca2a7300ba22b82",
+      "start": 36,
+      "value": "300 g"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_attribute",
+      "quote": "Which shell lets me unzip vents under my arms on the climb?",
+      "request_id": "q-3ca2a7300ba22b82",
+      "start": 61,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "unresolved",
+      "quote": "Underarm ventilation: zippered",
+      "request_id": "q-3ca2a7300ba22b82",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "unresolved",
+      "quote": "Underarm ventilation: none",
+      "request_id": "q-3ca2a7300ba22b82",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "unresolved",
+      "quote": "Underarm ventilation: mesh panels",
+      "request_id": "q-3ca2a7300ba22b82",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "covered",
+      "quote": "Cuff fastening: hook-and-loop",
+      "request_id": "q-ae9f160631fb5e91",
+      "start": 66,
+      "value": "hook-and-loop"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "Seam taping: critical seams only",
+      "request_id": "q-6f9ed003ce4dfa94",
+      "start": 66,
+      "value": "critical seams only"
+    },
+    {
+      "end": 164,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "The packed shell weighs 328 g including its pouch.",
+      "request_id": "q-6f9ed003ce4dfa94",
+      "start": 142,
+      "value": "328 g"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: zippered",
+      "request_id": "q-8883aac21176325f",
+      "start": 36,
+      "value": "zippered"
+    },
+    {
+      "end": 118,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: hoodless",
+      "request_id": "q-8883aac21176325f",
+      "start": 0,
+      "value": "hoodless"
+    },
+    {
+      "end": 38,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-3a9120c2c92283e6",
+      "start": 20,
+      "value": "detachable"
+    },
+    {
+      "end": 0,
+      "family": "rain_shells",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-3a9120c2c92283e6",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "Combined mass of shell and pouch",
+      "request_id": "q-dbf63287c62805c9",
+      "start": 24,
+      "value": "245 g"
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "Combined mass of shell and pouch",
+      "request_id": "q-dbf63287c62805c9",
+      "start": 24,
+      "value": "328 g"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "Combined mass of shell and pouch: 245 g",
+      "request_id": "q-f20dd73c002c2c75",
+      "start": 43,
+      "value": "under 300 g"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: mesh panels",
+      "request_id": "q-f20dd73c002c2c75",
+      "start": 30,
+      "value": "mesh vents"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "quote": "under 300 g",
+      "request_id": "q-f20dd73c002c2c75",
+      "start": 0,
+      "value": "under 300 g"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_value",
+      "quote": "underarm mesh vents",
+      "request_id": "q-f20dd73c002c2c75",
+      "start": 0,
+      "value": "underarm mesh vents"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: none",
+      "request_id": "q-a1be3a351061b9fb",
+      "start": 43,
+      "value": "none"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "fully taped seams",
+      "request_id": "q-de1b7abecefe2de4",
+      "start": 54,
+      "value": "fully taped"
+    },
+    {
+      "end": 103,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "missing_value",
+      "quote": "hood that can’t be detached",
+      "request_id": "q-de1b7abecefe2de4",
+      "start": 85,
+      "value": "fixed"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "hood that can’t be detached",
+      "request_id": "q-d8258f6d1db58679",
+      "start": 36,
+      "value": "fixed"
+    },
+    {
+      "end": 103,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "weighs less than 300 grams once its pouch is included",
+      "request_id": "q-d8258f6d1db58679",
+      "start": 78,
+      "value": "<300g"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: hoodless",
+      "request_id": "q-e09f60e4c1e28a1d",
+      "start": 50,
+      "value": "hoodless"
+    },
+    {
+      "end": 103,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: none",
+      "request_id": "q-e09f60e4c1e28a1d",
+      "start": 78,
+      "value": "none"
+    },
+    {
+      "end": 138,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "Seam taping: fully taped",
+      "request_id": "q-e09f60e4c1e28a1d",
+      "start": 122,
+      "value": "fully taped"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "Combined mass of shell and pouch: 245 g",
+      "request_id": "q-e09f60e4c1e28a1d",
+      "start": 56,
+      "value": "245 g"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "underarm ventilation: mesh panels",
+      "request_id": "q-bd98e4d1a6a7dc70",
+      "start": 43,
+      "value": "mesh panels"
+    },
+    {
+      "end": 103,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-bd98e4d1a6a7dc70",
+      "start": 0,
+      "value": "detachable"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "unresolved",
+      "quote": "weighing 300 g or more with its stuff sack",
+      "request_id": "q-6175fa2e0293b8a3",
+      "start": 41,
+      "value": "300 g or more"
+    },
+    {
+      "end": 118,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Rain shell with a permanently attached hood",
+      "request_id": "q-6175fa2e0293b8a3",
+      "start": 83,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-f5f3f9fe32778560",
+      "start": 50,
+      "value": "detachable"
+    },
+    {
+      "end": 103,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: none",
+      "request_id": "q-f5f3f9fe32778560",
+      "start": 84,
+      "value": "none"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "Seam taping: fully taped",
+      "request_id": "q-f5f3f9fe32778560",
+      "start": 50,
+      "value": "fully taped"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "The packed shell weighs 245 g including its pouch.",
+      "request_id": "q-f5f3f9fe32778560",
+      "start": 66,
+      "value": "245 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "Which rain jacket weighs at least 300 grams when you weigh it together with its sack?",
+      "request_id": "q-5c8c6b631c43b32c",
+      "start": 0,
+      "value": "300 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "taping on critical seams only",
+      "request_id": "q-5c8c6b631c43b32c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "quote": "Which rain jacket weighs at least 300 grams when you weigh it together with its sack?",
+      "request_id": "q-5c8c6b631c43b32c",
+      "start": 0,
+      "value": "300 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "missing_attribute",
+      "quote": "Rain shell with taping on critical seams only",
+      "request_id": "q-5c8c6b631c43b32c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_attribute",
+      "quote": "Rain shell with taping on critical seams only",
+      "request_id": "q-5c8c6b631c43b32c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "support_level",
+      "kind": "missing_attribute",
+      "quote": "Rain shell with taping on critical seams only",
+      "request_id": "q-5c8c6b631c43b32c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "cup_padding",
+      "kind": "missing_attribute",
+      "quote": "Rain shell with taping on critical seams only",
+      "request_id": "q-5c8c6b631c43b32c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "underwire",
+      "kind": "missing_attribute",
+      "quote": "Rain shell with taping on critical seams only",
+      "request_id": "q-5c8c6b631c43b32c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "shoulder_strap_width",
+      "kind": "missing_attribute",
+      "quote": "Rain shell with taping on critical seams only",
+      "request_id": "q-5c8c6b631c43b32c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "derivable",
+      "quote": "taping on critical seams only",
+      "request_id": "q-5c8c6b631c43b32c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: zippered",
+      "request_id": "q-b94e423f89bb07a1",
+      "start": 43,
+      "value": "zippered"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "Seam taping: critical seams only",
+      "request_id": "q-b94e423f89bb07a1",
+      "start": 0,
+      "value": "critical seams only"
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-c6686288713ed9b0",
+      "start": 27,
+      "value": "detachable"
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: hoodless",
+      "request_id": "q-c6686288713ed9b0",
+      "start": 27,
+      "value": "hoodless"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-e71f2ffe3e163e3a",
+      "start": 66,
+      "value": "detachable"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: fixed",
+      "request_id": "q-e71f2ffe3e163e3a",
+      "start": 66,
+      "value": "fixed"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: hoodless",
+      "request_id": "q-e71f2ffe3e163e3a",
+      "start": 66,
+      "value": "hoodless"
+    },
+    {
+      "end": 41,
+      "family": "rain_shells",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "support rating",
+      "request_id": "q-e2ae0bbb99cbed8f",
+      "start": 30,
+      "value": "unresolved"
+    },
+    {
+      "end": 41,
+      "family": "rain_shells",
+      "key": "support_level",
+      "kind": "missing_value",
+      "quote": "more support",
+      "request_id": "q-e2ae0bbb99cbed8f",
+      "start": 30,
+      "value": "high"
+    },
+    {
+      "end": 41,
+      "family": "rain_shells",
+      "key": "support_level",
+      "kind": "unresolved",
+      "quote": "support rating",
+      "request_id": "q-e2ae0bbb99cbed8f",
+      "start": 30,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation openings",
+      "request_id": "q-a7af9be8ea3dc069",
+      "start": 36,
+      "value": "none"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "unresolved",
+      "quote": "Underarm ventilation openings",
+      "request_id": "q-a7af9be8ea3dc069",
+      "start": 36,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment",
+      "request_id": "q-a7af9be8ea3dc069",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "unresolved",
+      "quote": "Hood attachment",
+      "request_id": "q-a7af9be8ea3dc069",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "Sealing tape runs along every seam.",
+      "request_id": "q-b30e4e51ff6e6ec2",
+      "start": 54,
+      "value": "fully taped"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: fixed",
+      "request_id": "q-b30e4e51ff6e6ec2",
+      "start": 18,
+      "value": "fixed"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "The hood unzips from the collar.",
+      "request_id": "q-b30e4e51ff6e6ec2",
+      "start": 0,
+      "value": "detachable"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "missing_value",
+      "quote": "Does any rain jacket have a hood I can remove completely?",
+      "request_id": "q-b30e4e51ff6e6ec2",
+      "start": 0,
+      "value": "detachable"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "missing_value",
+      "quote": "Which shell has seam tape covering every single seam?",
+      "request_id": "q-b30e4e51ff6e6ec2",
+      "start": 0,
+      "value": "fully taped"
+    },
+    {
+      "end": 56,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: permanently attached",
+      "request_id": "q-494370f042d46dfa",
+      "start": 36,
+      "value": "fixed"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "quote": "Rain shell weighing 300 g or more with its stuff sack",
+      "request_id": "q-494370f042d46dfa",
+      "start": 66,
+      "value": "300 g"
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hoodless rain shell to wear with my rain hat",
+      "request_id": "q-b068e99c5be812c2",
+      "start": 0,
+      "value": "hoodless"
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "unresolved",
+      "quote": "Hoodless rain shell to wear with my rain hat",
+      "request_id": "q-b068e99c5be812c2",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "unresolved",
+      "quote": "Hoodless rain shell to wear with my rain hat",
+      "request_id": "q-b068e99c5be812c2",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "unresolved",
+      "quote": "Hoodless rain shell to wear with my rain hat",
+      "request_id": "q-b068e99c5be812c2",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: mesh panels",
+      "request_id": "q-2cb141e63a76921f",
+      "start": 56,
+      "value": "mesh panels"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-2cb141e63a76921f",
+      "start": 0,
+      "value": "detachable"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "Rain shell weighing 300 g or more with its stuff sack",
+      "request_id": "q-6e967e4a7a89a4bc",
+      "start": 36,
+      "value": "300 g or more"
+    },
+    {
+      "end": 103,
+      "family": "rain_shells",
+      "key": "cuff fastening",
+      "kind": "missing_value",
+      "quote": "Rain jacket with snap-fastening cuffs",
+      "request_id": "q-6e967e4a7a89a4bc",
+      "start": 66,
+      "value": "snap-fastening"
+    },
+    {
+      "end": 56,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-67956115d09bd6f5",
+      "start": 42,
+      "value": "detachable"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: zippered",
+      "request_id": "q-67956115d09bd6f5",
+      "start": 36,
+      "value": "zippered"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "Seam taping: critical seams only",
+      "request_id": "q-67956115d09bd6f5",
+      "start": 24,
+      "value": "critical seams only"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "covered",
+      "quote": "Combined mass of shell and pouch: 245 g",
+      "request_id": "q-67956115d09bd6f5",
+      "start": 51,
+      "value": "245 g"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "covered",
+      "quote": "Sealing tape is limited to the critical seams.",
+      "request_id": "q-084029872caa8ffa",
+      "start": 66,
+      "value": "critical seams only"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-084029872caa8ffa",
+      "start": 18,
+      "value": "detachable"
+    },
+    {
+      "end": 0,
+      "family": "rain_shells",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-084029872caa8ffa",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "covered",
+      "quote": "Underarm ventilation: zippered",
+      "request_id": "q-95d362e81c1498c6",
+      "start": 36,
+      "value": "zippered"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: hoodless",
+      "request_id": "q-95d362e81c1498c6",
+      "start": 0,
+      "value": "hoodless"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: detachable",
+      "request_id": "q-571833bb711ebf60",
+      "start": 50,
+      "value": "detachable"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: fixed",
+      "request_id": "q-571833bb711ebf60",
+      "start": 50,
+      "value": "fixed"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "covered",
+      "quote": "Hood attachment: hoodless",
+      "request_id": "q-571833bb711ebf60",
+      "start": 50,
+      "value": "hoodless"
+    },
+    {
+      "end": 66,
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "covered",
+      "quote": "Cuff fastening: press studs",
+      "request_id": "q-1a49351c6d6b2964",
+      "start": 49,
+      "value": "press studs"
+    },
+    {
+      "end": 83,
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "quote": "Rain shell weighing 300 g or more with its stuff sack",
+      "request_id": "q-1a49351c6d6b2964",
+      "start": 56,
+      "value": "300 g"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: unpadded",
+      "request_id": "q-d24cca04ea44719e",
+      "start": 42,
+      "value": "unpadded"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: medium",
+      "request_id": "q-d24cca04ea44719e",
+      "start": 0,
+      "value": "medium"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: medium",
+      "request_id": "q-941561c455366590",
+      "start": 36,
+      "value": "medium"
+    },
+    {
+      "end": 118,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "unresolved",
+      "quote": "Back strap layout: straight back",
+      "request_id": "q-941561c455366590",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "sports_bras",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-941561c455366590",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: light",
+      "request_id": "q-4e2144b3064b4200",
+      "start": 36,
+      "value": "light"
+    },
+    {
+      "end": 118,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "The bra is constructed without underwires.",
+      "request_id": "q-4e2144b3064b4200",
+      "start": 56,
+      "value": "wire-free"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "Width of one strap at shoulder: 18 mm",
+      "request_id": "q-84d327fbe0112309",
+      "start": 66,
+      "value": "18 mm"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "Width of one strap at shoulder: 30 mm",
+      "request_id": "q-84d327fbe0112309",
+      "start": 66,
+      "value": "30 mm"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "at least 2.5 cm across at the shoulder",
+      "request_id": "q-59fd3635f5a6aa5a",
+      "start": 43,
+      "value": "2.5 cm"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "take the pads out of the cups",
+      "request_id": "q-59fd3635f5a6aa5a",
+      "start": 38,
+      "value": "removable pads"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: sewn-in pads",
+      "request_id": "q-4857093a56cbf2c4",
+      "start": 30,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "covered",
+      "quote": "The shoulder straps run straight down the back in parallel.",
+      "request_id": "q-4857093a56cbf2c4",
+      "start": 56,
+      "value": "straight back"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-4857093a56cbf2c4",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-4857093a56cbf2c4",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-4857093a56cbf2c4",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Sports bra with cup pads removable for washing",
+      "request_id": "q-1ae2f4f3c3ce14e4",
+      "start": 0,
+      "value": "removable pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "quote": "Sports bra with cup pads removable for washing",
+      "request_id": "q-1ae2f4f3c3ce14e4",
+      "start": 0,
+      "value": "removable pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "missing_attribute",
+      "kind": "missing_attribute",
+      "quote": "Sports bra with cup pads removable for washing",
+      "request_id": "q-1ae2f4f3c3ce14e4",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "derivable",
+      "kind": "derivable",
+      "quote": "Sports bra with cup pads removable for washing",
+      "request_id": "q-1ae2f4f3c3ce14e4",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "Underwire construction: wire-free",
+      "request_id": "q-cdfdacc316bb3d4a",
+      "start": 43,
+      "value": "wire-free"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: unpadded",
+      "request_id": "q-cdfdacc316bb3d4a",
+      "start": 0,
+      "value": "unpadded"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: high",
+      "request_id": "q-7eee4e5df1d7ca55",
+      "start": 0,
+      "value": "high"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "covered",
+      "quote": "Two separate straps cross in an X at the back.",
+      "request_id": "q-7eee4e5df1d7ca55",
+      "start": 43,
+      "value": "cross-back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "covered",
+      "quote": "Back strap layout: racerback",
+      "request_id": "q-e5daa16124fc2131",
+      "start": 49,
+      "value": "racerback"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "Which bra has straps that each measure less than 2.5 cm where they sit on the shoulder?",
+      "request_id": "q-4c63f676ccc1489c",
+      "start": 56,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "Which bra has straps that each measure less than 2.5 cm where they sit on the shoulder?",
+      "request_id": "q-4c63f676ccc1489c",
+      "start": 56,
+      "value": ""
+    },
+    {
+      "end": 103,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "covered",
+      "quote": "the two straps run straight down the back, parallel to one another",
+      "request_id": "q-e3c293998a9486e6",
+      "start": 66,
+      "value": "straight back"
+    },
+    {
+      "end": 138,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "sports bra that has no padding in the cups",
+      "request_id": "q-e3c293998a9486e6",
+      "start": 107,
+      "value": "unpadded"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: medium",
+      "request_id": "q-57355928c16c58d2",
+      "start": 0,
+      "value": "medium"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: light",
+      "request_id": "q-57355928c16c58d2",
+      "start": 0,
+      "value": "light"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: high",
+      "request_id": "q-57355928c16c58d2",
+      "start": 0,
+      "value": "high"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: unpadded",
+      "request_id": "q-f7ea9e3dd350f5d3",
+      "start": 50,
+      "value": "unpadded"
+    },
+    {
+      "end": 118,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "request_id": "q-f7ea9e3dd350f5d3",
+      "start": 83,
+      "value": "30 mm"
+    },
+    {
+      "end": 36,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: medium",
+      "request_id": "q-d3dfd35748f05eee",
+      "start": 0,
+      "value": "medium"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-d3dfd35748f05eee",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "sports_bras",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-d3dfd35748f05eee",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: light",
+      "request_id": "q-499218883273ea49",
+      "start": 36,
+      "value": "light"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: sewn-in pads",
+      "request_id": "q-499218883273ea49",
+      "start": 0,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "The bra is constructed without underwires.",
+      "request_id": "q-499218883273ea49",
+      "start": 0,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "request_id": "q-499218883273ea49",
+      "start": 0,
+      "value": "30 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "each shoulder strap narrower than 25 mm",
+      "request_id": "q-eef686d8ee66852c",
+      "start": 36,
+      "value": "< 25 mm"
+    },
+    {
+      "end": 118,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "no padding in the cups",
+      "request_id": "q-eef686d8ee66852c",
+      "start": 83,
+      "value": "unpadded"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "each shoulder strap 25 mm wide or wider",
+      "request_id": "q-65366ebfdfbbe2ef",
+      "start": 36,
+      "value": "25 mm or wider"
+    },
+    {
+      "end": 103,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Light-support sports bra for stretching",
+      "request_id": "q-65366ebfdfbbe2ef",
+      "start": 66,
+      "value": "light"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: sewn-in pads",
+      "request_id": "q-63b6466e55ab6dcf",
+      "start": 29,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: removable pads",
+      "request_id": "q-a4bb35765f957d64",
+      "start": 50,
+      "value": "removable pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "Each shoulder strap measures 18 mm across at the shoulder.",
+      "request_id": "q-a4bb35765f957d64",
+      "start": 66,
+      "value": "18 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "request_id": "q-a4bb35765f957d64",
+      "start": 66,
+      "value": "30 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "missing_value",
+      "quote": "narrower than 25 mm",
+      "request_id": "q-a4bb35765f957d64",
+      "start": 0,
+      "value": "< 25 mm"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "Underwire construction: wire-free",
+      "request_id": "q-10e0f79652f6930d",
+      "start": 36,
+      "value": "wire-free"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "Each shoulder strap measures 30 mm across at the shoulder.",
+      "request_id": "q-10e0f79652f6930d",
+      "start": 56,
+      "value": "30 mm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: high",
+      "request_id": "q-f15f02f1c5394020",
+      "start": 36,
+      "value": "high"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "covered",
+      "quote": "Back strap layout: racerback",
+      "request_id": "q-a8d083b9ed079030",
+      "start": 66,
+      "value": "racerback"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "unresolved",
+      "quote": "each shoulder strap 25 mm wide or wider",
+      "request_id": "q-a8d083b9ed079030",
+      "start": 56,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "Underwire construction: wired",
+      "request_id": "q-33c6273a6707e3fb",
+      "start": 45,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "covered",
+      "quote": "Two separate straps cross in an X at the back.",
+      "request_id": "q-33c6273a6707e3fb",
+      "start": 0,
+      "value": "cross-back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "There is no wire under either cup.",
+      "request_id": "q-33c6273a6707e3fb",
+      "start": 0,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "covered",
+      "quote": "Back strap layout: straight back",
+      "request_id": "q-33c6273a6707e3fb",
+      "start": 0,
+      "value": "straight back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "The cups are supported by underwires.",
+      "request_id": "q-33c6273a6707e3fb",
+      "start": 56,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "covered",
+      "quote": "The straps converge into a racerback.",
+      "request_id": "q-33c6273a6707e3fb",
+      "start": 0,
+      "value": "racerback"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "covered",
+      "quote": "the shoulder straps run straight down the back in parallel",
+      "request_id": "q-8c46e91d0eebfdfc",
+      "start": 66,
+      "value": "straight back"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: medium",
+      "request_id": "q-a9b12a0bfabb83fd",
+      "start": 36,
+      "value": "medium"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: light",
+      "request_id": "q-a9b12a0bfabb83fd",
+      "start": 36,
+      "value": "light"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: high",
+      "request_id": "q-a9b12a0bfabb83fd",
+      "start": 36,
+      "value": "high"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: unpadded",
+      "request_id": "q-07db55f827e8c5ab",
+      "start": 50,
+      "value": "unpadded"
+    },
+    {
+      "end": 103,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "The cups are supported by underwires.",
+      "request_id": "q-07db55f827e8c5ab",
+      "start": 83,
+      "value": "wired"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: medium",
+      "request_id": "q-d326dd91ac3df873",
+      "start": 36,
+      "value": "medium"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "The manufacturer rates this bra for medium support.",
+      "request_id": "q-d326dd91ac3df873",
+      "start": 36,
+      "value": "medium"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: light",
+      "request_id": "q-aabefcfe694a3e7f",
+      "start": 36,
+      "value": "light"
+    },
+    {
+      "end": 118,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "The bra is constructed without underwires.",
+      "request_id": "q-aabefcfe694a3e7f",
+      "start": 82,
+      "value": "wire-free"
+    },
+    {
+      "end": 69,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "Sports bra with each shoulder strap narrower than 25 mm",
+      "request_id": "q-faafe4aeb2d1dce8",
+      "start": 43,
+      "value": "narrower than 25 mm"
+    },
+    {
+      "end": 118,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "missing_value",
+      "quote": "medium level of support",
+      "request_id": "q-faafe4aeb2d1dce8",
+      "start": 66,
+      "value": "medium"
+    },
+    {
+      "end": 0,
+      "family": "sports_bras",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-faafe4aeb2d1dce8",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "Do you carry a bra where each strap is at least 2.5 cm across at the shoulder? (Sports bras)",
+      "request_id": "q-ec573a3df6d25083",
+      "start": 61,
+      "value": "2.5 cm"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: sewn-in pads",
+      "request_id": "q-7ba68b0d8b0fa541",
+      "start": 30,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: medium",
+      "request_id": "q-7ba68b0d8b0fa541",
+      "start": 0,
+      "value": "medium"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: sewn-in pads",
+      "request_id": "q-c6d16120b30645c2",
+      "start": 30,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "The bra uses unpadded cups.",
+      "request_id": "q-c6d16120b30645c2",
+      "start": 30,
+      "value": "unpadded"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: removable pads",
+      "request_id": "q-c6d16120b30645c2",
+      "start": 30,
+      "value": "removable pads"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "Underwire construction: wire-free",
+      "request_id": "q-c6d16120b30645c2",
+      "start": 30,
+      "value": "wire-free"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "The cups are supported by underwires.",
+      "request_id": "q-c6d16120b30645c2",
+      "start": 30,
+      "value": "wired"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "Underwire construction: wired",
+      "request_id": "q-c6d16120b30645c2",
+      "start": 30,
+      "value": "wired"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "Underwire construction: wire-free",
+      "request_id": "q-7a4c66cb1e68c0fc",
+      "start": 29,
+      "value": "wire-free"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "Underwire construction: wired",
+      "request_id": "q-7a4c66cb1e68c0fc",
+      "start": 29,
+      "value": "wired"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: high",
+      "request_id": "q-6b5a655b4a749253",
+      "start": 36,
+      "value": "high"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "The cups are supported by underwires.",
+      "request_id": "q-6b5a655b4a749253",
+      "start": 36,
+      "value": "unpadded"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: fashion",
+      "request_id": "q-75b9e55f54a362aa",
+      "start": 30,
+      "value": "fashion"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: sports_bras",
+      "request_id": "q-75b9e55f54a362aa",
+      "start": 30,
+      "value": "sports_bras"
+    },
+    {
+      "end": 69,
+      "family": "sports_bras",
+      "key": "query_class",
+      "kind": "covered",
+      "quote": "query_class: sports_bras",
+      "request_id": "q-75b9e55f54a362aa",
+      "start": 30,
+      "value": "sports_bras"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "missing_value",
+      "quote": "Light-support sports bra for stretching",
+      "request_id": "q-75b9e55f54a362aa",
+      "start": 0,
+      "value": "light"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-75b9e55f54a362aa",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "sports_bras",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-75b9e55f54a362aa",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: sports_bras",
+      "request_id": "q-4a65968dff56701a",
+      "start": 36,
+      "value": "sports_bras"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: fashion",
+      "request_id": "q-4a65968dff56701a",
+      "start": 49,
+      "value": "fashion"
+    },
+    {
+      "end": 0,
+      "family": "sports_bras",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-4a65968dff56701a",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 90,
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "covered",
+      "quote": "the two straps run straight down the back, parallel to one another",
+      "request_id": "q-65b9a3e41c3df23b",
+      "start": 66,
+      "value": "straight back"
+    },
+    {
+      "end": 118,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "bra with light support that I can wear for my stretches",
+      "request_id": "q-65b9a3e41c3df23b",
+      "start": 99,
+      "value": "light"
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "back strap layout",
+      "kind": "unresolved",
+      "quote": "opens at the front",
+      "request_id": "q-0801152d42c7ad4b",
+      "start": 30,
+      "value": "front opening"
+    },
+    {
+      "end": 36,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: unpadded",
+      "request_id": "q-40d02e5eac18415a",
+      "start": 20,
+      "value": "unpadded"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: medium",
+      "request_id": "q-40d02e5eac18415a",
+      "start": 0,
+      "value": "medium"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: light",
+      "request_id": "q-ff13d82e6da35a86",
+      "start": 36,
+      "value": "light"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "The cups are supported by underwires.",
+      "request_id": "q-ff13d82e6da35a86",
+      "start": 43,
+      "value": "wired"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "Width of one strap at shoulder: 18 mm",
+      "request_id": "q-7da7da394c3a8704",
+      "start": 66,
+      "value": "18 mm"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "Width of one strap at shoulder: 30 mm",
+      "request_id": "q-7da7da394c3a8704",
+      "start": 66,
+      "value": "30 mm"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "covered",
+      "quote": "at least 2.5 cm across at the shoulder",
+      "request_id": "q-0a01023279d1966b",
+      "start": 54,
+      "value": "2.5 cm"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "missing_value",
+      "quote": "pads sewn into the cups",
+      "request_id": "q-0a01023279d1966b",
+      "start": 39,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 0,
+      "family": "sports_bras",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-0a01023279d1966b",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: sewn-in pads",
+      "request_id": "q-9235237bba687017",
+      "start": 30,
+      "value": "sewn-in pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: medium",
+      "request_id": "q-9235237bba687017",
+      "start": 30,
+      "value": "medium"
+    },
+    {
+      "end": 0,
+      "family": "sports_bras",
+      "key": "",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-9235237bba687017",
+      "start": 0,
+      "value": "light"
+    },
+    {
+      "end": 0,
+      "family": "sports_bras",
+      "key": "",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-9235237bba687017",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "sports_bras",
+      "key": "",
+      "kind": "derivable",
+      "quote": "",
+      "request_id": "q-9235237bba687017",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: removable pads",
+      "request_id": "q-92a8200349738a92",
+      "start": 36,
+      "value": "removable pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "missing_value",
+      "quote": "Cup padding: removable pads",
+      "request_id": "q-92a8200349738a92",
+      "start": 36,
+      "value": "removable pads"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "covered",
+      "quote": "Manufacturer support level: high",
+      "request_id": "q-ac95f1a32fa3a192",
+      "start": 0,
+      "value": "high"
+    },
+    {
+      "end": 83,
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "missing_value",
+      "quote": "each shoulder strap 25 mm wide or wider",
+      "request_id": "q-ac95f1a32fa3a192",
+      "start": 43,
+      "value": "25 mm"
+    },
+    {
+      "end": 0,
+      "family": "sports_bras",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-ac95f1a32fa3a192",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: fashion",
+      "request_id": "q-23a2da2206197217",
+      "start": 0,
+      "value": "fashion"
+    },
+    {
+      "end": 56,
+      "family": "sports_bras",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: sports_bras",
+      "request_id": "q-23a2da2206197217",
+      "start": 0,
+      "value": "sports_bras"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "back strap layout",
+      "kind": "unresolved",
+      "quote": "Back strap layout: racerback",
+      "request_id": "q-23a2da2206197217",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "covered",
+      "quote": "Underwire construction: wire-free",
+      "request_id": "q-2a1461fa168934fa",
+      "start": 36,
+      "value": "wire-free"
+    },
+    {
+      "end": 66,
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "covered",
+      "quote": "Cup padding: sewn-in pads",
+      "request_id": "q-2a1461fa168934fa",
+      "start": 0,
+      "value": "sewn-in pads"
+    }
+  ],
+  "domain": "fashion",
+  "errors": [
+    {
+      "family": "rain_shells",
+      "reason": "ValueError",
+      "request_id": "q-be2b19b739783d5f",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    },
+    {
+      "family": "sports_bras",
+      "reason": "ValueError",
+      "request_id": "q-b1d33009693807e0",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    },
+    {
+      "family": "sports_bras",
+      "reason": "ValueError",
+      "request_id": "q-ff8874db1cf3aced",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    }
+  ],
+  "opportunities": [
+    {
+      "family": "rain_shells",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "none"
+    },
+    {
+      "family": "rain_shells",
+      "key": "missing_attribute",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "derivable",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "value": "< 300 g"
+    },
+    {
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "combined_mass",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_value",
+      "value": "none"
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "missing_value",
+      "value": "fully taped"
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_value",
+      "value": "zippered"
+    },
+    {
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "missing_value",
+      "value": "detachable"
+    },
+    {
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "missing_value",
+      "value": "hoodless"
+    },
+    {
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "missing_value",
+      "value": "fixed"
+    },
+    {
+      "family": "rain_shells",
+      "key": "hood_attachment",
+      "kind": "missing_value",
+      "value": "permanently attached"
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_value",
+      "value": "mesh vents"
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "value": "300 g"
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "missing_value",
+      "value": "hook-and-loop"
+    },
+    {
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "missing_value",
+      "value": "critical seams only"
+    },
+    {
+      "family": "rain_shells",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "zippered"
+    },
+    {
+      "family": "rain_shells",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "hook-and-loop"
+    },
+    {
+      "family": "rain_shells",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "detachable"
+    },
+    {
+      "family": "rain_shells",
+      "key": "support_level",
+      "kind": "missing_value",
+      "value": "high"
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_value",
+      "value": "mesh panels"
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "value": "245 g"
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_value",
+      "value": "mesh"
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "value": "328 g"
+    },
+    {
+      "family": "rain_shells",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "pack"
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "value": "under 300 g"
+    },
+    {
+      "family": "rain_shells",
+      "key": "underarm_vents",
+      "kind": "missing_value",
+      "value": "underarm mesh vents"
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "value": "<300g"
+    },
+    {
+      "family": "rain_shells",
+      "key": "packed_mass_with_pouch",
+      "kind": "missing_value",
+      "value": "300 g or more"
+    },
+    {
+      "family": "rain_shells",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "fully taped"
+    },
+    {
+      "family": "rain_shells",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "245 g"
+    },
+    {
+      "family": "rain_shells",
+      "key": "support_level",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "cup_padding",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "underwire",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "shoulder_strap_width",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "seam_taping",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "rain_shells",
+      "key": "cuff_fastening",
+      "kind": "missing_value",
+      "value": "snap-fastening"
+    },
+    {
+      "family": "rain_shells",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "critical seams only"
+    },
+    {
+      "family": "sports_bras",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "unpadded"
+    },
+    {
+      "family": "sports_bras",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "medium"
+    },
+    {
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "missing_value",
+      "value": "medium"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "missing_value",
+      "value": "light"
+    },
+    {
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "missing_value",
+      "value": "2.5 cm"
+    },
+    {
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "sports_bras",
+      "key": "strap_width_less_than_2.5cm",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "sports_bras",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "2.5 cm"
+    },
+    {
+      "family": "sports_bras",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "removable pads"
+    },
+    {
+      "family": "sports_bras",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "sewn-in pads"
+    },
+    {
+      "family": "sports_bras",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "straight back"
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "missing_value",
+      "value": "removable pads"
+    },
+    {
+      "family": "sports_bras",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "wire-free"
+    },
+    {
+      "family": "sports_bras",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "high"
+    },
+    {
+      "family": "sports_bras",
+      "key": "missing_attribute",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "sports_bras",
+      "key": "derivable",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "missing_value",
+      "value": "racerback"
+    },
+    {
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "missing_value",
+      "value": "< 2.5 cm"
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "missing_value",
+      "value": "unpadded"
+    },
+    {
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "missing_value",
+      "value": "high"
+    },
+    {
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "missing_value",
+      "value": "moderate"
+    },
+    {
+      "family": "sports_bras",
+      "key": "racerback",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "missing_value",
+      "value": "sewn-in pads"
+    },
+    {
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "missing_value",
+      "value": "30 mm"
+    },
+    {
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "missing_value",
+      "value": "< 25 mm"
+    },
+    {
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "missing_value",
+      "value": "25 mm or wider"
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "missing_value",
+      "value": "stitched in"
+    },
+    {
+      "family": "sports_bras",
+      "key": "support_level",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "missing_value",
+      "value": "wired"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "missing_value",
+      "value": "straight back"
+    },
+    {
+      "family": "sports_bras",
+      "key": "underwire",
+      "kind": "missing_value",
+      "value": "wire-free"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back_strap_layout",
+      "kind": "missing_value",
+      "value": "cross-back"
+    },
+    {
+      "family": "sports_bras",
+      "key": "cup_padding",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "sports_bras",
+      "key": "shoulder_strap_width",
+      "kind": "missing_value",
+      "value": "25 mm"
+    },
+    {
+      "family": "sports_bras",
+      "key": "back strap layout",
+      "kind": "missing_value",
+      "value": "racerback"
+    }
+  ],
+  "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+  "split": "dev"
+}

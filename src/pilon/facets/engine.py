@@ -10,8 +10,11 @@ STAGES = ("discovery", "forecast", "induction", "usage")
 ROLES = {"demand", "catalog", "external"}
 
 
-def _key(value):
+def _key(value, *, preserve_numeric_punctuation=False):
     text = unicodedata.normalize("NFKC", value).casefold()
+    if preserve_numeric_punctuation and re.search(r"\d", text):
+        # A decimal point, sign, range or fraction separator can change the quantity.
+        return " ".join(text.split())
     return " ".join(re.findall(r"[^\W_]+", text, re.UNICODE))
 
 
@@ -140,7 +143,7 @@ def explore(model, records, *, through="usage", horizon_days=30, extract_specs=l
                     or not 0 <= spec.start < spec.end <= len(row["text"])):
                 raise ValueError(f"Invalid evidence span in {row['id']}")
             label = _key(_string(spec.label, "label"))
-            value = _key(_string(spec.value, "value"))
+            value = _key(_string(spec.value, "value"), preserve_numeric_punctuation=True)
             if not value or not label:
                 raise ValueError(f"Empty normalized specification in {row['id']}")
             if label in known or any(label in synonyms.get(facet, ()) for facet in known):

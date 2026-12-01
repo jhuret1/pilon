@@ -1,0 +1,26 @@
+{
+  "phase": "exploratory-development-replay",
+  "cases": 300,
+  "counts": {
+    "criteria": 397,
+    "unique_verbatim_quotes": 394,
+    "criteria_accepted_after_localization": 350,
+    "original_exact_offsets": 4
+  },
+  "scores_after_localization": {
+    "opportunities": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 16,
+      "predicted": 5,
+      "support": 21
+    },
+    "assignments": {
+      "tp": 17,
+      "fp": 0,
+      "fn": 247,
+      "predicted": 17,
+      "support": 264
+    }
+  }
+}

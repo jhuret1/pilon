@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "protocol_sha256": "ee7a3de2421968edee8f6129da72cb99d5b3cb14795b450256b8fdcbf95d1283",
+  "domains": {
+    "diy": {
+      "dev": {
+        "hashes": {
+          "model.json": "1df8d3fb55045864dc835cd4290be0277746964cbd5c849f4383a83406ea3aa2",
+          "requests.jsonl": "31f33de33c6a879d137de3a5ee04e2a97875f403a53359842b96cecb7fa99a7e",
+          "products.jsonl": "bb9d7961dd839b7365c6c1c9b2bd69fdb6521b864833482d94b5c8836ffb7ef6",
+          "catalog-facts.jsonl": "7aefd7ab5698dfcd59a582d20927d74c468ca0c394cf1e2b574e79f776bd0b14",
+          "expected.json": "f4e9d37d175a67e0e66807b50972ea2a2bd24ee50b6955fb37d0179d79b772f1"
+        },
+        "counts": {
+          "requests": 100,
+          "products": 40,
+          "product_records": 56,
+          "criteria": 162,
+          "opportunities": 6,
+          "families": 2
+        }
+      },
+      "test": {
+        "hashes": {
+          "model.json": "67cf42edd7b41ee2333f065e3ddbfe6820c2f4a0acf90bd05fa32346c06b71cc",
+          "requests.jsonl": "8bcfa3e6e7f49aec9845c15889d15f48f715cd29da0b16b1477fb4491eebb027",
+          "products.jsonl": "705619a028d0b6b3196a0c2d11e8d63006c9a93e910d290f82c558ecd26135b4",
+          "catalog-facts.jsonl": "aa464336d1572aa2d4fd97758ec7041832b694d85ea9807369a19b4258632696",
+          "expected.json": "229254ae6ff38d30b1ed83ec857fe13bef36178851e1665d5c1e5557a7177173"
+        },
+        "counts": {
+          "requests": 200,
+          "products": 60,
+          "product_records": 84,
+          "criteria": 323,
+          "opportunities": 11,
+          "families": 3
+        }
+      }
+    },
+    "fashion": {
+      "dev": {
+        "hashes": {
+          "model.json": "daf3659edbbcaddf7474afa39700fcbc31cc63b1d95ef512924d4a70ac4cbc0e",
+          "requests.jsonl": "1a6a243a4782281f0c82ef48ed7ed66b540d9e418fce3693cad52b73cf103e63",
+          "products.jsonl": "2fe16744d0bc65444029b6c899aa6d152f54d3d940a31fd3ad6dad6d76fbac44",
+          "catalog-facts.jsonl": "893ff2b43d8fdc0c8620616add3e77889c99825f4000c1b26f64c79509021689",
+          "expected.json": "d04b432907ad81a1ade11878ff0986ed31e440264a65c982d3827446e422b8c3"
+        },
+        "counts": {
+          "requests": 100,
+          "products": 40,
+          "product_records": 56,
+          "criteria": 162,
+          "opportunities": 8,
+          "families": 2
+        }
+      },
+      "test": {
+        "hashes": {
+          "model.json": "781233cce1b1edb6d153492f31977d9d748fc375f1a8ff708d8b1e3a6e9c505c",
+          "requests.jsonl": "ce3472d54829f9931b140bb26d781239d752d9dd9b82fafbb73d5cac76c48a91",
+          "products.jsonl": "3aa972d0ec63f9792831b09cfca71875f6c3484e6c2fd417b188e74603910a0b",
+          "catalog-facts.jsonl": "e328b051ceadd08c757eb9306bdd47ce0f45a0276e465c59d4f7699528506c20",
+          "expected.json": "b571a71765825efb09f5097b5eaf4a7b0e2d5e48e9448bf3fe2af042cc339e54"
+        },
+        "counts": {
+          "requests": 200,
+          "products": 60,
+          "product_records": 84,
+          "criteria": 323,
+          "opportunities": 10,
+          "families": 3
+        }
+      }
+    },
+    "maison": {
+      "dev": {
+        "hashes": {
+          "model.json": "aecef5af61382e036ec0d1d669ae55312750e4fc6a3d2b114960e5a5e633d9be",
+          "requests.jsonl": "b9171f2b20df0547edb5dcba633d437f64ef8623194b46bf0a9e915f6139e314",
+          "products.jsonl": "4f1365fbe10c11c90f4392f34d2753c28a569463e5d47d5be6f8720e3366ec49",
+          "catalog-facts.jsonl": "39c395f0151cde633ff19b4a9d27f913d78f5f632decccce67df6c1166fcb6e1",
+          "expected.json": "d9802e16f6e08d942378400f282c416a835e9006a070920fdb8d2c800a965ee1"
+        },
+        "counts": {
+          "requests": 100,
+          "products": 40,
+          "product_records": 56,
+          "criteria": 162,
+          "opportunities": 7,
+          "families": 2
+        }
+      },
+      "test": {
+        "hashes": {
+          "model.json": "7a86aaf2fd685259354e7119dd93ef130aebaddafb8126ae6370b4c163b5774e",
+          "requests.jsonl": "7cbaf6f9f9f39768cd17828dcbd566763da64c9a73d3d2a1a8fff68792619626",
+          "products.jsonl": "d8fa4a568b2f985541c59d89d8cb1f63b3c15bf7301518ab1c008e9d9c373627",
+          "catalog-facts.jsonl": "ac63b0339b4c05890145cfcd38aeb506e9aa13c57b47ecd41649c9b1d41b5f48",
+          "expected.json": "8eb3cad553ae9ad040ec6b7ed7fd28e6cd20544b4553950f8a36dd12a1391be4"
+        },
+        "counts": {
+          "requests": 200,
+          "products": 60,
+          "product_records": 84,
+          "criteria": 323,
+          "opportunities": 12,
+          "families": 3
+        }
+      }
+    }
+  }
+}

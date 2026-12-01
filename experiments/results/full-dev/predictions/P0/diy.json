@@ -1,0 +1,1807 @@
+{
+  "assignments": [],
+  "case_ids": [
+    "q-f1284ae8a415859c",
+    "q-c395c4011a82698b",
+    "q-2ca96eb006d56f23",
+    "q-e8312ed1f9fca1ac",
+    "q-01fde03233063105",
+    "q-92a1c81a9f9b3b12",
+    "q-2589be8af359dfc7",
+    "q-426b9daedd4fc4a0",
+    "q-3601500bb111e1e0",
+    "q-88f996fcea2a17d0",
+    "q-2f6e0636739f03d3",
+    "q-2c7670ac593bb6fa",
+    "q-0a120d35644d2479",
+    "q-f5ec66223c55b991",
+    "q-7edde4df49f23fe1",
+    "q-b68c850a7d886e5e",
+    "q-5897327d673b3122",
+    "q-b41fcf58a3cf5e2e",
+    "q-2ef9e6bbd464dfd8",
+    "q-7828a52f75c8c75b",
+    "q-c62322ec6163fc36",
+    "q-6640a4799f91ffca",
+    "q-32556159d57b4779",
+    "q-357e2461c83ddcff",
+    "q-bf5a464cfd009ce4",
+    "q-c69bd6f087fe5ce2",
+    "q-692b1bd0db8edd50",
+    "q-5e8b94af1eac32ee",
+    "q-bb067f9848e21e34",
+    "q-b4d41a9211f12c82",
+    "q-d90d7c8212ab1ec7",
+    "q-f132434fb95a3cf8",
+    "q-140be1a00f585428",
+    "q-dcd097f71256273e",
+    "q-76d5af7806641aaf",
+    "q-24de83ccc0539d76",
+    "q-fd92d1d8a0734eca",
+    "q-b585aba54df7f389",
+    "q-d70402d2924c5612",
+    "q-a2697f9b3fecdcde",
+    "q-2f7bccca78a89757",
+    "q-81906803141fdba3",
+    "q-fef7afc40610b026",
+    "q-6d36403dd3fd88a3",
+    "q-94de0d9a2c56b6e7",
+    "q-7f691de84f3cd8c5",
+    "q-193dbdd7c7adc1ab",
+    "q-9812061486db4137",
+    "q-60d4750c585c993f",
+    "q-4adc5d3f59c417a7",
+    "q-2326db2ed184fcc1",
+    "q-762fa84511a7538a",
+    "q-fece666fe08ba9ab",
+    "q-f9eddeb9d0440778",
+    "q-9fe02cb439d079e0",
+    "q-2cdb3513722d3400",
+    "q-62a39fd67cf8bdbd",
+    "q-dcfbb785ee7afb58",
+    "q-2f03ffdd62f764c1",
+    "q-dfad3074d80f65e5",
+    "q-e0a0cc1dd27a2b87",
+    "q-dd5628d5a7213fe7",
+    "q-39aa551ea92c39f3",
+    "q-11597445b18d7f7c",
+    "q-558410ad12712862",
+    "q-9d93b181f06b2789",
+    "q-cf4bc77f29cb7e2f",
+    "q-407593ce135b7433",
+    "q-81212ff5abdd9d3f",
+    "q-43ad62859f2bc0be",
+    "q-f1b433cca3518bf5",
+    "q-52ffab942e56659c",
+    "q-901542d1e5e80a0b",
+    "q-4671a1be5d0be02f",
+    "q-64b20c0f49c1b5c9",
+    "q-2b6451e2ea2fe989",
+    "q-1d4a98c11e4e5895",
+    "q-fdbcec274159a1a3",
+    "q-347d5ced45af6497",
+    "q-2fb5fad96bd1e7f3",
+    "q-9925f14ca64c8f33",
+    "q-3b31cbd865bd60c9",
+    "q-f39cdea25481a02a",
+    "q-f9c68e0e9b27bb1e",
+    "q-221fc39bed4f901d",
+    "q-d1bee17fa48e0678",
+    "q-ecdddcd18c3f18b6",
+    "q-fdf3f59ec715cb24",
+    "q-bf777a410b1eaa95",
+    "q-b7161f78916935b1",
+    "q-4ae11acf535dc325",
+    "q-2ef349e8b5e5d44d",
+    "q-b94cf0461f92d0a3",
+    "q-027f2fcfceb2d87a",
+    "q-639feb10b14f7fcb",
+    "q-d3eb6220229365cf",
+    "q-8ea993b4b0cad7de",
+    "q-adeaa2ff5097df2b",
+    "q-79fce22d9d8565e6",
+    "q-ceba81f3759574a1"
+  ],
+  "case_set_sha256": "3c669ddc07fc0addcbaff3643b769f716fd86fafa956cc74ae9a521f95b9fec1",
+  "criteria": [
+    {
+      "end": 86,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Do you sell roller sleeves meant to be discarded after the job? | Paint roller sleeves",
+      "request_id": "q-c395c4011a82698b",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 132,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Which paint sleeve has a nap measuring 18 millimetres?; Which roller cover can I clean and use on another job?",
+      "request_id": "q-e8312ed1f9fca1ac",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 138,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which roller cover is 100 millimetres across?; Do you have a short-nap roller sleeve with four millimetres of pile? (Paint roller sleeves)",
+      "request_id": "q-92a1c81a9f9b3b12",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 56,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves — Can I buy just one roller sleeve?",
+      "request_id": "q-426b9daedd4fc4a0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 118,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves — Do you have a short-nap roller sleeve with four millimetres of pile?; 230 mm wide roller sleeve",
+      "request_id": "q-88f996fcea2a17d0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 84,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: 230 mm wide roller sleeve; Microfibre cover for a paint roller",
+      "request_id": "q-2c7670ac593bb6fa",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 52,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Woven polyester roller sleeve (Paint roller sleeves)",
+      "request_id": "q-f5ec66223c55b991",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 107,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which roller cover can I clean and use on another job?; Roller cover with 18 mm pile | Paint roller sleeves",
+      "request_id": "q-b68c850a7d886e5e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 138,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which sleeve will fit my paint roller frame that measures 180 millimetres?; Short-pile roller cover with a 4 mm nap (Paint roller sleeves)",
+      "request_id": "q-b41fcf58a3cf5e2e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 79,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Do any of your packs contain more than one roller sleeve?",
+      "request_id": "q-7828a52f75c8c75b",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 94,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Do you carry a roller cover made of foam?; Roller cover with 18 mm pile (Paint roller sleeves)",
+      "request_id": "q-6640a4799f91ffca",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 112,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Paint roller sleeve with 12 mm nap; Which roller cover can I clean and use on another job?",
+      "request_id": "q-357e2461c83ddcff",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 80,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "The door won't open far enough. Which hinge should I get? (Paint roller sleeves)",
+      "request_id": "q-c69bd6f087fe5ce2",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 123,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Do you sell roller sleeves meant to be discarded after the job?; Microfibre cover for a paint roller | Paint roller sleeves",
+      "request_id": "q-5e8b94af1eac32ee",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 78,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Roller cover with 18 mm pile; 230 mm wide roller sleeve (Paint roller sleeves)",
+      "request_id": "q-b4d41a9211f12c82",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 68,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which roller cover is 100 millimetres across? (Paint roller sleeves)",
+      "request_id": "q-f132434fb95a3cf8",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 82,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Can I buy just one roller sleeve?; Foam paint roller sleeve (Paint roller sleeves)",
+      "request_id": "q-dcd097f71256273e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 127,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves — Do you have a short-nap roller sleeve with four millimetres of pile?; Roller cover to fit a 180 mm frame",
+      "request_id": "q-24de83ccc0539d76",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 100,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Can you point me to a paint roller cover that measures 230 millimetres across?",
+      "request_id": "q-b585aba54df7f389",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 166,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Which of your paint roller covers has a woven polyester surface?; Can you point me to a paint roller cover that measures 230 millimetres across?",
+      "request_id": "q-a2697f9b3fecdcde",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 124,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which roller cover can I clean and use on another job?; Which roller cover is 100 millimetres across? | Paint roller sleeves",
+      "request_id": "q-81906803141fdba3",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 57,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Roller cover to fit a 180 mm frame | Paint roller sleeves",
+      "request_id": "q-6d36403dd3fd88a3",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 110,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Multipack of paint roller covers; Which roller cover can I clean and use on another job?",
+      "request_id": "q-7f691de84f3cd8c5",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 117,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Foam paint roller sleeve; Do you have a short-nap roller sleeve with four millimetres of pile? (Paint roller sleeves)",
+      "request_id": "q-9812061486db4137",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 56,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Paint roller sleeve with 12 mm nap",
+      "request_id": "q-4adc5d3f59c417a7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 69,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "I've still got the frame. Which cover fits it? | Paint roller sleeves",
+      "request_id": "q-762fa84511a7538a",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 142,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Do you sell roller sleeves meant to be discarded after the job?; Which paint sleeve has a nap measuring 18 millimetres? | Paint roller sleeves",
+      "request_id": "q-f9eddeb9d0440778",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 77,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves — Which paint sleeve has a nap measuring 18 millimetres?",
+      "request_id": "q-2cdb3513722d3400",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 124,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which roller cover is 100 millimetres across?; Which paint sleeve has a nap measuring 18 millimetres? | Paint roller sleeves",
+      "request_id": "q-dcfbb785ee7afb58",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 84,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Paint roller cover sold individually; Foam paint roller sleeve",
+      "request_id": "q-dfad3074d80f65e5",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 91,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves — Do you have a short-nap roller sleeve with four millimetres of pile?",
+      "request_id": "q-dd5628d5a7213fe7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 131,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Can you point me to a paint roller cover that measures 230 millimetres across?; Woven polyester roller sleeve",
+      "request_id": "q-11597445b18d7f7c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 128,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which of your paint roller covers has a woven polyester surface?; Short-pile roller cover with a 4 mm nap | Paint roller sleeves",
+      "request_id": "q-9d93b181f06b2789",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 55,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves — Washable roller sleeve for reuse",
+      "request_id": "q-407593ce135b7433",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 122,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Roller cover to fit a 180 mm frame; Do you sell roller sleeves meant to be discarded after the job? (Paint roller sleeves)",
+      "request_id": "q-43ad62859f2bc0be",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 125,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves — Multipack of paint roller covers; Do you have a short-nap roller sleeve with four millimetres of pile?",
+      "request_id": "q-52ffab942e56659c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 46,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Foam paint roller sleeve",
+      "request_id": "q-4671a1be5d0be02f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 127,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves — Is there a roller cover with a pile depth of 12 millimetres?; Single-use roller covers for one paint job",
+      "request_id": "q-2b6451e2ea2fe989",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Is there one with a better hook on the end?",
+      "request_id": "q-fdbcec274159a1a3",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 65,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves — Single-use roller covers for one paint job",
+      "request_id": "q-2fb5fad96bd1e7f3",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 143,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves — Which paint sleeve has a nap measuring 18 millimetres?; Which of your paint roller covers has a woven polyester surface?",
+      "request_id": "q-3b31cbd865bd60c9",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 104,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Which roller cover is 100 millimetres across?; Microfibre cover for a paint roller",
+      "request_id": "q-f9c68e0e9b27bb1e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 55,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Can I buy just one roller sleeve?",
+      "request_id": "q-d1bee17fa48e0678",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 138,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Do you have a short-nap roller sleeve with four millimetres of pile?; Which roller cover is 100 millimetres across? (Paint roller sleeves)",
+      "request_id": "q-fdf3f59ec715cb24",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 90,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: 230 mm wide roller sleeve; Do you carry a roller cover made of foam?",
+      "request_id": "q-b7161f78916935b1",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 51,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Woven polyester roller sleeve",
+      "request_id": "q-2ef349e8b5e5d44d",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 117,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Which roller cover can I clean and use on another job?; Short-pile roller cover with a 4 mm nap",
+      "request_id": "q-027f2fcfceb2d87a",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 100,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Roller cover to fit a 180 mm frame; Single-use roller covers for one paint job",
+      "request_id": "q-d3eb6220229365cf",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 80,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves — Do any of your packs contain more than one roller sleeve?",
+      "request_id": "q-adeaa2ff5097df2b",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 90,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Paint roller sleeves: Do you carry a roller cover made of foam?; 230 mm wide roller sleeve",
+      "request_id": "q-ceba81f3759574a1",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 107,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which pocket tape lets me read inches and centimetres on the same blade? | Retractable pocket tape measures",
+      "request_id": "q-f1284ae8a415859c",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 146,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Do you have a tape measure where the back of the blade is completely blank?; 3 m retractable pocket tape measure",
+      "request_id": "q-2ca96eb006d56f23",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 122,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Pocket tape with automatic blade lock on extension; 3 m retractable pocket tape measure (Retractable pocket tape measures)",
+      "request_id": "q-01fde03233063105",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 99,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures — Does the hook at the tip of this tape measure grip magnetically?",
+      "request_id": "q-2589be8af359dfc7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 111,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures — Retractable pocket tape with inch markings only; 5 m retractable pocket tape",
+      "request_id": "q-3601500bb111e1e0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 153,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which pocket tape comes with a three-metre blade?; Which tape holds the blade in place automatically as I draw it out? (Retractable pocket tape measures)",
+      "request_id": "q-2f6e0636739f03d3",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 82,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which pocket tape has a blade five metres long? | Retractable pocket tape measures",
+      "request_id": "q-0a120d35644d2479",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 130,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures — Which tape lets me take a reading from the back of the blade?; 8 metre retractable tape measure",
+      "request_id": "q-7edde4df49f23fe1",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 163,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which pocket tape has an end hook without a magnet?; Do you have a tape measure where the back of the blade is completely blank? (Retractable pocket tape measures)",
+      "request_id": "q-5897327d673b3122",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 92,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Which tape lets me move a slider to lock the blade myself?",
+      "request_id": "q-2ef9e6bbd464dfd8",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 115,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Do you have a pocket tape with an 8 m blade?; Tape measure with manual slide lock",
+      "request_id": "q-c62322ec6163fc36",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 176,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which tape shows centimetres and millimetres and leaves off the inch scale?; Does the hook at the tip of this tape measure grip magnetically? | Retractable pocket tape measures",
+      "request_id": "q-32556159d57b4779",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 77,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Can I use the same sleeve I had last time? | Retractable pocket tape measures",
+      "request_id": "q-bf5a464cfd009ce4",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 129,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures — Pocket tape with an unmarked blade reverse; Pocket tape with automatic blade lock on extension",
+      "request_id": "q-692b1bd0db8edd50",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 155,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which tape holds the blade in place automatically as I draw it out?; Which pocket tape has an end hook without a magnet? (Retractable pocket tape measures)",
+      "request_id": "q-bb067f9848e21e34",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 99,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Does the hook at the tip of this tape measure grip magnetically? (Retractable pocket tape measures)",
+      "request_id": "q-d90d7c8212ab1ec7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 166,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Do you sell a tape measure graduated solely in inches?; Do you have a tape measure where the back of the blade is completely blank? | Retractable pocket tape measures",
+      "request_id": "q-140be1a00f585428",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 106,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: 3 m retractable pocket tape measure; Tape measure with manual slide lock",
+      "request_id": "q-76d5af7806641aaf",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 62,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures — 5 m retractable pocket tape",
+      "request_id": "q-fd92d1d8a0734eca",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 124,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Pocket tape with measurement markings on the reverse; Tape measure with manual slide lock (Retractable pocket tape measures)",
+      "request_id": "q-d70402d2924c5612",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 116,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Retractable tape with nonmagnetic hook; Pocket tape with an unmarked blade reverse",
+      "request_id": "q-2f7bccca78a89757",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 93,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which tape lets me move a slider to lock the blade myself? | Retractable pocket tape measures",
+      "request_id": "q-fef7afc40610b026",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 148,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Do you have a pocket tape with an 8 m blade?; Which tape holds the blade in place automatically as I draw it out? | Retractable pocket tape measures",
+      "request_id": "q-94de0d9a2c56b6e7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Pocket tape marked in cm and mm, no inches; Pocket tape with magnet in the end hook (Retractable pocket tape measures)",
+      "request_id": "q-193dbdd7c7adc1ab",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 85,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures — Tape measure marked in both inches and centimetres",
+      "request_id": "q-60d4750c585c993f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 78,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures — Is there one with a better hook on the end?",
+      "request_id": "q-2326db2ed184fcc1",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 157,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Which tape holds the blade in place automatically as I draw it out?; Do you sell a tape measure graduated solely in inches?",
+      "request_id": "q-fece666fe08ba9ab",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 74,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Pocket tape with magnet in the end hook | Retractable pocket tape measures",
+      "request_id": "q-9fe02cb439d079e0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 145,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape with inch markings only; Which tape lets me take a reading from the back of the blade? | Retractable pocket tape measures",
+      "request_id": "q-62a39fd67cf8bdbd",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 136,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Which pocket tape comes with a three-metre blade?; Which pocket tape has an end hook without a magnet?",
+      "request_id": "q-2f03ffdd62f764c1",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 61,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: 5 m retractable pocket tape",
+      "request_id": "q-e0a0cc1dd27a2b87",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 132,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Which tape lets me take a reading from the back of the blade?; Tape measure with manual slide lock",
+      "request_id": "q-39aa551ea92c39f3",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 123,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures — Which pocket tape has an end hook without a magnet?; Tape measure with manual slide lock",
+      "request_id": "q-558410ad12712862",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 93,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures — Which tape lets me move a slider to lock the blade myself?",
+      "request_id": "q-cf4bc77f29cb7e2f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 111,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures — 8 metre retractable tape measure; Pocket tape with an unmarked blade reverse",
+      "request_id": "q-81212ff5abdd9d3f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 186,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Which tape shows centimetres and millimetres and leaves off the inch scale?; Do you have a tape measure where the back of the blade is completely blank?",
+      "request_id": "q-f1b433cca3518bf5",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 84,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Tape measure marked in both inches and centimetres",
+      "request_id": "q-901542d1e5e80a0b",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 133,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures — Pocket tape with an unmarked blade reverse; Do you sell a tape measure graduated solely in inches?",
+      "request_id": "q-64b20c0f49c1b5c9",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 77,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Is there one with a better hook on the end?",
+      "request_id": "q-1d4a98c11e4e5895",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 98,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Does the hook at the tip of this tape measure grip magnetically?",
+      "request_id": "q-347d5ced45af6497",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 157,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Do you sell a tape measure graduated solely in inches?; Which tape holds the blade in place automatically as I draw it out?",
+      "request_id": "q-9925f14ca64c8f33",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 130,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "3 m retractable pocket tape measure; Which tape lets me move a slider to lock the blade myself? | Retractable pocket tape measures",
+      "request_id": "q-f39cdea25481a02a",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 62,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "5 m retractable pocket tape (Retractable pocket tape measures)",
+      "request_id": "q-221fc39bed4f901d",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 137,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which tape lets me take a reading from the back of the blade?; Pocket tape with magnet in the end hook (Retractable pocket tape measures)",
+      "request_id": "q-ecdddcd18c3f18b6",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 122,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable tape with nonmagnetic hook; Retractable pocket tape with inch markings only | Retractable pocket tape measures",
+      "request_id": "q-bf777a410b1eaa95",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 70,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures — Tape measure with manual slide lock",
+      "request_id": "q-4ae11acf535dc325",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 144,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Do you have a pocket tape with an 8 m blade?; Does the hook at the tip of this tape measure grip magnetically?",
+      "request_id": "q-b94cf0461f92d0a3",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 122,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Retractable pocket tape measures: Pocket tape marked in cm and mm, no inches; Do you have a pocket tape with an 8 m blade?",
+      "request_id": "q-639feb10b14f7fcb",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 107,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Which pocket tape lets me read inches and centimetres on the same blade? (Retractable pocket tape measures)",
+      "request_id": "q-8ea993b4b0cad7de",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 129,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "Pocket tape with an unmarked blade reverse; Tape measure marked in both inches and centimetres | Retractable pocket tape measures",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": ""
+    }
+  ],
+  "domain": "diy",
+  "errors": [
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-c395c4011a82698b",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-e8312ed1f9fca1ac",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-92a1c81a9f9b3b12",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-426b9daedd4fc4a0",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-88f996fcea2a17d0",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-2c7670ac593bb6fa",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-f5ec66223c55b991",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-b68c850a7d886e5e",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-b41fcf58a3cf5e2e",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-7828a52f75c8c75b",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-6640a4799f91ffca",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-357e2461c83ddcff",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-c69bd6f087fe5ce2",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-5e8b94af1eac32ee",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-b4d41a9211f12c82",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-f132434fb95a3cf8",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-dcd097f71256273e",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-24de83ccc0539d76",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-b585aba54df7f389",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-a2697f9b3fecdcde",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-81906803141fdba3",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-6d36403dd3fd88a3",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-7f691de84f3cd8c5",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-9812061486db4137",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-4adc5d3f59c417a7",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-762fa84511a7538a",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-f9eddeb9d0440778",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-2cdb3513722d3400",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-dcfbb785ee7afb58",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-dfad3074d80f65e5",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-dd5628d5a7213fe7",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-11597445b18d7f7c",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-9d93b181f06b2789",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-407593ce135b7433",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-43ad62859f2bc0be",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-52ffab942e56659c",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-4671a1be5d0be02f",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-2b6451e2ea2fe989",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-2fb5fad96bd1e7f3",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-3b31cbd865bd60c9",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-f9c68e0e9b27bb1e",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-d1bee17fa48e0678",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-fdf3f59ec715cb24",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-b7161f78916935b1",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-2ef349e8b5e5d44d",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-027f2fcfceb2d87a",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-d3eb6220229365cf",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-adeaa2ff5097df2b",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-ceba81f3759574a1",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-f1284ae8a415859c",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-2ca96eb006d56f23",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-01fde03233063105",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-2589be8af359dfc7",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-3601500bb111e1e0",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-2f6e0636739f03d3",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-0a120d35644d2479",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-7edde4df49f23fe1",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-5897327d673b3122",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-2ef9e6bbd464dfd8",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-c62322ec6163fc36",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-32556159d57b4779",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-bf5a464cfd009ce4",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-692b1bd0db8edd50",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-bb067f9848e21e34",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-d90d7c8212ab1ec7",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-140be1a00f585428",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-76d5af7806641aaf",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-fd92d1d8a0734eca",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-d70402d2924c5612",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-2f7bccca78a89757",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-fef7afc40610b026",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-94de0d9a2c56b6e7",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-193dbdd7c7adc1ab",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-60d4750c585c993f",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-2326db2ed184fcc1",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-fece666fe08ba9ab",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-9fe02cb439d079e0",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-62a39fd67cf8bdbd",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-2f03ffdd62f764c1",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-e0a0cc1dd27a2b87",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-39aa551ea92c39f3",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-558410ad12712862",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-cf4bc77f29cb7e2f",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-81212ff5abdd9d3f",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-f1b433cca3518bf5",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-901542d1e5e80a0b",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-64b20c0f49c1b5c9",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-1d4a98c11e4e5895",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-347d5ced45af6497",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-9925f14ca64c8f33",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-f39cdea25481a02a",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-221fc39bed4f901d",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-ecdddcd18c3f18b6",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-bf777a410b1eaa95",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-4ae11acf535dc325",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-b94cf0461f92d0a3",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-639feb10b14f7fcb",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "1 invalid semantic claims",
+      "request_id": "q-8ea993b4b0cad7de",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "2 invalid semantic claims",
+      "request_id": "q-79fce22d9d8565e6",
+      "stage": "p0_semantic_review",
+      "variant": "P0"
+    }
+  ],
+  "opportunities": [],
+  "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+  "split": "dev"
+}

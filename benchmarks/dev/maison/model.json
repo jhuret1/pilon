@@ -1,0 +1,151 @@
+{
+  "category": "maison",
+  "version": "experiment-v3",
+  "synthetic": true,
+  "assessment_scope": "schema_only",
+  "demand_unit": "sampled_queries",
+  "observation_period": "synthetic",
+  "categories": [
+    "poele",
+    "rideau"
+  ],
+  "category_labels": {
+    "poele": "Poêle de cuisson",
+    "rideau": "Rideau prêt à poser"
+  },
+  "facets": [
+    {
+      "key": "diametre_poele",
+      "label": "Diamètre au bord supérieur",
+      "aliases": [
+        "diamètre de la poêle",
+        "diamètre du bord"
+      ],
+      "values": [
+        "20 cm",
+        "24 cm",
+        "28 cm"
+      ],
+      "definition": "Diamètre au bord supérieur",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "poele"
+      ]
+    },
+    {
+      "key": "surface_cuisson",
+      "label": "Surface en contact avec les aliments",
+      "aliases": [
+        "intérieur de la poêle",
+        "surface intérieure"
+      ],
+      "values": [
+        "inox nu"
+      ],
+      "definition": "Surface en contact avec les aliments",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "poele"
+      ]
+    },
+    {
+      "key": "foyer_induction",
+      "label": "Compatibilité induction",
+      "aliases": [
+        "tous feux dont induction",
+        "plaque à induction"
+      ],
+      "values": [
+        "oui",
+        "non"
+      ],
+      "definition": "Compatibilité induction",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "poele"
+      ]
+    },
+    {
+      "key": "temperature_four_avec_manche",
+      "label": "Température maximale au four avec manche",
+      "values": [
+        "230 °C",
+        "180 °C"
+      ],
+      "aliases": [],
+      "definition": "Température maximale au four avec manche",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "poele"
+      ]
+    },
+    {
+      "key": "tete_rideau",
+      "label": "Type de tête du rideau",
+      "aliases": [
+        "accroche du rideau",
+        "système de suspension"
+      ],
+      "values": [
+        "œillets",
+        "galon fronceur",
+        "pattes"
+      ],
+      "definition": "Type de tête du rideau",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "rideau"
+      ]
+    },
+    {
+      "key": "lot_panneaux",
+      "label": "Nombre de panneaux fournis",
+      "aliases": [
+        "contenu du paquet",
+        "paire de rideaux"
+      ],
+      "values": [
+        "un panneau"
+      ],
+      "definition": "Nombre de panneaux fournis",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "rideau"
+      ]
+    },
+    {
+      "key": "coloris_rideau",
+      "label": "Coloris du panneau",
+      "aliases": [
+        "teinte du rideau",
+        "couleur des panneaux"
+      ],
+      "values": [
+        "bleu nuit",
+        "écru",
+        "terracotta"
+      ],
+      "definition": "Coloris du panneau",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "rideau"
+      ]
+    },
+    {
+      "key": "hauteur_finie_panneau",
+      "label": "Longueur finie du bord supérieur à l’ourlet",
+      "values": [
+        "220 cm",
+        "240 cm",
+        "260 cm"
+      ],
+      "aliases": [],
+      "definition": "Longueur finie du bord supérieur à l’ourlet",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "rideau"
+      ]
+    }
+  ],
+  "assignments": []
+}

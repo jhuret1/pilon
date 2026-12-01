@@ -1,0 +1,921 @@
+{
+  "domain": "maison",
+  "case_ids": [
+    "q-a850d019ec395708",
+    "q-767121db9c947bcc",
+    "q-3d62ded5454ca761",
+    "q-4357df07be519e49",
+    "q-14deba6737520b7e",
+    "q-4dd25b1cc5c5a509",
+    "q-ac9e82cc52ed68c7",
+    "q-42c713dddabb821b",
+    "q-e243a8b03d8f6e91",
+    "q-dce078b729a14f45"
+  ],
+  "prediction": {
+    "criteria": [
+      {
+        "request_id": "q-a850d019ec395708",
+        "family": "poele",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 55,
+        "quote": "Poêle en acier au carbone non revêtu | Poêle de cuisson"
+      },
+      {
+        "request_id": "q-3d62ded5454ca761",
+        "family": "poele",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 110,
+        "quote": "Poêle à poignée non amovible ; Poêle dont le maximum au four avec poignée reste sous 200 °C (Poêle de cuisson)"
+      },
+      {
+        "request_id": "q-14deba6737520b7e",
+        "family": "poele",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 64,
+        "quote": "Poêle indiquée comme non compatible induction (Poêle de cuisson)"
+      },
+      {
+        "request_id": "q-ac9e82cc52ed68c7",
+        "family": "poele",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 127,
+        "quote": "Poêle compatible four à 200 °C, manche en place ; Laquelle mesure 20 centimètres de diamètre à l’ouverture ? (Poêle de cuisson)"
+      },
+      {
+        "request_id": "q-e243a8b03d8f6e91",
+        "family": "poele",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 159,
+        "quote": "Poêle de cuisson — Sur quelle poêle puis-je enlever le manche ? ; Pour quelle poêle le fabricant précise-t-il qu’elle ne convient pas aux plaques à induction ?"
+      },
+      {
+        "request_id": "q-767121db9c947bcc",
+        "family": "rideau",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 115,
+        "quote": "Rideau prêt à poser — Rideau doublé avec doublure fixée par couture ; Rideau prêt à poser de plus de 240 cm de haut"
+      },
+      {
+        "request_id": "q-4357df07be519e49",
+        "family": "rideau",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 132,
+        "quote": "Rideau prêt à poser — Quels rideaux dépassent 2,40 m, une fois la hauteur mesurée jusqu’à l’ourlet ? ; Rideau à œillets pour tringle"
+      },
+      {
+        "request_id": "q-4dd25b1cc5c5a509",
+        "family": "rideau",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 63,
+        "quote": "Rideau prêt à poser sans doublure ajoutée (Rideau prêt à poser)"
+      },
+      {
+        "request_id": "q-42c713dddabb821b",
+        "family": "rideau",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 61,
+        "quote": "Rideau prêt à poser — Rideau à passants en tissu pour tringle"
+      },
+      {
+        "request_id": "q-dce078b729a14f45",
+        "family": "rideau",
+        "key": "",
+        "value": "",
+        "kind": "unresolved",
+        "start": 0,
+        "end": 102,
+        "quote": "Rideaux prêts à poser en lot de deux ; Rideau prêt à poser sans doublure ajoutée | Rideau prêt à poser"
+      }
+    ],
+    "opportunities": [],
+    "assignments": [],
+    "errors": [
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-a850d019ec395708",
+        "family": "poele",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-3d62ded5454ca761",
+        "family": "poele",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-14deba6737520b7e",
+        "family": "poele",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-ac9e82cc52ed68c7",
+        "family": "poele",
+        "reason": "2 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-e243a8b03d8f6e91",
+        "family": "poele",
+        "reason": "2 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-767121db9c947bcc",
+        "family": "rideau",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-4357df07be519e49",
+        "family": "rideau",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-4dd25b1cc5c5a509",
+        "family": "rideau",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-42c713dddabb821b",
+        "family": "rideau",
+        "reason": "1 invalid semantic claims"
+      },
+      {
+        "variant": "P0",
+        "stage": "p0_semantic_review",
+        "request_id": "q-dce078b729a14f45",
+        "family": "rideau",
+        "reason": "3 invalid semantic claims"
+      }
+    ]
+  },
+  "replies": [
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "8d6a4494a90e7f67c9690dd7b5983b92352ae5c920869156eac34a9e7af928c5",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "poele"
+            ],
+            "end": 43,
+            "fact_key": "diametre_poele",
+            "label": "Diamètre au bord supérieur",
+            "matched_value": "non revêtu",
+            "proposed_key": null,
+            "quote": "Poêle en acier au carbone non revêtu | Poêle de cuisson",
+            "rationale": "The request mentions a 'Poêle en acier au carbone non revêtu', which aligns with the existing category 'poele' and the attribute 'diametre_poele' is represented as it is a type of cooking pan.",
+            "start": 0,
+            "value": "non revêtu"
+          }
+        ],
+        "interpretation": "The customer is inquiring about a carbon steel frying pan, which falls under the existing category of cooking pans (poele). The specific attributes related to the diameter of the pan are represented in the model.",
+        "record_id": "q-a850d019ec395708"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "4f52efab1d5229a61f008f9ddcb7a9dc1510d7afb6ea73002f43f126512fd203",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "poele"
+            ],
+            "end": 83,
+            "fact_key": "temperature_four_avec_manche",
+            "label": "Température maximale au four avec manche",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Poêle dont le maximum au four avec poignée reste sous 200 °C",
+            "rationale": "The requested value of '200 °C' for the maximum oven temperature with handle is not observed in the existing values, which are '230 °C' and '180 °C'.",
+            "start": 56,
+            "value": "200 °C"
+          }
+        ],
+        "interpretation": "The customer is requesting a frying pan with a maximum oven temperature below 200 °C, which is not available in the observed data.",
+        "record_id": "q-3d62ded5454ca761"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "5233c7be6b60775969ebf00465cfe2d76a9df8364d2c35db450f70b0ab3af0af",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "unresolved",
+            "category_refs": [
+              "poele"
+            ],
+            "end": 66,
+            "fact_key": "foyer_induction",
+            "label": "Compatibilité induction",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Poêle indiquée comme non compatible induction (Poêle de cuisson)",
+            "rationale": "The customer mentions a 'Poêle indiquée comme non compatible induction', which raises uncertainty about the specific compatibility status of the product. The model has observed values for compatibility ('oui' and 'non'), but the customer's statement does not provide a clear match to these values, leading to an unresolved status.",
+            "start": 0,
+            "value": "non compatible induction"
+          }
+        ],
+        "interpretation": "The customer is inquiring about the induction compatibility of a cooking pot, but the statement does not provide a definitive answer that aligns with the observed values in the model.",
+        "record_id": "q-14deba6737520b7e"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "d78dacc5a420b67b132f8091281a9c265be5f6602418103115913579dc326e8f",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "poele"
+            ],
+            "end": 83,
+            "fact_key": "temperature_four_avec_manche",
+            "label": "Température maximale au four avec manche",
+            "matched_value": "180 °C",
+            "proposed_key": null,
+            "quote": "Poêle compatible four à 200 °C, manche en place ; Laquelle mesure 20 centimètres de diamètre à l’ouverture ?",
+            "rationale": "The customer requests a frying pan that is compatible with an oven temperature of 200 °C. The model includes a temperature attribute with observed values of '230 °C' and '180 °C'. Since 200 °C is not directly observed, but the closest observed value is '180 °C', it is represented as the matched value.",
+            "start": 0,
+            "value": "200 °C"
+          },
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "poele"
+            ],
+            "end": 83,
+            "fact_key": "diametre_poele",
+            "label": "Diamètre au bord supérieur",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Laquelle mesure 20 centimètres de diamètre à l’ouverture ?",
+            "rationale": "The customer specifies a diameter of 20 centimeters for the frying pan. However, the model only includes observed values of '20 cm', '24 cm', and '28 cm'. Since '20 cm' is not explicitly listed as an observed value, it is considered a value gap.",
+            "start": 56,
+            "value": "20 cm"
+          }
+        ],
+        "interpretation": "The customer is looking for a frying pan that can withstand an oven temperature of 200 °C and has a diameter of 20 centimeters. The model provides some relevant attributes, but the specific diameter requested is not observed in the existing data.",
+        "record_id": "q-ac9e82cc52ed68c7"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "ddeb17dde067953993ed96915bbf6f21a37dedb71bbbfaf6c12ab0e98138cf1f",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "poele"
+            ],
+            "end": 56,
+            "fact_key": "temperature_four_avec_manche",
+            "label": "Température maximale au four avec manche",
+            "matched_value": "230 °C",
+            "proposed_key": null,
+            "quote": "Pour quelle poêle le fabricant précise-t-il qu’elle ne convient pas aux plaques à induction ?",
+            "rationale": "The customer is inquiring about a cooking pot, which falls under the 'poele' category. The model has attributes related to cooking pots, including compatibility with induction cooktops, which is relevant to the customer's question.",
+            "start": 0,
+            "value": "Sur quelle poêle puis-je enlever le manche ?"
+          },
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "poele"
+            ],
+            "end": 56,
+            "fact_key": "foyer_induction",
+            "label": "Compatibilité induction",
+            "matched_value": "non",
+            "proposed_key": null,
+            "quote": "Pour quelle poêle le fabricant précise-t-il qu’elle ne convient pas aux plaques à induction ?",
+            "rationale": "The customer is asking about a specific cooking pot's compatibility with induction cooktops, which is directly addressed by the 'foyer_induction' attribute in the model.",
+            "start": 0,
+            "value": "Sur quelle poêle puis-je enlever le manche ?"
+          }
+        ],
+        "interpretation": "The customer is asking about a cooking pot's compatibility with induction cooktops and the ability to remove the handle, which are both covered by existing attributes in the model.",
+        "record_id": "q-e243a8b03d8f6e91"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "32462e82e24ca6eb94255458ffec743b1821179f5a71afeaa17a4b6c884f8959",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "rideau"
+            ],
+            "end": 83,
+            "fact_key": "hauteur_finie_panneau",
+            "label": "Longueur finie du bord supérieur à l’ourlet",
+            "matched_value": null,
+            "proposed_key": "hauteur_minimale_rideau",
+            "quote": "Rideau prêt à poser de plus de 240 cm de haut",
+            "rationale": "The customer requests a curtain with a height of more than 240 cm, but the observed values for 'hauteur_finie_panneau' are '220 cm', '240 cm', and '260 cm'. Since 'more than 240 cm' is not explicitly listed, this creates a value gap.",
+            "start": 0,
+            "value": "plus de 240 cm"
+          }
+        ],
+        "interpretation": "The customer is looking for a ready-to-hang curtain that exceeds 240 cm in height, which is not directly available in the observed values.",
+        "record_id": "q-767121db9c947bcc"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "79d8a57b91819166d1420a20aa0f152c44b4b170398a0e747937fadbe2e7a08c",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "attribute_gap",
+            "category_refs": [
+              "rideau"
+            ],
+            "end": 83,
+            "fact_key": null,
+            "label": "Longueur finie du bord supérieur à l’ourlet",
+            "matched_value": null,
+            "proposed_key": "hauteur_minimale_panneau",
+            "quote": "Quels rideaux dépassent 2,40 m, une fois la hauteur mesurée jusqu’à l’ourlet ?",
+            "rationale": "The customer is asking for curtains that exceed a height of 2.40 m, which indicates a need for a minimum height attribute that is not currently represented in the model. The existing attributes do not provide a way to filter or identify curtains based on a minimum height requirement.",
+            "start": 56,
+            "value": "2,40 m"
+          }
+        ],
+        "interpretation": "The customer is looking for curtains that exceed a specific height, which is not currently captured in the existing attributes of the model.",
+        "record_id": "q-4357df07be519e49"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "08b64c33618f3e1336360c8d2bd5ca9d65661ed8a42e267f1baa76aacd10d866",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "rideau"
+            ],
+            "end": 66,
+            "fact_key": "tete_rideau",
+            "label": "Type de tête du rideau",
+            "matched_value": "non observé",
+            "proposed_key": null,
+            "quote": "Rideau prêt à poser sans doublure ajoutée (Rideau prêt à poser)",
+            "rationale": "The customer request specifies 'Rideau prêt à poser', which corresponds to the 'rideau' category in the model. The request does not specify a particular attribute or value that is not represented in the model, thus it is assessed as represented.",
+            "start": 0,
+            "value": "sans doublure ajoutée"
+          }
+        ],
+        "interpretation": "The customer is looking for a ready-to-hang curtain without added lining, which is covered under the existing 'rideau' category.",
+        "record_id": "q-4dd25b1cc5c5a509"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "67fa1744d6625c05e9b7004d5b9f5348c27274f0e871a21c151b92c72275fa80",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "rideau"
+            ],
+            "end": 43,
+            "fact_key": "tete_rideau",
+            "label": "Type de tête du rideau",
+            "matched_value": "pattes",
+            "proposed_key": null,
+            "quote": "Rideau à passants en tissu pour tringle",
+            "rationale": "The customer request specifies a 'Rideau à passants', which corresponds to the 'pattes' type of curtain head, thus matching the existing attribute.",
+            "start": 0,
+            "value": "pattes"
+          }
+        ],
+        "interpretation": "The customer is requesting a ready-to-hang curtain with a specific type of heading, which is represented in the existing model.",
+        "record_id": "q-42c713dddabb821b"
+      }
+    },
+    {
+      "stage": "p0_semantic_review",
+      "request_sha256": "2312d129c9deb5e1d09cdf16d51c61caea1943c6ca924e19a67be00e7205c31d",
+      "response": {
+        "criteria": [
+          {
+            "assessment": "represented",
+            "category_refs": [
+              "rideau"
+            ],
+            "end": 66,
+            "fact_key": "lot_panneaux",
+            "label": "Nombre de panneaux fournis",
+            "matched_value": "un panneau",
+            "proposed_key": null,
+            "quote": "Rideaux prêts à poser en lot de deux ; Rideau prêt à poser sans doublure ajoutée | Rideau prêt à poser",
+            "rationale": "The customer request mentions 'Rideaux prêts à poser en lot de deux', which corresponds to the attribute 'Nombre de panneaux fournis' with the observed value 'un panneau'.",
+            "start": 0,
+            "value": "lot de deux"
+          },
+          {
+            "assessment": "value_gap",
+            "category_refs": [
+              "rideau"
+            ],
+            "end": 66,
+            "fact_key": "coloris_rideau",
+            "label": "Coloris du panneau",
+            "matched_value": null,
+            "proposed_key": null,
+            "quote": "Rideaux prêts à poser en lot de deux ; Rideau prêt à poser sans doublure ajoutée | Rideau prêt à poser",
+            "rationale": "The customer request does not specify a color for the curtains, and while 'coloris_rideau' is an existing attribute, the requested value is not observed in the provided data.",
+            "start": 0,
+            "value": null
+          },
+          {
+            "assessment": "attribute_gap",
+            "category_refs": [
+              "rideau"
+            ],
+            "end": 66,
+            "fact_key": null,
+            "label": "Type de doublure",
+            "matched_value": null,
+            "proposed_key": "type_doublure",
+            "quote": "Rideaux prêts à poser en lot de deux ; Rideau prêt à poser sans doublure ajoutée | Rideau prêt à poser",
+            "rationale": "The request mentions 'sans doublure ajoutée', indicating a need for an attribute regarding the type of lining, which is not present in the current schema.",
+            "start": 0,
+            "value": null
+          }
+        ],
+        "interpretation": "The customer is looking for ready-to-hang curtains sold in pairs, with a specific mention of no added lining. This aligns with the existing attributes for curtains, but there are gaps in color options and a missing attribute for lining type.",
+        "record_id": "q-dce078b729a14f45"
+      }
+    }
+  ],
+  "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+  "stats": {
+    "wall_seconds": 40.210939900018275,
+    "cpu_seconds": 1.953125,
+    "memory_peak_bytes": 297430,
+    "memory_measurement": "tracemalloc peak Python allocations"
+  },
+  "billing": {
+    "billed_usd": 0.0037242,
+    "known_billed_usd": 0.0037242,
+    "unknown_cost_calls": 0,
+    "receipts": [
+      {
+        "id": 52,
+        "cache_key": "35de471e7ea1658a41cc513085218d70e5b718b7d94a5340e57ab30340f3431e",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156714.8410778,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156714.8434036,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.000339",
+        "input_tokens": 1524,
+        "output_tokens": 184,
+        "reasoning_tokens": 0,
+        "elapsed": 3.05325959995389,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 53,
+        "cache_key": "b338bd5efd1e773f5e2e0311cb114713a2724f947f1018c44824f57c40d124e6",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156718.234304,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156718.2365365,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00033045",
+        "input_tokens": 1543,
+        "output_tokens": 165,
+        "reasoning_tokens": 0,
+        "elapsed": 2.7032631998881698,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 54,
+        "cache_key": "5720696a393595b70d7ba37718bf2faa0157d489defca48af3e99288fd68e004",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156721.4406388,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156721.4431076,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00034155",
+        "input_tokens": 1529,
+        "output_tokens": 187,
+        "reasoning_tokens": 0,
+        "elapsed": 2.99886819999665,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 55,
+        "cache_key": "871bd10f6bc3c9243fcbad77a19b8c0ccc8266ac935e168294d3d5ce2c922407",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156724.6443696,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156724.6468003,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00044895",
+        "input_tokens": 1549,
+        "output_tokens": 361,
+        "reasoning_tokens": 0,
+        "elapsed": 4.672761599998921,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 56,
+        "cache_key": "20ff131b6d2778312f13c3f9c076037e11fe9ce0081ea85f3bf285e3fd6d7aa8",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156729.6299067,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156729.6334746,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0004179",
+        "input_tokens": 1554,
+        "output_tokens": 308,
+        "reasoning_tokens": 0,
+        "elapsed": 4.22911490034312,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 57,
+        "cache_key": "a66cce51f13c211d17e6e42d106e3fccaf2f091b7ba9178c216fde1ed16373cf",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156734.1574633,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156734.1595788,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0003531",
+        "input_tokens": 1542,
+        "output_tokens": 203,
+        "reasoning_tokens": 0,
+        "elapsed": 3.4775517997331917,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 58,
+        "cache_key": "360e820cca4b0cd082e8ee0183dd2903091c8b866c4d4fc5758ea660a96b9b06",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156737.9101105,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156737.9123538,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00035115",
+        "input_tokens": 1553,
+        "output_tokens": 197,
+        "reasoning_tokens": 0,
+        "elapsed": 3.432802800089121,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 59,
+        "cache_key": "d19439fdc9e1e00eeb365bda58c9acd01e4966943ae0c5159c9c7aa2c2c3e0c9",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156741.6185012,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156741.6205673,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.0003396",
+        "input_tokens": 1536,
+        "output_tokens": 182,
+        "reasoning_tokens": 0,
+        "elapsed": 3.1932806000113487,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 60,
+        "cache_key": "cfc0c7ff8d799a125e242316a6372df702359bc3c00750c42daf339e3105c466",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156745.1189427,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156745.121127,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00031725",
+        "input_tokens": 1527,
+        "output_tokens": 147,
+        "reasoning_tokens": 0,
+        "elapsed": 2.5944953998550773,
+        "error": null,
+        "reserve_usd": 0.036096
+      },
+      {
+        "id": 61,
+        "cache_key": "7a3dcee812c03c1d095c1e9114aa5b625167455ce932554c12b0fcd27a72e574",
+        "stage": "p0_semantic_review",
+        "mode": "warm",
+        "state": "success",
+        "price": {
+          "checked_at": 1796156747.9745574,
+          "endpoint": "openai",
+          "max_input_tokens": 128000,
+          "max_output_tokens": 4096,
+          "model": "openai/gpt-4o-mini-2024-07-18",
+          "model_id": "openai/gpt-4o-mini-2024-07-18",
+          "price_ceiling_per_million": [
+            "0.25",
+            "1"
+          ],
+          "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+          "provider_name": "OpenAI",
+          "rates_usd_per_unit": {
+            "completion": "6E-7",
+            "discount": "0",
+            "input_cache_read": "7.5E-8",
+            "prompt": "1.5E-7"
+          },
+          "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+          "tier": "cheap"
+        },
+        "started": 1796156747.9768481,
+        "retry_of": null,
+        "reserve": 36096000,
+        "billed": "0.00048525",
+        "input_tokens": 1539,
+        "output_tokens": 424,
+        "reasoning_tokens": 0,
+        "elapsed": 6.725286399945617,
+        "error": null,
+        "reserve_usd": 0.036096
+      }
+    ],
+    "cache_hits": []
+  },
+  "usage": {
+    "attempts": 10,
+    "cache_hits": 0,
+    "retries": 0,
+    "failed_calls": 0,
+    "p50_latency_s": 3.313041700050235,
+    "p95_latency_s": 6.725286399945617,
+    "input_tokens": 15396,
+    "output_tokens": 2358,
+    "reasoning_tokens": 0
+  }
+}

@@ -25,6 +25,10 @@ jobs:
       # runtime/ is intentionally untracked and absent in a clean checkout.
       # pytest creates basetemp itself, but not a missing parent directory.
       - run: python -m pytest -q --basetemp "${{ runner.temp }}/pilon-pytest"
+      - run: python -m experiments.campaign verify
+      - run: python -m experiments.campaign dry-run --scope pilot
+      - run: python -m experiments.campaign run --arm B0 --scope dev --out runtime/ci-experiment
+      - run: python -m experiments.campaign replay --run-dir runtime/ci-experiment
       - run: pilon demo
       - run: pilon loop demo
       - run: pilon loop demo --new-source --html runtime/loop-new.html --output runtime/loop-new.json

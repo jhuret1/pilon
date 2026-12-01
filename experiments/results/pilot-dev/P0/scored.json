@@ -1,0 +1,2354 @@
+[
+  {
+    "variant": "P0",
+    "domain": "diy",
+    "split": "dev",
+    "phase": "pilot",
+    "regime": "common",
+    "cache_mode": "warm",
+    "replicate": "",
+    "case_ids": [
+      "q-d90d7c8212ab1ec7",
+      "q-f9eddeb9d0440778",
+      "q-2ca96eb006d56f23",
+      "q-43ad62859f2bc0be",
+      "q-558410ad12712862",
+      "q-6d36403dd3fd88a3",
+      "q-2f03ffdd62f764c1",
+      "q-b7161f78916935b1",
+      "q-901542d1e5e80a0b",
+      "q-e8312ed1f9fca1ac"
+    ],
+    "metrics": {
+      "criteria": {
+        "overall": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 17,
+          "support": 17,
+          "predicted": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "per_kind": {
+          "covered": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "support": 10,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "missing_value": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "missing_attribute": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "support": 4,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "derivable": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "support": 1,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "unresolved": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 0,
+            "support": 0,
+            "predicted": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "opportunities": {
+        "overall": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "support": 4,
+          "predicted": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "per_kind": {
+          "missing_value": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "support": 1,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "missing_attribute": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "derivable": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "support": 1,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "assignments": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 58,
+        "support": 58,
+        "predicted": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "coverage": {
+        "requests": 10,
+        "requests_with_rows": 10,
+        "requests_with_concrete_rows": 0,
+        "requests_with_only_abstentions": 10,
+        "request_concrete_rate": 0.0,
+        "abstention_rows": 10,
+        "concrete_gold": 17,
+        "concrete_matched": 0
+      },
+      "failures": {
+        "reported_errors": 10,
+        "error_requests": [
+          "q-2ca96eb006d56f23",
+          "q-2f03ffdd62f764c1",
+          "q-43ad62859f2bc0be",
+          "q-558410ad12712862",
+          "q-6d36403dd3fd88a3",
+          "q-901542d1e5e80a0b",
+          "q-b7161f78916935b1",
+          "q-d90d7c8212ab1ec7",
+          "q-e8312ed1f9fca1ac",
+          "q-f9eddeb9d0440778"
+        ],
+        "requests_without_rows": [],
+        "malformed_packets": {},
+        "rejected": {
+          "criteria": {
+            "unexpected_fact": 10
+          },
+          "opportunities": {},
+          "assignments": {}
+        },
+        "duplicates": {
+          "criteria": 0,
+          "opportunities": 0,
+          "assignments": 0
+        }
+      },
+      "exact_evidence": {
+        "criteria": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 17,
+          "support": 17,
+          "predicted": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "assignments": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 58,
+          "support": 58,
+          "predicted": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "evidence": {
+        "criteria": {
+          "before": {
+            "valid": 0,
+            "total": 0,
+            "rate": 0.0
+          },
+          "after": {
+            "valid": 0,
+            "total": 0,
+            "rate": 0.0
+          },
+          "rejected": 0
+        },
+        "assignments": {
+          "before": {
+            "valid": 0,
+            "total": 0,
+            "rate": 0.0
+          },
+          "after": {
+            "valid": 0,
+            "total": 0,
+            "rate": 0.0
+          },
+          "rejected": 0
+        }
+      },
+      "by_family": {
+        "paint_roller_sleeves": {
+          "criteria": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 9,
+            "support": 9,
+            "predicted": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "opportunities": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "assignments": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 24,
+            "support": 24,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "pocket_tape_measures": {
+          "criteria": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 8,
+            "support": 8,
+            "predicted": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "opportunities": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "assignments": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 34,
+            "support": 34,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "macro_family": {
+        "criteria": {
+          "families": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "opportunities": {
+          "families": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "assignments": {
+          "families": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "family_bootstrap_95": {
+        "samples": 1000,
+        "seed": 20261201,
+        "families": 2,
+        "intervals": {
+          "criteria": {
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ],
+            "f1": [
+              0.0,
+              0.0
+            ]
+          },
+          "opportunities": {
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ],
+            "f1": [
+              0.0,
+              0.0
+            ]
+          },
+          "assignments": {
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ],
+            "f1": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "stats": {
+      "wall_seconds": 37.395541300065815,
+      "cpu_seconds": 1.6875,
+      "memory_peak_bytes": 1510655,
+      "memory_measurement": "tracemalloc peak Python allocations"
+    },
+    "billing": {
+      "billed_usd": 0.00348765,
+      "known_billed_usd": 0.00348765,
+      "unknown_cost_calls": 0,
+      "receipts": [
+        {
+          "id": 32,
+          "cache_key": "2922eeb5fd71f802118e302bc63ea93c7ba78f47a2e38df6095608c3afc06de0",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156642.737808,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+            "tier": "cheap"
+          },
+          "started": 1796156642.7394605,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00040425",
+          "input_tokens": 1491,
+          "output_tokens": 301,
+          "reasoning_tokens": 0,
+          "elapsed": 4.4493015999905765,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 33,
+          "cache_key": "c97700108968bbcbc563fe92e259dc597914e84613912074ae92005118b8a91d",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156647.4584265,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+            "tier": "cheap"
+          },
+          "started": 1796156647.4605155,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00031965",
+          "input_tokens": 1491,
+          "output_tokens": 160,
+          "reasoning_tokens": 0,
+          "elapsed": 2.540080899838358,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 34,
+          "cache_key": "6b425704e5b947518a5162fc8f030344483f3f8522e1115b0eb0a35d1eb5428f",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156650.3263314,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+            "tier": "cheap"
+          },
+          "started": 1796156650.328587,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.0003081",
+          "input_tokens": 1478,
+          "output_tokens": 144,
+          "reasoning_tokens": 0,
+          "elapsed": 2.675160899758339,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 35,
+          "cache_key": "ac5124d0b58f48ff4dffdba945ce151c12578d772cd69f73b1507911b8749613",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156653.3109381,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+            "tier": "cheap"
+          },
+          "started": 1796156653.3134801,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00034095",
+          "input_tokens": 1481,
+          "output_tokens": 198,
+          "reasoning_tokens": 0,
+          "elapsed": 2.786771699786186,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 36,
+          "cache_key": "d3c2240b1ae8e8c35df5f73a14e42e1c48a8ab4b78cbf2057fb8c634c770f4cd",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156656.3462317,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+            "tier": "cheap"
+          },
+          "started": 1796156656.3497202,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.0003339",
+          "input_tokens": 1494,
+          "output_tokens": 183,
+          "reasoning_tokens": 0,
+          "elapsed": 2.988007300067693,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 37,
+          "cache_key": "29358dc7f70b3c1b2997de28ab0e61acff73b34f0d8be13304472c21014949f8",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156659.6444113,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+            "tier": "cheap"
+          },
+          "started": 1796156659.6466725,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00032715",
+          "input_tokens": 1485,
+          "output_tokens": 174,
+          "reasoning_tokens": 0,
+          "elapsed": 2.792547699995339,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 38,
+          "cache_key": "47ebf2ad071ae0ec3ff661b8f6f805128e2ade6d38752fbafdb5f58b22bf3ede",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156662.7641563,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+            "tier": "cheap"
+          },
+          "started": 1796156662.7664351,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00031815",
+          "input_tokens": 1493,
+          "output_tokens": 157,
+          "reasoning_tokens": 0,
+          "elapsed": 4.860314600169659,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 39,
+          "cache_key": "ec46a5bdbaf61498395c8a01ad029c20f70678bd30db04203869241e2127d554",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156667.9474611,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+            "tier": "cheap"
+          },
+          "started": 1796156667.9499345,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.0003504",
+          "input_tokens": 1480,
+          "output_tokens": 214,
+          "reasoning_tokens": 0,
+          "elapsed": 3.389220600016415,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 40,
+          "cache_key": "4a18771ce6e5b0dc8ad78aa65e5ade2eacf720439b6aee4b512b8f713839e1a4",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156671.6766236,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+            "tier": "cheap"
+          },
+          "started": 1796156671.678382,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00043275",
+          "input_tokens": 1493,
+          "output_tokens": 348,
+          "reasoning_tokens": 0,
+          "elapsed": 4.671514799818397,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 41,
+          "cache_key": "86b4f123d249af8a9a7dab49bf21bf9ebe1c76a3bb66a69fb269a00763bcb002",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156676.6119936,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+            "tier": "cheap"
+          },
+          "started": 1796156676.6150296,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00035235",
+          "input_tokens": 1481,
+          "output_tokens": 217,
+          "reasoning_tokens": 0,
+          "elapsed": 3.1999134002253413,
+          "error": null,
+          "reserve_usd": 0.036096
+        }
+      ],
+      "cache_hits": []
+    },
+    "usage": {
+      "attempts": 10,
+      "cache_hits": 0,
+      "retries": 0,
+      "failed_calls": 0,
+      "p50_latency_s": 3.093960350146517,
+      "p95_latency_s": 4.860314600169659,
+      "input_tokens": 14867,
+      "output_tokens": 2096,
+      "reasoning_tokens": 0
+    },
+    "replay_verified": true,
+    "protocol_sha256": "ee7a3de2421968edee8f6129da72cb99d5b3cb14795b450256b8fdcbf95d1283",
+    "config_sha256": "43f6c5f0bb4431a1cb7efc58a43e1b6bd8e641c06f8e984ed8c499b0e4653e1c",
+    "code_sha256": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c"
+  },
+  {
+    "variant": "P0",
+    "domain": "fashion",
+    "split": "dev",
+    "phase": "pilot",
+    "regime": "common",
+    "cache_mode": "warm",
+    "replicate": "",
+    "case_ids": [
+      "q-bd98e4d1a6a7dc70",
+      "q-10e0f79652f6930d",
+      "q-e71f2ffe3e163e3a",
+      "q-b1d33009693807e0",
+      "q-8634f1cca205804a",
+      "q-0801152d42c7ad4b",
+      "q-494370f042d46dfa",
+      "q-a9b12a0bfabb83fd",
+      "q-1a49351c6d6b2964",
+      "q-2a1461fa168934fa"
+    ],
+    "metrics": {
+      "criteria": {
+        "overall": {
+          "tp": 2,
+          "fp": 8,
+          "fn": 16,
+          "support": 18,
+          "predicted": 10,
+          "precision": 0.2,
+          "recall": 0.1111111111111111,
+          "f1": 0.14285714285714285
+        },
+        "per_kind": {
+          "covered": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 7,
+            "support": 7,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "missing_value": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "support": 3,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "missing_attribute": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "support": 3,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "derivable": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "support": 3,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "unresolved": {
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "support": 2,
+            "predicted": 10,
+            "precision": 0.2,
+            "recall": 1.0,
+            "f1": 0.3333333333333333
+          }
+        }
+      },
+      "opportunities": {
+        "overall": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "support": 5,
+          "predicted": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "per_kind": {
+          "missing_value": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "missing_attribute": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "support": 1,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "derivable": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "assignments": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 64,
+        "support": 64,
+        "predicted": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "coverage": {
+        "requests": 10,
+        "requests_with_rows": 10,
+        "requests_with_concrete_rows": 0,
+        "requests_with_only_abstentions": 10,
+        "request_concrete_rate": 0.0,
+        "abstention_rows": 10,
+        "concrete_gold": 16,
+        "concrete_matched": 0
+      },
+      "failures": {
+        "reported_errors": 10,
+        "error_requests": [
+          "q-0801152d42c7ad4b",
+          "q-10e0f79652f6930d",
+          "q-1a49351c6d6b2964",
+          "q-2a1461fa168934fa",
+          "q-494370f042d46dfa",
+          "q-8634f1cca205804a",
+          "q-a9b12a0bfabb83fd",
+          "q-b1d33009693807e0",
+          "q-bd98e4d1a6a7dc70",
+          "q-e71f2ffe3e163e3a"
+        ],
+        "requests_without_rows": [],
+        "malformed_packets": {},
+        "rejected": {
+          "criteria": {
+            "unexpected_fact": 8
+          },
+          "opportunities": {},
+          "assignments": {}
+        },
+        "duplicates": {
+          "criteria": 0,
+          "opportunities": 0,
+          "assignments": 0
+        }
+      },
+      "exact_evidence": {
+        "criteria": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 18,
+          "support": 18,
+          "predicted": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "assignments": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 64,
+          "support": 64,
+          "predicted": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "evidence": {
+        "criteria": {
+          "before": {
+            "valid": 0,
+            "total": 0,
+            "rate": 0.0
+          },
+          "after": {
+            "valid": 0,
+            "total": 0,
+            "rate": 0.0
+          },
+          "rejected": 0
+        },
+        "assignments": {
+          "before": {
+            "valid": 0,
+            "total": 0,
+            "rate": 0.0
+          },
+          "after": {
+            "valid": 0,
+            "total": 0,
+            "rate": 0.0
+          },
+          "rejected": 0
+        }
+      },
+      "by_family": {
+        "rain_shells": {
+          "criteria": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 10,
+            "support": 10,
+            "predicted": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "opportunities": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "support": 3,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "assignments": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 41,
+            "support": 41,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "sports_bras": {
+          "criteria": {
+            "tp": 2,
+            "fp": 3,
+            "fn": 6,
+            "support": 8,
+            "predicted": 5,
+            "precision": 0.4,
+            "recall": 0.25,
+            "f1": 0.3076923076923077
+          },
+          "opportunities": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "assignments": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 23,
+            "support": 23,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "macro_family": {
+        "criteria": {
+          "families": 2,
+          "precision": 0.2,
+          "recall": 0.125,
+          "f1": 0.15384615384615385
+        },
+        "opportunities": {
+          "families": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "assignments": {
+          "families": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "family_bootstrap_95": {
+        "samples": 1000,
+        "seed": 20261201,
+        "families": 2,
+        "intervals": {
+          "criteria": {
+            "precision": [
+              0.0,
+              0.4
+            ],
+            "recall": [
+              0.0,
+              0.25
+            ],
+            "f1": [
+              0.0,
+              0.3076923076923077
+            ]
+          },
+          "opportunities": {
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ],
+            "f1": [
+              0.0,
+              0.0
+            ]
+          },
+          "assignments": {
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ],
+            "f1": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "stats": {
+      "wall_seconds": 34.670549700036645,
+      "cpu_seconds": 1.65625,
+      "memory_peak_bytes": 378872,
+      "memory_measurement": "tracemalloc peak Python allocations"
+    },
+    "billing": {
+      "billed_usd": 0.0033495,
+      "known_billed_usd": 0.0033495,
+      "unknown_cost_calls": 0,
+      "receipts": [
+        {
+          "id": 42,
+          "cache_key": "05ddce68d0f52330cf6f8b36b1851420611e8de3b9adf8ae6293c71f6c09f597",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156680.117446,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+            "tier": "cheap"
+          },
+          "started": 1796156680.1195803,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.0003318",
+          "input_tokens": 1448,
+          "output_tokens": 191,
+          "reasoning_tokens": 0,
+          "elapsed": 3.3110221000388265,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 43,
+          "cache_key": "8f780b3ac74fd69fb4ff70e98701d5fca4e5490cadf9d0c1fc6b1de963fe3e11",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156683.7645023,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+            "tier": "cheap"
+          },
+          "started": 1796156683.7661772,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.0003156",
+          "input_tokens": 1444,
+          "output_tokens": 165,
+          "reasoning_tokens": 0,
+          "elapsed": 2.649466299917549,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 44,
+          "cache_key": "10c88e1b5314f552272c3edc29f39f6a1164b283e42909c834bbd112f8c52de0",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156686.6956239,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+            "tier": "cheap"
+          },
+          "started": 1796156686.6980498,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00031995",
+          "input_tokens": 1441,
+          "output_tokens": 173,
+          "reasoning_tokens": 0,
+          "elapsed": 2.929970800410956,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 45,
+          "cache_key": "7c08f4460484204d0709c4ca71e5a2ce046ebc190e4b773f24d2755e0d728bb0",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156689.9125164,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+            "tier": "cheap"
+          },
+          "started": 1796156689.9148018,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.0003093",
+          "input_tokens": 1438,
+          "output_tokens": 156,
+          "reasoning_tokens": 0,
+          "elapsed": 2.670783399604261,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 46,
+          "cache_key": "4fc85c52cc8875f66c355343478f0b4c4ba17859605613bf82f34452ff4203f6",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156692.849767,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+            "tier": "cheap"
+          },
+          "started": 1796156692.852413,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00031965",
+          "input_tokens": 1451,
+          "output_tokens": 170,
+          "reasoning_tokens": 0,
+          "elapsed": 2.6344392001628876,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 47,
+          "cache_key": "176787b8a064aef390d07d2311602de0e6db74b51c5b6d7a356f0cee95f4576b",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156695.7772567,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+            "tier": "cheap"
+          },
+          "started": 1796156695.779329,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00037785",
+          "input_tokens": 1443,
+          "output_tokens": 269,
+          "reasoning_tokens": 0,
+          "elapsed": 3.606793100014329,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 48,
+          "cache_key": "a2de8a280bb83d63b41f2676e450ae331e8a32164f5a4f3eefd47daba5a92826",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156699.668242,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+            "tier": "cheap"
+          },
+          "started": 1796156699.6704443,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00036",
+          "input_tokens": 1432,
+          "output_tokens": 242,
+          "reasoning_tokens": 0,
+          "elapsed": 3.746871199924499,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 49,
+          "cache_key": "e57e1d4ad7997b0d0e5f6afaf6fa31926372cbe7a0d26c4d9414ce62bb0eb032",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156703.6722434,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+            "tier": "cheap"
+          },
+          "started": 1796156703.6742637,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00031215",
+          "input_tokens": 1433,
+          "output_tokens": 162,
+          "reasoning_tokens": 0,
+          "elapsed": 2.7275260002352297,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 50,
+          "cache_key": "b03e6e82361bf96ade9bfab02a186c648d34a26693f0b13df80041092fa3b8c9",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156706.6347969,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+            "tier": "cheap"
+          },
+          "started": 1796156706.6369417,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00031665",
+          "input_tokens": 1431,
+          "output_tokens": 170,
+          "reasoning_tokens": 0,
+          "elapsed": 3.4793496998026967,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 51,
+          "cache_key": "9d4dbb410c75fd62a36a1b52b5f307a63f0d7dae6634f8c844487a3575d00325",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156710.3899822,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3",
+            "tier": "cheap"
+          },
+          "started": 1796156710.3919244,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00038655",
+          "input_tokens": 1437,
+          "output_tokens": 285,
+          "reasoning_tokens": 0,
+          "elapsed": 4.129114199895412,
+          "error": null,
+          "reserve_usd": 0.036096
+        }
+      ],
+      "cache_hits": []
+    },
+    "usage": {
+      "attempts": 10,
+      "cache_hits": 0,
+      "retries": 0,
+      "failed_calls": 0,
+      "p50_latency_s": 3.1204964502248913,
+      "p95_latency_s": 4.129114199895412,
+      "input_tokens": 14398,
+      "output_tokens": 1983,
+      "reasoning_tokens": 0
+    },
+    "replay_verified": true,
+    "protocol_sha256": "ee7a3de2421968edee8f6129da72cb99d5b3cb14795b450256b8fdcbf95d1283",
+    "config_sha256": "43f6c5f0bb4431a1cb7efc58a43e1b6bd8e641c06f8e984ed8c499b0e4653e1c",
+    "code_sha256": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c"
+  },
+  {
+    "variant": "P0",
+    "domain": "maison",
+    "split": "dev",
+    "phase": "pilot",
+    "regime": "common",
+    "cache_mode": "warm",
+    "replicate": "",
+    "case_ids": [
+      "q-a850d019ec395708",
+      "q-767121db9c947bcc",
+      "q-3d62ded5454ca761",
+      "q-4357df07be519e49",
+      "q-14deba6737520b7e",
+      "q-4dd25b1cc5c5a509",
+      "q-ac9e82cc52ed68c7",
+      "q-42c713dddabb821b",
+      "q-e243a8b03d8f6e91",
+      "q-dce078b729a14f45"
+    ],
+    "metrics": {
+      "criteria": {
+        "overall": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 16,
+          "support": 16,
+          "predicted": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "per_kind": {
+          "covered": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "support": 5,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "missing_value": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "missing_attribute": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "support": 5,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "derivable": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "support": 4,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "unresolved": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 0,
+            "support": 0,
+            "predicted": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "opportunities": {
+        "overall": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "support": 6,
+          "predicted": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "per_kind": {
+          "missing_value": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "missing_attribute": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "derivable": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "assignments": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 83,
+        "support": 83,
+        "predicted": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "coverage": {
+        "requests": 10,
+        "requests_with_rows": 10,
+        "requests_with_concrete_rows": 0,
+        "requests_with_only_abstentions": 10,
+        "request_concrete_rate": 0.0,
+        "abstention_rows": 10,
+        "concrete_gold": 16,
+        "concrete_matched": 0
+      },
+      "failures": {
+        "reported_errors": 10,
+        "error_requests": [
+          "q-14deba6737520b7e",
+          "q-3d62ded5454ca761",
+          "q-42c713dddabb821b",
+          "q-4357df07be519e49",
+          "q-4dd25b1cc5c5a509",
+          "q-767121db9c947bcc",
+          "q-a850d019ec395708",
+          "q-ac9e82cc52ed68c7",
+          "q-dce078b729a14f45",
+          "q-e243a8b03d8f6e91"
+        ],
+        "requests_without_rows": [],
+        "malformed_packets": {},
+        "rejected": {
+          "criteria": {
+            "unexpected_fact": 10
+          },
+          "opportunities": {},
+          "assignments": {}
+        },
+        "duplicates": {
+          "criteria": 0,
+          "opportunities": 0,
+          "assignments": 0
+        }
+      },
+      "exact_evidence": {
+        "criteria": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 16,
+          "support": 16,
+          "predicted": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "assignments": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 83,
+          "support": 83,
+          "predicted": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "evidence": {
+        "criteria": {
+          "before": {
+            "valid": 0,
+            "total": 0,
+            "rate": 0.0
+          },
+          "after": {
+            "valid": 0,
+            "total": 0,
+            "rate": 0.0
+          },
+          "rejected": 0
+        },
+        "assignments": {
+          "before": {
+            "valid": 0,
+            "total": 0,
+            "rate": 0.0
+          },
+          "after": {
+            "valid": 0,
+            "total": 0,
+            "rate": 0.0
+          },
+          "rejected": 0
+        }
+      },
+      "by_family": {
+        "poele": {
+          "criteria": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 8,
+            "support": 8,
+            "predicted": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "opportunities": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "support": 3,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "assignments": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 40,
+            "support": 40,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "rideau": {
+          "criteria": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 8,
+            "support": 8,
+            "predicted": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "opportunities": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "support": 3,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "assignments": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 43,
+            "support": 43,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "macro_family": {
+        "criteria": {
+          "families": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "opportunities": {
+          "families": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "assignments": {
+          "families": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "family_bootstrap_95": {
+        "samples": 1000,
+        "seed": 20261201,
+        "families": 2,
+        "intervals": {
+          "criteria": {
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ],
+            "f1": [
+              0.0,
+              0.0
+            ]
+          },
+          "opportunities": {
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ],
+            "f1": [
+              0.0,
+              0.0
+            ]
+          },
+          "assignments": {
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ],
+            "f1": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "stats": {
+      "wall_seconds": 40.210939900018275,
+      "cpu_seconds": 1.953125,
+      "memory_peak_bytes": 297430,
+      "memory_measurement": "tracemalloc peak Python allocations"
+    },
+    "billing": {
+      "billed_usd": 0.0037242,
+      "known_billed_usd": 0.0037242,
+      "unknown_cost_calls": 0,
+      "receipts": [
+        {
+          "id": 52,
+          "cache_key": "35de471e7ea1658a41cc513085218d70e5b718b7d94a5340e57ab30340f3431e",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156714.8410778,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+            "tier": "cheap"
+          },
+          "started": 1796156714.8434036,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.000339",
+          "input_tokens": 1524,
+          "output_tokens": 184,
+          "reasoning_tokens": 0,
+          "elapsed": 3.05325959995389,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 53,
+          "cache_key": "b338bd5efd1e773f5e2e0311cb114713a2724f947f1018c44824f57c40d124e6",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156718.234304,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+            "tier": "cheap"
+          },
+          "started": 1796156718.2365365,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00033045",
+          "input_tokens": 1543,
+          "output_tokens": 165,
+          "reasoning_tokens": 0,
+          "elapsed": 2.7032631998881698,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 54,
+          "cache_key": "5720696a393595b70d7ba37718bf2faa0157d489defca48af3e99288fd68e004",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156721.4406388,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+            "tier": "cheap"
+          },
+          "started": 1796156721.4431076,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00034155",
+          "input_tokens": 1529,
+          "output_tokens": 187,
+          "reasoning_tokens": 0,
+          "elapsed": 2.99886819999665,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 55,
+          "cache_key": "871bd10f6bc3c9243fcbad77a19b8c0ccc8266ac935e168294d3d5ce2c922407",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156724.6443696,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+            "tier": "cheap"
+          },
+          "started": 1796156724.6468003,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00044895",
+          "input_tokens": 1549,
+          "output_tokens": 361,
+          "reasoning_tokens": 0,
+          "elapsed": 4.672761599998921,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 56,
+          "cache_key": "20ff131b6d2778312f13c3f9c076037e11fe9ce0081ea85f3bf285e3fd6d7aa8",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156729.6299067,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+            "tier": "cheap"
+          },
+          "started": 1796156729.6334746,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.0004179",
+          "input_tokens": 1554,
+          "output_tokens": 308,
+          "reasoning_tokens": 0,
+          "elapsed": 4.22911490034312,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 57,
+          "cache_key": "a66cce51f13c211d17e6e42d106e3fccaf2f091b7ba9178c216fde1ed16373cf",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156734.1574633,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+            "tier": "cheap"
+          },
+          "started": 1796156734.1595788,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.0003531",
+          "input_tokens": 1542,
+          "output_tokens": 203,
+          "reasoning_tokens": 0,
+          "elapsed": 3.4775517997331917,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 58,
+          "cache_key": "360e820cca4b0cd082e8ee0183dd2903091c8b866c4d4fc5758ea660a96b9b06",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156737.9101105,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+            "tier": "cheap"
+          },
+          "started": 1796156737.9123538,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00035115",
+          "input_tokens": 1553,
+          "output_tokens": 197,
+          "reasoning_tokens": 0,
+          "elapsed": 3.432802800089121,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 59,
+          "cache_key": "d19439fdc9e1e00eeb365bda58c9acd01e4966943ae0c5159c9c7aa2c2c3e0c9",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156741.6185012,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+            "tier": "cheap"
+          },
+          "started": 1796156741.6205673,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.0003396",
+          "input_tokens": 1536,
+          "output_tokens": 182,
+          "reasoning_tokens": 0,
+          "elapsed": 3.1932806000113487,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 60,
+          "cache_key": "cfc0c7ff8d799a125e242316a6372df702359bc3c00750c42daf339e3105c466",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156745.1189427,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+            "tier": "cheap"
+          },
+          "started": 1796156745.121127,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00031725",
+          "input_tokens": 1527,
+          "output_tokens": 147,
+          "reasoning_tokens": 0,
+          "elapsed": 2.5944953998550773,
+          "error": null,
+          "reserve_usd": 0.036096
+        },
+        {
+          "id": 61,
+          "cache_key": "7a3dcee812c03c1d095c1e9114aa5b625167455ce932554c12b0fcd27a72e574",
+          "stage": "p0_semantic_review",
+          "mode": "warm",
+          "state": "success",
+          "price": {
+            "checked_at": 1796156747.9745574,
+            "endpoint": "openai",
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096,
+            "model": "openai/gpt-4o-mini-2024-07-18",
+            "model_id": "openai/gpt-4o-mini-2024-07-18",
+            "price_ceiling_per_million": [
+              "0.25",
+              "1"
+            ],
+            "prompt_version": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+            "provider_name": "OpenAI",
+            "rates_usd_per_unit": {
+              "completion": "6E-7",
+              "discount": "0",
+              "input_cache_read": "7.5E-8",
+              "prompt": "1.5E-7"
+            },
+            "source_hash": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b",
+            "tier": "cheap"
+          },
+          "started": 1796156747.9768481,
+          "retry_of": null,
+          "reserve": 36096000,
+          "billed": "0.00048525",
+          "input_tokens": 1539,
+          "output_tokens": 424,
+          "reasoning_tokens": 0,
+          "elapsed": 6.725286399945617,
+          "error": null,
+          "reserve_usd": 0.036096
+        }
+      ],
+      "cache_hits": []
+    },
+    "usage": {
+      "attempts": 10,
+      "cache_hits": 0,
+      "retries": 0,
+      "failed_calls": 0,
+      "p50_latency_s": 3.313041700050235,
+      "p95_latency_s": 6.725286399945617,
+      "input_tokens": 15396,
+      "output_tokens": 2358,
+      "reasoning_tokens": 0
+    },
+    "replay_verified": true,
+    "protocol_sha256": "ee7a3de2421968edee8f6129da72cb99d5b3cb14795b450256b8fdcbf95d1283",
+    "config_sha256": "43f6c5f0bb4431a1cb7efc58a43e1b6bd8e641c06f8e984ed8c499b0e4653e1c",
+    "code_sha256": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c"
+  }
+]

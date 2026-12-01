@@ -1,0 +1,4055 @@
+{
+  "assignments": [
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "product_id": "1cb60e833cd84309",
+      "quote": "Sleeves supplied: 1",
+      "record_id": "doc-1cb60e833cd84309",
+      "start": 49,
+      "value": "1"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "product_id": "e01d3a568c49db19",
+      "quote": "Each carton holds three identical roller sleeves.",
+      "record_id": "doc-e01d3a568c49db19",
+      "start": 36,
+      "value": "3"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "product_id": "94376fcfef6b666e",
+      "quote": "Each carton holds three identical roller sleeves.",
+      "record_id": "doc-94376fcfef6b666e",
+      "start": 36,
+      "value": "3"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "product_id": "e227a956262725ef",
+      "quote": "Each carton holds three identical roller sleeves.",
+      "record_id": "doc-e227a956262725ef",
+      "start": 36,
+      "value": "3"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "product_id": "b6aa98fc435050c0",
+      "quote": "Sleeves supplied: 3",
+      "record_id": "doc-b6aa98fc435050c0",
+      "start": 18,
+      "value": "3"
+    },
+    {
+      "end": 43,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "product_id": "fa9f33f8c54b72be",
+      "quote": "Maximum tape length: 3 m",
+      "record_id": "doc-fa9f33f8c54b72be",
+      "start": 24,
+      "value": "3 m"
+    },
+    {
+      "end": 43,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "product_id": "5b24aed075c18a08",
+      "quote": "The tape extends to 3 metres.",
+      "record_id": "doc-5b24aed075c18a08",
+      "start": 24,
+      "value": "3 m"
+    },
+    {
+      "end": 43,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "product_id": "e6f1067a2d3ad5b6",
+      "quote": "The tape extends to 3 metres.",
+      "record_id": "supplier-e6f1067a2d3ad5b6",
+      "start": 24,
+      "value": "3 metres"
+    },
+    {
+      "end": 43,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "product_id": "68dca248fe53e913",
+      "quote": "The tape extends to 3 metres.",
+      "record_id": "supplier-68dca248fe53e913",
+      "start": 24,
+      "value": "3 metres"
+    }
+  ],
+  "case_ids": [
+    "q-f1284ae8a415859c",
+    "q-c395c4011a82698b",
+    "q-2ca96eb006d56f23",
+    "q-e8312ed1f9fca1ac",
+    "q-01fde03233063105",
+    "q-92a1c81a9f9b3b12",
+    "q-2589be8af359dfc7",
+    "q-426b9daedd4fc4a0",
+    "q-3601500bb111e1e0",
+    "q-88f996fcea2a17d0",
+    "q-2f6e0636739f03d3",
+    "q-2c7670ac593bb6fa",
+    "q-0a120d35644d2479",
+    "q-f5ec66223c55b991",
+    "q-7edde4df49f23fe1",
+    "q-b68c850a7d886e5e",
+    "q-5897327d673b3122",
+    "q-b41fcf58a3cf5e2e",
+    "q-2ef9e6bbd464dfd8",
+    "q-7828a52f75c8c75b",
+    "q-c62322ec6163fc36",
+    "q-6640a4799f91ffca",
+    "q-32556159d57b4779",
+    "q-357e2461c83ddcff",
+    "q-bf5a464cfd009ce4",
+    "q-c69bd6f087fe5ce2",
+    "q-692b1bd0db8edd50",
+    "q-5e8b94af1eac32ee",
+    "q-bb067f9848e21e34",
+    "q-b4d41a9211f12c82",
+    "q-d90d7c8212ab1ec7",
+    "q-f132434fb95a3cf8",
+    "q-140be1a00f585428",
+    "q-dcd097f71256273e",
+    "q-76d5af7806641aaf",
+    "q-24de83ccc0539d76",
+    "q-fd92d1d8a0734eca",
+    "q-b585aba54df7f389",
+    "q-d70402d2924c5612",
+    "q-a2697f9b3fecdcde",
+    "q-2f7bccca78a89757",
+    "q-81906803141fdba3",
+    "q-fef7afc40610b026",
+    "q-6d36403dd3fd88a3",
+    "q-94de0d9a2c56b6e7",
+    "q-7f691de84f3cd8c5",
+    "q-193dbdd7c7adc1ab",
+    "q-9812061486db4137",
+    "q-60d4750c585c993f",
+    "q-4adc5d3f59c417a7",
+    "q-2326db2ed184fcc1",
+    "q-762fa84511a7538a",
+    "q-fece666fe08ba9ab",
+    "q-f9eddeb9d0440778",
+    "q-9fe02cb439d079e0",
+    "q-2cdb3513722d3400",
+    "q-62a39fd67cf8bdbd",
+    "q-dcfbb785ee7afb58",
+    "q-2f03ffdd62f764c1",
+    "q-dfad3074d80f65e5",
+    "q-e0a0cc1dd27a2b87",
+    "q-dd5628d5a7213fe7",
+    "q-39aa551ea92c39f3",
+    "q-11597445b18d7f7c",
+    "q-558410ad12712862",
+    "q-9d93b181f06b2789",
+    "q-cf4bc77f29cb7e2f",
+    "q-407593ce135b7433",
+    "q-81212ff5abdd9d3f",
+    "q-43ad62859f2bc0be",
+    "q-f1b433cca3518bf5",
+    "q-52ffab942e56659c",
+    "q-901542d1e5e80a0b",
+    "q-4671a1be5d0be02f",
+    "q-64b20c0f49c1b5c9",
+    "q-2b6451e2ea2fe989",
+    "q-1d4a98c11e4e5895",
+    "q-fdbcec274159a1a3",
+    "q-347d5ced45af6497",
+    "q-2fb5fad96bd1e7f3",
+    "q-9925f14ca64c8f33",
+    "q-3b31cbd865bd60c9",
+    "q-f39cdea25481a02a",
+    "q-f9c68e0e9b27bb1e",
+    "q-221fc39bed4f901d",
+    "q-d1bee17fa48e0678",
+    "q-ecdddcd18c3f18b6",
+    "q-fdf3f59ec715cb24",
+    "q-bf777a410b1eaa95",
+    "q-b7161f78916935b1",
+    "q-4ae11acf535dc325",
+    "q-2ef349e8b5e5d44d",
+    "q-b94cf0461f92d0a3",
+    "q-027f2fcfceb2d87a",
+    "q-639feb10b14f7fcb",
+    "q-d3eb6220229365cf",
+    "q-8ea993b4b0cad7de",
+    "q-adeaa2ff5097df2b",
+    "q-79fce22d9d8565e6",
+    "q-ceba81f3759574a1"
+  ],
+  "case_set_sha256": "3c669ddc07fc0addcbaff3643b769f716fd86fafa956cc74ae9a521f95b9fec1",
+  "criteria": [
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: single-use",
+      "request_id": "q-c395c4011a82698b",
+      "start": 43,
+      "value": "single-use"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "nap_length",
+      "kind": "covered",
+      "quote": "Nap length: 18 mm",
+      "request_id": "q-e8312ed1f9fca1ac",
+      "start": 36,
+      "value": "18 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: washable",
+      "request_id": "q-e8312ed1f9fca1ac",
+      "start": 0,
+      "value": "washable"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Sleeve width: 100 mm",
+      "request_id": "q-92a1c81a9f9b3b12",
+      "start": 16,
+      "value": "100 mm"
+    },
+    {
+      "end": 103,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 4 mm",
+      "request_id": "q-92a1c81a9f9b3b12",
+      "start": 16,
+      "value": "4 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_supplied",
+      "kind": "covered",
+      "quote": "Sleeves supplied: 1",
+      "request_id": "q-426b9daedd4fc4a0",
+      "start": 50,
+      "value": "1"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_supplied",
+      "kind": "covered",
+      "quote": "Sleeves supplied: 3",
+      "request_id": "q-426b9daedd4fc4a0",
+      "start": 50,
+      "value": "3"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 4 mm",
+      "request_id": "q-88f996fcea2a17d0",
+      "start": 73,
+      "value": "4 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Its working face spans 230 mm.",
+      "request_id": "q-88f996fcea2a17d0",
+      "start": 56,
+      "value": "230 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "family",
+      "kind": "covered",
+      "quote": "paint_roller_sleeves",
+      "request_id": "q-f5ec66223c55b991",
+      "start": 0,
+      "value": "paint_roller_sleeves"
+    },
+    {
+      "end": 37,
+      "family": "paint_roller_sleeves",
+      "key": "category",
+      "kind": "covered",
+      "quote": "diy",
+      "request_id": "q-f5ec66223c55b991",
+      "start": 0,
+      "value": "diy"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "cover_material",
+      "kind": "unresolved",
+      "quote": "Woven polyester roller sleeve (Paint roller sleeves)",
+      "request_id": "q-f5ec66223c55b991",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: washable",
+      "request_id": "q-b68c850a7d886e5e",
+      "start": 36,
+      "value": "washable"
+    },
+    {
+      "end": 61,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 18 mm",
+      "request_id": "q-b68c850a7d886e5e",
+      "start": 24,
+      "value": "18 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Sleeve width: 180 mm",
+      "request_id": "q-b41fcf58a3cf5e2e",
+      "start": 16,
+      "value": "180 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 4 mm",
+      "request_id": "q-b41fcf58a3cf5e2e",
+      "start": 0,
+      "value": "4 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "covered",
+      "quote": "Sleeves supplied: 1",
+      "request_id": "q-7828a52f75c8c75b",
+      "start": 0,
+      "value": "1"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "covered",
+      "quote": "Sleeves supplied: 3",
+      "request_id": "q-7828a52f75c8c75b",
+      "start": 0,
+      "value": "3"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "cover_material",
+      "kind": "covered",
+      "quote": "roller cover made of foam",
+      "request_id": "q-6640a4799f91ffca",
+      "start": 36,
+      "value": "foam"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Roller cover with 18 mm pile",
+      "request_id": "q-6640a4799f91ffca",
+      "start": 61,
+      "value": "18 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "nap_length",
+      "kind": "covered",
+      "quote": "Nap length: 12 mm",
+      "request_id": "q-357e2461c83ddcff",
+      "start": 54,
+      "value": "12 mm"
+    },
+    {
+      "end": 118,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "The maker rates this cover for washing between jobs.",
+      "request_id": "q-357e2461c83ddcff",
+      "start": 92,
+      "value": "washable"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: diy",
+      "request_id": "q-c69bd6f087fe5ce2",
+      "start": 0,
+      "value": "diy"
+    },
+    {
+      "end": 103,
+      "family": "paint_roller_sleeves",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: paint_roller_sleeves",
+      "request_id": "q-c69bd6f087fe5ce2",
+      "start": 0,
+      "value": "paint_roller_sleeves"
+    },
+    {
+      "end": 118,
+      "family": "paint_roller_sleeves",
+      "key": "category_labels",
+      "kind": "covered",
+      "quote": "category_labels: {\"paint_roller_sleeves\":\"Paint roller sleeves\"}",
+      "request_id": "q-c69bd6f087fe5ce2",
+      "start": 0,
+      "value": "Paint roller sleeves"
+    },
+    {
+      "end": 134,
+      "family": "paint_roller_sleeves",
+      "key": "demand_unit",
+      "kind": "covered",
+      "quote": "demand_unit: sampled_queries",
+      "request_id": "q-c69bd6f087fe5ce2",
+      "start": 0,
+      "value": "sampled_queries"
+    },
+    {
+      "end": 157,
+      "family": "paint_roller_sleeves",
+      "key": "observation_period",
+      "kind": "covered",
+      "quote": "observation_period: synthetic",
+      "request_id": "q-c69bd6f087fe5ce2",
+      "start": 0,
+      "value": "synthetic"
+    },
+    {
+      "end": 174,
+      "family": "paint_roller_sleeves",
+      "key": "synthetic",
+      "kind": "covered",
+      "quote": "synthetic: true",
+      "request_id": "q-c69bd6f087fe5ce2",
+      "start": 0,
+      "value": "true"
+    },
+    {
+      "end": 197,
+      "family": "paint_roller_sleeves",
+      "key": "version",
+      "kind": "covered",
+      "quote": "version: experiment-v3",
+      "request_id": "q-c69bd6f087fe5ce2",
+      "start": 0,
+      "value": "experiment-v3"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: single-use",
+      "request_id": "q-5e8b94af1eac32ee",
+      "start": 49,
+      "value": "single-use"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Sleeve width: 100 mm",
+      "request_id": "q-f132434fb95a3cf8",
+      "start": 16,
+      "value": "100 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "covered",
+      "quote": "There is one roller sleeve in the packet.",
+      "request_id": "q-f132434fb95a3cf8",
+      "start": 0,
+      "value": "1"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: diy",
+      "request_id": "q-dcd097f71256273e",
+      "start": 0,
+      "value": "diy"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: paint_roller_sleeves",
+      "request_id": "q-dcd097f71256273e",
+      "start": 0,
+      "value": "paint_roller_sleeves"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "count",
+      "kind": "covered",
+      "quote": "count: 1",
+      "request_id": "q-dcd097f71256273e",
+      "start": 0,
+      "value": "1"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "date",
+      "kind": "covered",
+      "quote": "date: 2026-09-15",
+      "request_id": "q-dcd097f71256273e",
+      "start": 0,
+      "value": "2026-09-15"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "query_class",
+      "kind": "covered",
+      "quote": "query_class: paint_roller_sleeves",
+      "request_id": "q-dcd097f71256273e",
+      "start": 0,
+      "value": "paint_roller_sleeves"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "role",
+      "kind": "covered",
+      "quote": "role: demand",
+      "request_id": "q-dcd097f71256273e",
+      "start": 0,
+      "value": "demand"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "text",
+      "kind": "covered",
+      "quote": "text: Can I buy just one roller sleeve?; Foam paint roller sleeve (Paint roller sleeves)",
+      "request_id": "q-dcd097f71256273e",
+      "start": 0,
+      "value": "Can I buy just one roller sleeve?; Foam paint roller sleeve (Paint roller sleeves)"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-dcd097f71256273e",
+      "start": 0,
+      "value": "1"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-dcd097f71256273e",
+      "start": 0,
+      "value": "single-use"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 4 mm",
+      "request_id": "q-24de83ccc0539d76",
+      "start": 73,
+      "value": "4 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Sleeve width: 180 mm",
+      "request_id": "q-24de83ccc0539d76",
+      "start": 56,
+      "value": "180 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Sleeve width: 230 mm",
+      "request_id": "q-b585aba54df7f389",
+      "start": 16,
+      "value": "230 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "missing_value",
+      "quote": "Can you point me to a paint roller cover that measures 230 millimetres across?",
+      "request_id": "q-b585aba54df7f389",
+      "start": 56,
+      "value": "230 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "derivable",
+      "quote": "Its working face spans 230 mm.",
+      "request_id": "q-b585aba54df7f389",
+      "start": 16,
+      "value": "230 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "cover_material",
+      "kind": "covered",
+      "quote": "Cover material: woven polyester",
+      "request_id": "q-a2697f9b3fecdcde",
+      "start": 66,
+      "value": "woven polyester"
+    },
+    {
+      "end": 118,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Its working face spans 230 mm.",
+      "request_id": "q-a2697f9b3fecdcde",
+      "start": 56,
+      "value": "230 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: washable",
+      "request_id": "q-81906803141fdba3",
+      "start": 43,
+      "value": "washable"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: single-use",
+      "request_id": "q-81906803141fdba3",
+      "start": 43,
+      "value": "single-use"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Sleeve width: 100 mm",
+      "request_id": "q-81906803141fdba3",
+      "start": 18,
+      "value": "100 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Sleeve width: 180 mm",
+      "request_id": "q-81906803141fdba3",
+      "start": 18,
+      "value": "180 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Sleeve width: 230 mm",
+      "request_id": "q-81906803141fdba3",
+      "start": 18,
+      "value": "230 mm"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Sleeve width: 180 mm",
+      "request_id": "q-6d36403dd3fd88a3",
+      "start": 16,
+      "value": "180 mm"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "missing_value",
+      "quote": "Roller cover to fit a 180 mm frame",
+      "request_id": "q-6d36403dd3fd88a3",
+      "start": 0,
+      "value": "180 mm"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "derivable",
+      "quote": "Sleeve width: 180 mm",
+      "request_id": "q-6d36403dd3fd88a3",
+      "start": 16,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-6d36403dd3fd88a3",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "covered",
+      "quote": "Multipack of paint roller covers",
+      "request_id": "q-7f691de84f3cd8c5",
+      "start": 36,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Which roller cover can I clean and use on another job?",
+      "request_id": "q-7f691de84f3cd8c5",
+      "start": 66,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-7f691de84f3cd8c5",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: single-use",
+      "request_id": "q-9812061486db4137",
+      "start": 73,
+      "value": "single-use"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 4 mm",
+      "request_id": "q-9812061486db4137",
+      "start": 43,
+      "value": "4 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "unresolved",
+      "quote": "Sleeve width: 100 mm",
+      "request_id": "q-9812061486db4137",
+      "start": 27,
+      "value": "100 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "unresolved",
+      "quote": "Sleeve width: 180 mm",
+      "request_id": "q-9812061486db4137",
+      "start": 27,
+      "value": "180 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "unresolved",
+      "quote": "Sleeve width: 230 mm",
+      "request_id": "q-9812061486db4137",
+      "start": 27,
+      "value": "230 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "nap_length",
+      "kind": "covered",
+      "quote": "Nap length: 12 mm",
+      "request_id": "q-4adc5d3f59c417a7",
+      "start": 54,
+      "value": "12 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: single-use",
+      "request_id": "q-4adc5d3f59c417a7",
+      "start": 68,
+      "value": "single-use"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: diy",
+      "request_id": "q-762fa84511a7538a",
+      "start": 0,
+      "value": "diy"
+    },
+    {
+      "end": 103,
+      "family": "paint_roller_sleeves",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: paint_roller_sleeves",
+      "request_id": "q-762fa84511a7538a",
+      "start": 0,
+      "value": "paint_roller_sleeves"
+    },
+    {
+      "end": 118,
+      "family": "paint_roller_sleeves",
+      "key": "query_class",
+      "kind": "covered",
+      "quote": "query_class: paint_roller_sleeves",
+      "request_id": "q-762fa84511a7538a",
+      "start": 0,
+      "value": "paint_roller_sleeves"
+    },
+    {
+      "end": 138,
+      "family": "paint_roller_sleeves",
+      "key": "text",
+      "kind": "covered",
+      "quote": "text: I've still got the frame. Which cover fits it? | Paint roller sleeves",
+      "request_id": "q-762fa84511a7538a",
+      "start": 0,
+      "value": "I've still got the frame. Which cover fits it? | Paint roller sleeves"
+    },
+    {
+      "end": 124,
+      "family": "paint_roller_sleeves",
+      "key": "demand_unit",
+      "kind": "covered",
+      "quote": "demand_unit: sampled_queries",
+      "request_id": "q-762fa84511a7538a",
+      "start": 0,
+      "value": "sampled_queries"
+    },
+    {
+      "end": 10,
+      "family": "paint_roller_sleeves",
+      "key": "date",
+      "kind": "covered",
+      "quote": "date: 2026-09-15",
+      "request_id": "q-762fa84511a7538a",
+      "start": 0,
+      "value": "2026-09-15"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: single-use",
+      "request_id": "q-f9eddeb9d0440778",
+      "start": 66,
+      "value": "single-use"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: washable",
+      "request_id": "q-f9eddeb9d0440778",
+      "start": 66,
+      "value": "washable"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 18 mm",
+      "request_id": "q-f9eddeb9d0440778",
+      "start": 27,
+      "value": "18 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 12 mm",
+      "request_id": "q-f9eddeb9d0440778",
+      "start": 27,
+      "value": "12 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "nap_length",
+      "kind": "covered",
+      "quote": "Nap length: 18 mm",
+      "request_id": "q-2cdb3513722d3400",
+      "start": 56,
+      "value": "18 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "nap_length",
+      "kind": "missing_value",
+      "quote": "Nap length: 18 mm",
+      "request_id": "q-2cdb3513722d3400",
+      "start": 56,
+      "value": "18 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "nap_length",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-2cdb3513722d3400",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 56,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Sleeve width: 100 mm",
+      "request_id": "q-dcfbb785ee7afb58",
+      "start": 18,
+      "value": "100 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 18 mm",
+      "request_id": "q-dcfbb785ee7afb58",
+      "start": 18,
+      "value": "18 mm"
+    },
+    {
+      "end": 56,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "covered",
+      "quote": "Paint roller cover sold individually",
+      "request_id": "q-dfad3074d80f65e5",
+      "start": 30,
+      "value": "1"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_value",
+      "quote": "Foam paint roller sleeve",
+      "request_id": "q-dfad3074d80f65e5",
+      "start": 0,
+      "value": "washable"
+    },
+    {
+      "end": 0,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-dfad3074d80f65e5",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 4 mm",
+      "request_id": "q-dd5628d5a7213fe7",
+      "start": 73,
+      "value": "4 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "missing_value",
+      "quote": "Nap length: 4 mm",
+      "request_id": "q-dd5628d5a7213fe7",
+      "start": 73,
+      "value": "4 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "derivable",
+      "quote": "Nap length: 4 mm",
+      "request_id": "q-dd5628d5a7213fe7",
+      "start": 73,
+      "value": "4 mm"
+    },
+    {
+      "end": 103,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Sleeve width: 230 mm",
+      "request_id": "q-11597445b18d7f7c",
+      "start": 18,
+      "value": "230 mm"
+    },
+    {
+      "end": 103,
+      "family": "paint_roller_sleeves",
+      "key": "cover_material",
+      "kind": "covered",
+      "quote": "Cover material: woven polyester",
+      "request_id": "q-11597445b18d7f7c",
+      "start": 66,
+      "value": "woven polyester"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "cover_material",
+      "kind": "covered",
+      "quote": "Cover material: woven polyester",
+      "request_id": "q-9d93b181f06b2789",
+      "start": 54,
+      "value": "woven polyester"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 4 mm",
+      "request_id": "q-9d93b181f06b2789",
+      "start": 73,
+      "value": "4 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: washable",
+      "request_id": "q-407593ce135b7433",
+      "start": 36,
+      "value": "washable"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_value",
+      "quote": "Sleeve washability: washable",
+      "request_id": "q-407593ce135b7433",
+      "start": 36,
+      "value": "washable"
+    },
+    {
+      "end": 0,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-407593ce135b7433",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Roller cover to fit a 180 mm frame",
+      "request_id": "q-43ad62859f2bc0be",
+      "start": 36,
+      "value": "180 mm"
+    },
+    {
+      "end": 116,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_value",
+      "quote": "Do you sell roller sleeves meant to be discarded after the job?",
+      "request_id": "q-43ad62859f2bc0be",
+      "start": 83,
+      "value": "single-use"
+    },
+    {
+      "end": 0,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-43ad62859f2bc0be",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 103,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "short-nap roller sleeve with four millimetres of pile",
+      "request_id": "q-52ffab942e56659c",
+      "start": 66,
+      "value": "4 mm"
+    },
+    {
+      "end": 103,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "missing_value",
+      "quote": "Multipack of paint roller covers",
+      "request_id": "q-52ffab942e56659c",
+      "start": 39,
+      "value": "multiple"
+    },
+    {
+      "end": 103,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "unresolved",
+      "quote": "short-nap roller sleeve with four millimetres of pile",
+      "request_id": "q-52ffab942e56659c",
+      "start": 66,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "family",
+      "kind": "covered",
+      "quote": "paint_roller_sleeves",
+      "request_id": "q-4671a1be5d0be02f",
+      "start": 0,
+      "value": "paint_roller_sleeves"
+    },
+    {
+      "end": 29,
+      "family": "paint_roller_sleeves",
+      "key": "category",
+      "kind": "covered",
+      "quote": "diy",
+      "request_id": "q-4671a1be5d0be02f",
+      "start": 0,
+      "value": "diy"
+    },
+    {
+      "end": 39,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_value",
+      "quote": "Foam paint roller sleeve",
+      "request_id": "q-4671a1be5d0be02f",
+      "start": 0,
+      "value": "washable"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_value",
+      "quote": "Foam paint roller sleeve",
+      "request_id": "q-4671a1be5d0be02f",
+      "start": 0,
+      "value": "single-use"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "unresolved",
+      "quote": "Foam paint roller sleeve",
+      "request_id": "q-4671a1be5d0be02f",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 12 mm",
+      "request_id": "q-2b6451e2ea2fe989",
+      "start": 73,
+      "value": "12 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: single-use",
+      "request_id": "q-2b6451e2ea2fe989",
+      "start": 84,
+      "value": "single-use"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "covered",
+      "quote": "The box contains exactly one cover.",
+      "request_id": "q-2b6451e2ea2fe989",
+      "start": 56,
+      "value": "1"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "blade_lock",
+      "kind": "unresolved",
+      "quote": "Is there one with a better hook on the end?",
+      "request_id": "q-fdbcec274159a1a3",
+      "start": 36,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "hook",
+      "kind": "missing_attribute",
+      "quote": "Is there one with a better hook on the end?",
+      "request_id": "q-fdbcec274159a1a3",
+      "start": 36,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: single-use",
+      "request_id": "q-2fb5fad96bd1e7f3",
+      "start": 49,
+      "value": "single-use"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "covered",
+      "quote": "The box contains exactly one cover.",
+      "request_id": "q-2fb5fad96bd1e7f3",
+      "start": 0,
+      "value": "1"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 18 mm",
+      "request_id": "q-3b31cbd865bd60c9",
+      "start": 36,
+      "value": "18 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "cover_material",
+      "kind": "covered",
+      "quote": "Cover material: woven polyester",
+      "request_id": "q-3b31cbd865bd60c9",
+      "start": 0,
+      "value": "woven polyester"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Sleeve width: 100 mm",
+      "request_id": "q-f9c68e0e9b27bb1e",
+      "start": 15,
+      "value": "100 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "cover_material",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-f9c68e0e9b27bb1e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-f9c68e0e9b27bb1e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-f9c68e0e9b27bb1e",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_supplied",
+      "kind": "covered",
+      "quote": "Sleeves supplied: 1",
+      "request_id": "q-d1bee17fa48e0678",
+      "start": 50,
+      "value": "1"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_supplied",
+      "kind": "covered",
+      "quote": "Sleeves supplied: 3",
+      "request_id": "q-d1bee17fa48e0678",
+      "start": 50,
+      "value": "3"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 4 mm",
+      "request_id": "q-fdf3f59ec715cb24",
+      "start": 54,
+      "value": "4 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "missing_value",
+      "quote": "Nap length: 4 mm",
+      "request_id": "q-fdf3f59ec715cb24",
+      "start": 54,
+      "value": "4 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "missing_value",
+      "quote": "Which roller cover is 100 millimetres across?",
+      "request_id": "q-fdf3f59ec715cb24",
+      "start": 56,
+      "value": "100 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "230 mm wide roller sleeve",
+      "request_id": "q-b7161f78916935b1",
+      "start": 36,
+      "value": "230 mm"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_value",
+      "quote": "roller cover made of foam",
+      "request_id": "q-b7161f78916935b1",
+      "start": 61,
+      "value": "washable"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_value",
+      "quote": "roller cover made of foam",
+      "request_id": "q-b7161f78916935b1",
+      "start": 61,
+      "value": "single-use"
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_value",
+      "quote": "roller cover made of foam",
+      "request_id": "q-b7161f78916935b1",
+      "start": 61,
+      "value": "foam"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "family",
+      "kind": "covered",
+      "quote": "paint_roller_sleeves",
+      "request_id": "q-2ef349e8b5e5d44d",
+      "start": 0,
+      "value": "paint_roller_sleeves"
+    },
+    {
+      "end": 3,
+      "family": "paint_roller_sleeves",
+      "key": "category",
+      "kind": "covered",
+      "quote": "diy",
+      "request_id": "q-2ef349e8b5e5d44d",
+      "start": 0,
+      "value": "diy"
+    },
+    {
+      "end": 43,
+      "family": "paint_roller_sleeves",
+      "key": "cover_material",
+      "kind": "missing_value",
+      "quote": "Woven polyester roller sleeve",
+      "request_id": "q-2ef349e8b5e5d44d",
+      "start": 0,
+      "value": "woven polyester"
+    },
+    {
+      "end": 0,
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-2ef349e8b5e5d44d",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Sleeve washability: washable",
+      "request_id": "q-027f2fcfceb2d87a",
+      "start": 36,
+      "value": "washable"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "covered",
+      "quote": "Nap length: 4 mm",
+      "request_id": "q-027f2fcfceb2d87a",
+      "start": 15,
+      "value": "4 mm"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "Roller cover to fit a 180 mm frame",
+      "request_id": "q-d3eb6220229365cf",
+      "start": 36,
+      "value": "180 mm"
+    },
+    {
+      "end": 103,
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "covered",
+      "quote": "Single-use roller covers for one paint job",
+      "request_id": "q-d3eb6220229365cf",
+      "start": 0,
+      "value": "single-use"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "covered",
+      "quote": "Sleeves supplied: 1",
+      "request_id": "q-adeaa2ff5097df2b",
+      "start": 49,
+      "value": "1"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "covered",
+      "quote": "Each carton holds three identical roller sleeves.",
+      "request_id": "q-adeaa2ff5097df2b",
+      "start": 36,
+      "value": "3"
+    },
+    {
+      "end": 66,
+      "family": "paint_roller_sleeves",
+      "key": "cover_material",
+      "kind": "covered",
+      "quote": "roller cover made of foam",
+      "request_id": "q-ceba81f3759574a1",
+      "start": 41,
+      "value": "foam"
+    },
+    {
+      "end": 78,
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "covered",
+      "quote": "230 mm wide roller sleeve",
+      "request_id": "q-ceba81f3759574a1",
+      "start": 54,
+      "value": "230 mm"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: imperial only",
+      "request_id": "q-f1284ae8a415859c",
+      "start": 43,
+      "value": "imperial only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric only",
+      "request_id": "q-f1284ae8a415859c",
+      "start": 43,
+      "value": "metric only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric and imperial",
+      "request_id": "q-f1284ae8a415859c",
+      "start": 43,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Both faces of the blade show measurement graduations.",
+      "request_id": "q-f1284ae8a415859c",
+      "start": 43,
+      "value": "front and rear"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Only the front of the blade has graduations.",
+      "request_id": "q-f1284ae8a415859c",
+      "start": 43,
+      "value": "front only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front only",
+      "request_id": "q-2ca96eb006d56f23",
+      "start": 66,
+      "value": "front only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-2ca96eb006d56f23",
+      "start": 66,
+      "value": "front and rear"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Only the front of the blade has graduations.",
+      "request_id": "q-2ca96eb006d56f23",
+      "start": 66,
+      "value": "front only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Both faces of the blade show measurement graduations.",
+      "request_id": "q-2ca96eb006d56f23",
+      "start": 66,
+      "value": "front and rear"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-01fde03233063105",
+      "start": 56,
+      "value": "manual"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: automatic",
+      "request_id": "q-01fde03233063105",
+      "start": 56,
+      "value": "automatic"
+    },
+    {
+      "end": 61,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 3 m",
+      "request_id": "q-01fde03233063105",
+      "start": 36,
+      "value": "3 m"
+    },
+    {
+      "end": 61,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 5 m",
+      "request_id": "q-01fde03233063105",
+      "start": 36,
+      "value": "5 m"
+    },
+    {
+      "end": 61,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 8 m",
+      "request_id": "q-01fde03233063105",
+      "start": 36,
+      "value": "8 m"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "hook_type",
+      "kind": "unresolved",
+      "quote": "Does the hook at the tip of this tape measure grip magnetically?",
+      "request_id": "q-2589be8af359dfc7",
+      "start": 83,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-2589be8af359dfc7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 5 m",
+      "request_id": "q-3601500bb111e1e0",
+      "start": 36,
+      "value": "5 m"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: imperial only",
+      "request_id": "q-3601500bb111e1e0",
+      "start": 0,
+      "value": "imperial only"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-3601500bb111e1e0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-3601500bb111e1e0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 3 m",
+      "request_id": "q-2f6e0636739f03d3",
+      "start": 36,
+      "value": "3 m"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: automatic",
+      "request_id": "q-2f6e0636739f03d3",
+      "start": 0,
+      "value": "automatic"
+    },
+    {
+      "end": 43,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 5 m",
+      "request_id": "q-0a120d35644d2479",
+      "start": 30,
+      "value": "5 m"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: imperial only",
+      "request_id": "q-0a120d35644d2479",
+      "start": 0,
+      "value": "imperial only"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-0a120d35644d2479",
+      "start": 0,
+      "value": "manual"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front only",
+      "request_id": "q-0a120d35644d2479",
+      "start": 0,
+      "value": "front only"
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-0a120d35644d2479",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "end_hook_type",
+      "kind": "covered",
+      "quote": "end hook type: non-magnetic",
+      "request_id": "q-5897327d673b3122",
+      "start": 43,
+      "value": "non-magnetic"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Both faces of the blade show measurement graduations.",
+      "request_id": "q-5897327d673b3122",
+      "start": 66,
+      "value": "front and rear"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 8 m",
+      "request_id": "q-c62322ec6163fc36",
+      "start": 36,
+      "value": "8 m"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-c62322ec6163fc36",
+      "start": 0,
+      "value": "manual"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: both inches and centimetres appear on the scale.",
+      "request_id": "q-32556159d57b4779",
+      "start": 56,
+      "value": "metric only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: both inches and centimetres appear on the scale.",
+      "request_id": "q-32556159d57b4779",
+      "start": 56,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric only",
+      "request_id": "q-32556159d57b4779",
+      "start": 0,
+      "value": "metric only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: imperial only",
+      "request_id": "q-32556159d57b4779",
+      "start": 0,
+      "value": "imperial only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-32556159d57b4779",
+      "start": 0,
+      "value": "manual"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: automatic",
+      "request_id": "q-32556159d57b4779",
+      "start": 0,
+      "value": "automatic"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-32556159d57b4779",
+      "start": 0,
+      "value": "front and rear"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front only",
+      "request_id": "q-32556159d57b4779",
+      "start": 0,
+      "value": "front only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: rear only",
+      "request_id": "q-32556159d57b4779",
+      "start": 0,
+      "value": "rear only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: none",
+      "request_id": "q-32556159d57b4779",
+      "start": 0,
+      "value": "none"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: diy",
+      "request_id": "q-bf5a464cfd009ce4",
+      "start": 0,
+      "value": "diy"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: pocket_tape_measures",
+      "request_id": "q-bf5a464cfd009ce4",
+      "start": 0,
+      "value": "pocket_tape_measures"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "query_class",
+      "kind": "covered",
+      "quote": "query_class: pocket_tape_measures",
+      "request_id": "q-bf5a464cfd009ce4",
+      "start": 0,
+      "value": "pocket_tape_measures"
+    },
+    {
+      "end": 138,
+      "family": "pocket_tape_measures",
+      "key": "text",
+      "kind": "covered",
+      "quote": "text: Can I use the same sleeve I had last time? | Retractable pocket tape measures",
+      "request_id": "q-bf5a464cfd009ce4",
+      "start": 0,
+      "value": "Can I use the same sleeve I had last time? | Retractable pocket tape measures"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front only",
+      "request_id": "q-692b1bd0db8edd50",
+      "start": 0,
+      "value": "front only"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: automatic",
+      "request_id": "q-692b1bd0db8edd50",
+      "start": 0,
+      "value": "automatic"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: automatic",
+      "request_id": "q-bb067f9848e21e34",
+      "start": 73,
+      "value": "automatic"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-bb067f9848e21e34",
+      "start": 93,
+      "value": "manual"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "end_hook",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-bb067f9848e21e34",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "end_hook",
+      "kind": "missing_value",
+      "quote": "End hook type: non-magnetic",
+      "request_id": "q-bb067f9848e21e34",
+      "start": 73,
+      "value": "non-magnetic"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-d90d7c8212ab1ec7",
+      "start": 73,
+      "value": "manual"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 5 m",
+      "request_id": "q-d90d7c8212ab1ec7",
+      "start": 83,
+      "value": "5 m"
+    },
+    {
+      "end": 132,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric and imperial",
+      "request_id": "q-d90d7c8212ab1ec7",
+      "start": 103,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 164,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-d90d7c8212ab1ec7",
+      "start": 132,
+      "value": "front and rear"
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-d90d7c8212ab1ec7",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: imperial only",
+      "request_id": "q-140be1a00f585428",
+      "start": 36,
+      "value": "imperial only"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "The reverse of the blade is blank.",
+      "request_id": "q-140be1a00f585428",
+      "start": 0,
+      "value": "front only"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 3 m",
+      "request_id": "q-76d5af7806641aaf",
+      "start": 36,
+      "value": "3 m"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-76d5af7806641aaf",
+      "start": 0,
+      "value": "manual"
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-76d5af7806641aaf",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 5 m",
+      "request_id": "q-fd92d1d8a0734eca",
+      "start": 36,
+      "value": "5 m"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: imperial only",
+      "request_id": "q-fd92d1d8a0734eca",
+      "start": 0,
+      "value": "imperial only"
+    },
+    {
+      "end": 138,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-fd92d1d8a0734eca",
+      "start": 0,
+      "value": "manual"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Only the front of the blade has graduations.",
+      "request_id": "q-fd92d1d8a0734eca",
+      "start": 0,
+      "value": "front only"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-d70402d2924c5612",
+      "start": 56,
+      "value": "front and rear"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-d70402d2924c5612",
+      "start": 83,
+      "value": "manual"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric and imperial",
+      "request_id": "q-d70402d2924c5612",
+      "start": 98,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-2f7bccca78a89757",
+      "start": 54,
+      "value": "manual"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front only",
+      "request_id": "q-2f7bccca78a89757",
+      "start": 0,
+      "value": "front only"
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-2f7bccca78a89757",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-fef7afc40610b026",
+      "start": 56,
+      "value": "manual"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: automatic",
+      "request_id": "q-fef7afc40610b026",
+      "start": 56,
+      "value": "automatic"
+    },
+    {
+      "end": 43,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 8 m",
+      "request_id": "q-94de0d9a2c56b6e7",
+      "start": 30,
+      "value": "8 m"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: automatic",
+      "request_id": "q-94de0d9a2c56b6e7",
+      "start": 0,
+      "value": "automatic"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Pocket tape marked in cm and mm, no inches",
+      "request_id": "q-193dbdd7c7adc1ab",
+      "start": 36,
+      "value": "metric only"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Pocket tape with magnet in the end hook",
+      "request_id": "q-193dbdd7c7adc1ab",
+      "start": 66,
+      "value": "magnetic"
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-193dbdd7c7adc1ab",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: both inches and centimetres appear on the scale.",
+      "request_id": "q-60d4750c585c993f",
+      "start": 56,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: both inches and centimetres appear on the scale.",
+      "request_id": "q-60d4750c585c993f",
+      "start": 56,
+      "value": "imperial only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: both inches and centimetres appear on the scale.",
+      "request_id": "q-60d4750c585c993f",
+      "start": 56,
+      "value": "metric only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-60d4750c585c993f",
+      "start": 0,
+      "value": "manual"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: automatic",
+      "request_id": "q-60d4750c585c993f",
+      "start": 0,
+      "value": "automatic"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: both faces of the blade show measurement graduations.",
+      "request_id": "q-60d4750c585c993f",
+      "start": 0,
+      "value": "front and rear"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: only the front of the blade has graduations.",
+      "request_id": "q-60d4750c585c993f",
+      "start": 0,
+      "value": "front only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: diy",
+      "request_id": "q-2326db2ed184fcc1",
+      "start": 0,
+      "value": "diy"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: pocket_tape_measures",
+      "request_id": "q-2326db2ed184fcc1",
+      "start": 0,
+      "value": "pocket_tape_measures"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: pocket_tape_measures",
+      "request_id": "q-2326db2ed184fcc1",
+      "start": 0,
+      "value": "pocket_tape_measures"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "category_labels",
+      "kind": "covered",
+      "quote": "category_labels: Paint roller sleeves",
+      "request_id": "q-2326db2ed184fcc1",
+      "start": 0,
+      "value": "Paint roller sleeves"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "category_labels",
+      "kind": "covered",
+      "quote": "category_labels: Retractable pocket tape measures",
+      "request_id": "q-2326db2ed184fcc1",
+      "start": 0,
+      "value": "Retractable pocket tape measures"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "demand_unit",
+      "kind": "covered",
+      "quote": "demand_unit: sampled_queries",
+      "request_id": "q-2326db2ed184fcc1",
+      "start": 0,
+      "value": "sampled_queries"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "query_class",
+      "kind": "covered",
+      "quote": "query_class: pocket_tape_measures",
+      "request_id": "q-2326db2ed184fcc1",
+      "start": 0,
+      "value": "pocket_tape_measures"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "role",
+      "kind": "covered",
+      "quote": "role: demand",
+      "request_id": "q-2326db2ed184fcc1",
+      "start": 0,
+      "value": "demand"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "source",
+      "kind": "covered",
+      "quote": "source: chat",
+      "request_id": "q-2326db2ed184fcc1",
+      "start": 0,
+      "value": "chat"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "text",
+      "kind": "covered",
+      "quote": "text: Retractable pocket tape measures — Is there one with a better hook on the end?",
+      "request_id": "q-2326db2ed184fcc1",
+      "start": 0,
+      "value": "Retractable pocket tape measures — Is there one with a better hook on the end?"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "hook_type",
+      "kind": "missing_value",
+      "quote": "better hook",
+      "request_id": "q-2326db2ed184fcc1",
+      "start": 43,
+      "value": "better hook"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: automatic",
+      "request_id": "q-fece666fe08ba9ab",
+      "start": 73,
+      "value": "automatic"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: imperial only",
+      "request_id": "q-fece666fe08ba9ab",
+      "start": 83,
+      "value": "imperial only"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: diy",
+      "request_id": "q-9fe02cb439d079e0",
+      "start": 0,
+      "value": "diy"
+    },
+    {
+      "end": 38,
+      "family": "pocket_tape_measures",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: pocket_tape_measures",
+      "request_id": "q-9fe02cb439d079e0",
+      "start": 0,
+      "value": "pocket_tape_measures"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "text",
+      "kind": "covered",
+      "quote": "text: Pocket tape with magnet in the end hook | Retractable pocket tape measures",
+      "request_id": "q-9fe02cb439d079e0",
+      "start": 0,
+      "value": "Pocket tape with magnet in the end hook | Retractable pocket tape measures"
+    },
+    {
+      "end": 38,
+      "family": "pocket_tape_measures",
+      "key": "demand_unit",
+      "kind": "covered",
+      "quote": "demand_unit: sampled_queries",
+      "request_id": "q-9fe02cb439d079e0",
+      "start": 0,
+      "value": "sampled_queries"
+    },
+    {
+      "end": 38,
+      "family": "pocket_tape_measures",
+      "key": "category_labels",
+      "kind": "covered",
+      "quote": "category_labels: {\"paint_roller_sleeves\":\"Paint roller sleeves\",\"pocket_tape_measures\":\"Retractable pocket tape measures\"}",
+      "request_id": "q-9fe02cb439d079e0",
+      "start": 0,
+      "value": "{\"paint_roller_sleeves\":\"Paint roller sleeves\",\"pocket_tape_measures\":\"Retractable pocket tape measures\"}"
+    },
+    {
+      "end": 38,
+      "family": "pocket_tape_measures",
+      "key": "observation_period",
+      "kind": "covered",
+      "quote": "observation_period: synthetic",
+      "request_id": "q-9fe02cb439d079e0",
+      "start": 0,
+      "value": "synthetic"
+    },
+    {
+      "end": 38,
+      "family": "pocket_tape_measures",
+      "key": "version",
+      "kind": "covered",
+      "quote": "version: experiment-v3",
+      "request_id": "q-9fe02cb439d079e0",
+      "start": 0,
+      "value": "experiment-v3"
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-9fe02cb439d079e0",
+      "start": 0,
+      "value": "magnet"
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "missing_attribute",
+      "quote": "",
+      "request_id": "q-9fe02cb439d079e0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "derivable",
+      "quote": "",
+      "request_id": "q-9fe02cb439d079e0",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 43,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 3 m",
+      "request_id": "q-2f03ffdd62f764c1",
+      "start": 24,
+      "value": "3 m"
+    },
+    {
+      "end": 43,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "The tape extends to 3 metres.",
+      "request_id": "q-2f03ffdd62f764c1",
+      "start": 24,
+      "value": "3 metres"
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "end_hook_type",
+      "kind": "missing_value",
+      "quote": "",
+      "request_id": "q-2f03ffdd62f764c1",
+      "start": 0,
+      "value": "non-magnetic"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 5 m",
+      "request_id": "q-e0a0cc1dd27a2b87",
+      "start": 36,
+      "value": "5 m"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric and imperial",
+      "request_id": "q-e0a0cc1dd27a2b87",
+      "start": 0,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 138,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-e0a0cc1dd27a2b87",
+      "start": 0,
+      "value": "manual"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-e0a0cc1dd27a2b87",
+      "start": 0,
+      "value": "front and rear"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-39aa551ea92c39f3",
+      "start": 66,
+      "value": "front and rear"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-39aa551ea92c39f3",
+      "start": 99,
+      "value": "manual"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "end_hook_type",
+      "kind": "covered",
+      "quote": "end hook without a magnet",
+      "request_id": "q-558410ad12712862",
+      "start": 43,
+      "value": "non-magnetic"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "manual slide lock",
+      "request_id": "q-558410ad12712862",
+      "start": 78,
+      "value": "manual"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric only",
+      "request_id": "q-f1b433cca3518bf5",
+      "start": 56,
+      "value": "metric only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Only the front of the blade has graduations.",
+      "request_id": "q-f1b433cca3518bf5",
+      "start": 56,
+      "value": "front only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Both faces of the blade show measurement graduations.",
+      "request_id": "q-f1b433cca3518bf5",
+      "start": 56,
+      "value": "front and rear"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-f1b433cca3518bf5",
+      "start": 56,
+      "value": "front and rear"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "The reverse of the blade is blank.",
+      "request_id": "q-f1b433cca3518bf5",
+      "start": 56,
+      "value": "front only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "The reverse of the blade is blank.",
+      "request_id": "q-f1b433cca3518bf5",
+      "start": 56,
+      "value": "blank"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: imperial only",
+      "request_id": "q-901542d1e5e80a0b",
+      "start": 43,
+      "value": "imperial only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric only",
+      "request_id": "q-901542d1e5e80a0b",
+      "start": 43,
+      "value": "metric only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric and imperial",
+      "request_id": "q-901542d1e5e80a0b",
+      "start": 43,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Both faces of the blade show measurement graduations.",
+      "request_id": "q-901542d1e5e80a0b",
+      "start": 43,
+      "value": "front and rear"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Only the front of the blade has graduations.",
+      "request_id": "q-901542d1e5e80a0b",
+      "start": 43,
+      "value": "front only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front only",
+      "request_id": "q-64b20c0f49c1b5c9",
+      "start": 66,
+      "value": "front only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-64b20c0f49c1b5c9",
+      "start": 66,
+      "value": "front and rear"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: imperial only",
+      "request_id": "q-64b20c0f49c1b5c9",
+      "start": 36,
+      "value": "imperial only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric only",
+      "request_id": "q-64b20c0f49c1b5c9",
+      "start": 36,
+      "value": "metric only"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric and imperial",
+      "request_id": "q-64b20c0f49c1b5c9",
+      "start": 36,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-64b20c0f49c1b5c9",
+      "start": 0,
+      "value": "manual"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: automatic",
+      "request_id": "q-64b20c0f49c1b5c9",
+      "start": 0,
+      "value": "automatic"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 3 m",
+      "request_id": "q-64b20c0f49c1b5c9",
+      "start": 0,
+      "value": "3 m"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 5 m",
+      "request_id": "q-64b20c0f49c1b5c9",
+      "start": 0,
+      "value": "5 m"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 8 m",
+      "request_id": "q-64b20c0f49c1b5c9",
+      "start": 0,
+      "value": "8 m"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "category",
+      "kind": "covered",
+      "quote": "category: diy",
+      "request_id": "q-1d4a98c11e4e5895",
+      "start": 0,
+      "value": "diy"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "family",
+      "kind": "covered",
+      "quote": "family: pocket_tape_measures",
+      "request_id": "q-1d4a98c11e4e5895",
+      "start": 0,
+      "value": "pocket_tape_measures"
+    },
+    {
+      "end": 157,
+      "family": "pocket_tape_measures",
+      "key": "query_class",
+      "kind": "covered",
+      "quote": "query_class: pocket_tape_measures",
+      "request_id": "q-1d4a98c11e4e5895",
+      "start": 0,
+      "value": "pocket_tape_measures"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "source",
+      "kind": "covered",
+      "quote": "source: chat",
+      "request_id": "q-1d4a98c11e4e5895",
+      "start": 0,
+      "value": "chat"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "demand_unit",
+      "kind": "covered",
+      "quote": "demand_unit: sampled_queries",
+      "request_id": "q-1d4a98c11e4e5895",
+      "start": 0,
+      "value": "sampled_queries"
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-1d4a98c11e4e5895",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "hook_type",
+      "kind": "unresolved",
+      "quote": "Does the hook at the tip of this tape measure grip magnetically?",
+      "request_id": "q-347d5ced45af6497",
+      "start": 66,
+      "value": ""
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-347d5ced45af6497",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: imperial only",
+      "request_id": "q-9925f14ca64c8f33",
+      "start": 43,
+      "value": "imperial only"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: automatic",
+      "request_id": "q-9925f14ca64c8f33",
+      "start": 0,
+      "value": "automatic"
+    },
+    {
+      "end": 43,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 3 m",
+      "request_id": "q-f39cdea25481a02a",
+      "start": 30,
+      "value": "3 m"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-f39cdea25481a02a",
+      "start": 0,
+      "value": "manual"
+    },
+    {
+      "end": 36,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 5 m",
+      "request_id": "q-221fc39bed4f901d",
+      "start": 24,
+      "value": "5 m"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric and imperial",
+      "request_id": "q-221fc39bed4f901d",
+      "start": 0,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 56,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-221fc39bed4f901d",
+      "start": 0,
+      "value": "manual"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-221fc39bed4f901d",
+      "start": 0,
+      "value": "front and rear"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-ecdddcd18c3f18b6",
+      "start": 0,
+      "value": "front and rear"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-bf777a410b1eaa95",
+      "start": 56,
+      "value": "manual"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: imperial only",
+      "request_id": "q-bf777a410b1eaa95",
+      "start": 63,
+      "value": "imperial only"
+    },
+    {
+      "end": 43,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Only the front of the blade has graduations.",
+      "request_id": "q-bf777a410b1eaa95",
+      "start": 23,
+      "value": "front only"
+    },
+    {
+      "end": 56,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "missing_value",
+      "quote": "Retractable tape with nonmagnetic hook; Retractable pocket tape with inch markings only",
+      "request_id": "q-bf777a410b1eaa95",
+      "start": 0,
+      "value": "unobserved"
+    },
+    {
+      "end": 0,
+      "family": "pocket_tape_measures",
+      "key": "",
+      "kind": "unresolved",
+      "quote": "",
+      "request_id": "q-bf777a410b1eaa95",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-4ae11acf535dc325",
+      "start": 51,
+      "value": "manual"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 5 m",
+      "request_id": "q-4ae11acf535dc325",
+      "start": 36,
+      "value": "5 m"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric and imperial",
+      "request_id": "q-4ae11acf535dc325",
+      "start": 27,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 118,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-4ae11acf535dc325",
+      "start": 83,
+      "value": "front and rear"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 8 m",
+      "request_id": "q-b94cf0461f92d0a3",
+      "start": 66,
+      "value": "8 m"
+    },
+    {
+      "end": 139,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-b94cf0461f92d0a3",
+      "start": 118,
+      "value": "manual"
+    },
+    {
+      "end": 174,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-b94cf0461f92d0a3",
+      "start": 157,
+      "value": "front and rear"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Pocket tape marked in cm and mm, no inches",
+      "request_id": "q-639feb10b14f7fcb",
+      "start": 43,
+      "value": "metric only"
+    },
+    {
+      "end": 103,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Do you have a pocket tape with an 8 m blade?",
+      "request_id": "q-639feb10b14f7fcb",
+      "start": 66,
+      "value": "8 m"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: both inches and centimetres appear on the scale.",
+      "request_id": "q-8ea993b4b0cad7de",
+      "start": 43,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 83,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Both faces of the blade show measurement graduations.",
+      "request_id": "q-8ea993b4b0cad7de",
+      "start": 0,
+      "value": "front and rear"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Faces bearing a measurement scale: front and rear",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": "front and rear"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Both faces of the blade show measurement graduations.",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": "front and rear"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "Only the front of the blade has graduations.",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": "front only"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "covered",
+      "quote": "The reverse of the blade is blank.",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": ""
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric and imperial",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Both inches and centimetres appear on the scale.",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": "metric and imperial"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: imperial only",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": "imperial only"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "covered",
+      "quote": "Measurement markings: metric only",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": "metric only"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 5 m",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": "5 m"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 3 m",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": "3 m"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "covered",
+      "quote": "Maximum tape length: 8 m",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": "8 m"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: manual",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": "manual"
+    },
+    {
+      "end": 66,
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "covered",
+      "quote": "Blade locking action: automatic",
+      "request_id": "q-79fce22d9d8565e6",
+      "start": 0,
+      "value": "automatic"
+    }
+  ],
+  "domain": "diy",
+  "errors": [
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "ValueError",
+      "request_id": "q-2c7670ac593bb6fa",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "reason": "ValueError",
+      "request_id": "q-b4d41a9211f12c82",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "OutputLimitExhausted",
+      "request_id": "q-7edde4df49f23fe1",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "OutputLimitExhausted",
+      "request_id": "q-2ef9e6bbd464dfd8",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "ValueError",
+      "request_id": "q-62a39fd67cf8bdbd",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "OutputLimitExhausted",
+      "request_id": "q-cf4bc77f29cb7e2f",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "reason": "ValueError",
+      "request_id": "q-81212ff5abdd9d3f",
+      "stage": "b1_single_pass",
+      "variant": "B1"
+    }
+  ],
+  "opportunities": [
+    {
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_value",
+      "value": "single-use"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "nap_length",
+      "kind": "missing_value",
+      "value": "18 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_value",
+      "value": "washable"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "missing_value",
+      "value": "100 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "missing_value",
+      "value": "4 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_supplied",
+      "kind": "missing_value",
+      "value": "1"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_supplied",
+      "kind": "missing_value",
+      "value": "3"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "blade_length",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "blade_scale",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "blade_lock",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "graduated_faces",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "cover_material",
+      "kind": "missing_value",
+      "value": "woven polyester"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "missing_value",
+      "value": "18 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "missing_value",
+      "value": "180 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "missing_value",
+      "value": "more than one"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "foam"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "18 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "missing_value",
+      "value": "3"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "blade_length",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "blade_scale",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "blade_lock",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "graduated_faces",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "missing_value",
+      "value": "1"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "4 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "missing_attribute",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "derivable",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "kind": "missing_value",
+      "value": "230 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "woven polyester"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "230 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "nap_length",
+      "kind": "missing_value",
+      "value": "12 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "missing_value",
+      "value": "12 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeves_in_packet",
+      "kind": "missing_value",
+      "value": "multiple"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "hook",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "blade_lock",
+      "kind": "missing_value",
+      "value": "automatic"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "cover_material",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "kind": "missing_value",
+      "value": "foam"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "cover_material",
+      "kind": "missing_value",
+      "value": "foam"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "missing_value",
+      "value": "metric and imperial"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "missing_value",
+      "value": "blank"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "missing_value",
+      "value": "3 m"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "missing_value",
+      "value": "automatic"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "hook_type",
+      "kind": "missing_value",
+      "value": "magnetic"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "hook_type",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "hook_type",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "missing_value",
+      "value": "5 m"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "missing_value",
+      "value": "imperial only"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "washable_sleeve",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "sleeves_in_packet",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "roller_width",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "pile_height",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "end_hook_type",
+      "kind": "missing_value",
+      "value": "non-magnetic"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "missing_value",
+      "value": "8 m"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "magnetic"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "metric and imperial"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "sleeve_washability",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "end_hook",
+      "kind": "missing_value",
+      "value": "non-magnetic"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "end_hook",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "missing_value",
+      "value": "front and rear"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "missing_value",
+      "value": "manual"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "missing_value",
+      "value": "metric only"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "kind": "missing_value",
+      "value": "magnetic"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "hook_type",
+      "kind": "missing_value",
+      "value": "better hook"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "magnet",
+      "kind": "missing_value",
+      "value": "magnet"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "graduated_faces",
+      "kind": "missing_value",
+      "value": "front only"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "imperial only"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "3 m"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "5 m"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "8 m"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "missing_attribute",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "derivable",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "end_hook_type",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "hook_quality",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "kind": "missing_value",
+      "value": "unobserved"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "unmarked"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "missing_value",
+      "kind": "missing_value",
+      "value": "both inches and centimetres"
+    }
+  ],
+  "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663",
+  "split": "dev"
+}

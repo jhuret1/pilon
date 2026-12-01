@@ -1,0 +1,115 @@
+{
+  "mode": "dry-run",
+  "split": "dev",
+  "scope": "pilot",
+  "domains": {
+    "diy": {
+      "case_ids": [
+        "q-d90d7c8212ab1ec7",
+        "q-f9eddeb9d0440778",
+        "q-2ca96eb006d56f23",
+        "q-43ad62859f2bc0be",
+        "q-558410ad12712862",
+        "q-6d36403dd3fd88a3",
+        "q-2f03ffdd62f764c1",
+        "q-b7161f78916935b1",
+        "q-901542d1e5e80a0b",
+        "q-e8312ed1f9fca1ac"
+      ],
+      "cases_by_family": {
+        "pocket_tape_measures": 5,
+        "paint_roller_sleeves": 5
+      },
+      "product_records_by_family": {
+        "pocket_tape_measures": 28,
+        "paint_roller_sleeves": 28
+      },
+      "source_sha256": "6bc4edb4d9dd47656403679bcd902aa5c9136784d88b181ccff8a532eeb84663"
+    },
+    "fashion": {
+      "case_ids": [
+        "q-bd98e4d1a6a7dc70",
+        "q-10e0f79652f6930d",
+        "q-e71f2ffe3e163e3a",
+        "q-b1d33009693807e0",
+        "q-8634f1cca205804a",
+        "q-0801152d42c7ad4b",
+        "q-494370f042d46dfa",
+        "q-a9b12a0bfabb83fd",
+        "q-1a49351c6d6b2964",
+        "q-2a1461fa168934fa"
+      ],
+      "cases_by_family": {
+        "rain_shells": 5,
+        "sports_bras": 5
+      },
+      "product_records_by_family": {
+        "rain_shells": 28,
+        "sports_bras": 28
+      },
+      "source_sha256": "6e4b81528c0d7b1de5186d8a7b0f3cb05e2cb9c6384d13a13fd32fafe69d06a3"
+    },
+    "maison": {
+      "case_ids": [
+        "q-a850d019ec395708",
+        "q-767121db9c947bcc",
+        "q-3d62ded5454ca761",
+        "q-4357df07be519e49",
+        "q-14deba6737520b7e",
+        "q-4dd25b1cc5c5a509",
+        "q-ac9e82cc52ed68c7",
+        "q-42c713dddabb821b",
+        "q-e243a8b03d8f6e91",
+        "q-dce078b729a14f45"
+      ],
+      "cases_by_family": {
+        "poele": 5,
+        "rideau": 5
+      },
+      "product_records_by_family": {
+        "poele": 28,
+        "rideau": 28
+      },
+      "source_sha256": "2686bcf2ad86719d10db675007cf53b9abf49dd561dbb19773b45054e49e250b"
+    }
+  },
+  "arms": {
+    "B0": {
+      "planned_requests": 30,
+      "semantic_calls": 0,
+      "extraction_calls": 0,
+      "extraction_calls_note": "",
+      "component": null
+    },
+    "B1": {
+      "planned_requests": 30,
+      "semantic_calls": 30,
+      "extraction_calls": 0,
+      "extraction_calls_note": "",
+      "component": null
+    },
+    "P0": {
+      "planned_requests": 30,
+      "semantic_calls": 30,
+      "extraction_calls": 0,
+      "extraction_calls_note": "",
+      "component": null
+    },
+    "P1": {
+      "planned_requests": 30,
+      "semantic_calls": 30,
+      "extraction_calls": null,
+      "extraction_calls_note": "candidate-dependent",
+      "component": {
+        "component": "langextract",
+        "state": "available",
+        "version": "1.7.1",
+        "reason": ""
+      }
+    }
+  },
+  "provider_calls": 0,
+  "billed_usd": 0,
+  "regime": "common",
+  "protocol_sha256": "ee7a3de2421968edee8f6129da72cb99d5b3cb14795b450256b8fdcbf95d1283"
+}

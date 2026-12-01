@@ -1,0 +1,151 @@
+{
+  "category": "diy",
+  "version": "experiment-v3",
+  "synthetic": true,
+  "assessment_scope": "schema_only",
+  "demand_unit": "sampled_queries",
+  "observation_period": "synthetic",
+  "categories": [
+    "pocket_tape_measures",
+    "paint_roller_sleeves"
+  ],
+  "category_labels": {
+    "pocket_tape_measures": "Retractable pocket tape measures",
+    "paint_roller_sleeves": "Paint roller sleeves"
+  },
+  "facets": [
+    {
+      "key": "blade_length",
+      "label": "Maximum tape length",
+      "aliases": [
+        "measuring range",
+        "tape length"
+      ],
+      "values": [
+        "3 m",
+        "5 m",
+        "8 m"
+      ],
+      "definition": "Maximum tape length",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "pocket_tape_measures"
+      ]
+    },
+    {
+      "key": "blade_scale",
+      "label": "Measurement markings",
+      "aliases": [
+        "graduations",
+        "scale units"
+      ],
+      "values": [
+        "metric only",
+        "metric and imperial"
+      ],
+      "definition": "Measurement markings",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "pocket_tape_measures"
+      ]
+    },
+    {
+      "key": "blade_lock",
+      "label": "Blade locking action",
+      "aliases": [
+        "auto-lock",
+        "thumb lock"
+      ],
+      "values": [
+        "automatic",
+        "manual"
+      ],
+      "definition": "Blade locking action",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "pocket_tape_measures"
+      ]
+    },
+    {
+      "key": "graduated_faces",
+      "label": "Faces bearing a measurement scale",
+      "values": [
+        "front and rear",
+        "front only"
+      ],
+      "aliases": [],
+      "definition": "Faces bearing a measurement scale",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "pocket_tape_measures"
+      ]
+    },
+    {
+      "key": "roller_width",
+      "label": "Sleeve width",
+      "aliases": [
+        "roller width",
+        "cover length"
+      ],
+      "values": [
+        "100 mm",
+        "180 mm",
+        "230 mm"
+      ],
+      "definition": "Sleeve width",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "paint_roller_sleeves"
+      ]
+    },
+    {
+      "key": "pile_height",
+      "label": "Nap length",
+      "aliases": [
+        "nap depth",
+        "pile length"
+      ],
+      "values": [
+        "4 mm",
+        "12 mm"
+      ],
+      "definition": "Nap length",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "paint_roller_sleeves"
+      ]
+    },
+    {
+      "key": "washable_sleeve",
+      "label": "Sleeve washability",
+      "aliases": [
+        "reuse",
+        "clean after use"
+      ],
+      "values": [
+        "washable",
+        "single-use"
+      ],
+      "definition": "Sleeve washability",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "paint_roller_sleeves"
+      ]
+    },
+    {
+      "key": "sleeves_in_packet",
+      "label": "Sleeves supplied",
+      "values": [
+        "1",
+        "3"
+      ],
+      "aliases": [],
+      "definition": "Sleeves supplied",
+      "values_status": "observed_not_exhaustive",
+      "scopes": [
+        "paint_roller_sleeves"
+      ]
+    }
+  ],
+  "assignments": []
+}

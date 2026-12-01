@@ -1,0 +1,2465 @@
+{
+  "criteria": [
+    {
+      "request_id": "q-f1284ae8a415859c",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "metric and imperial",
+      "kind": "covered",
+      "start": 0,
+      "end": 72,
+      "quote": "Which pocket tape lets me read inches and centimetres on the same blade?"
+    },
+    {
+      "request_id": "q-c395c4011a82698b",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "single-use",
+      "kind": "covered",
+      "start": 0,
+      "end": 63,
+      "quote": "Do you sell roller sleeves meant to be discarded after the job?"
+    },
+    {
+      "request_id": "q-2ca96eb006d56f23",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "kind": "derivable",
+      "start": 34,
+      "end": 109,
+      "quote": "Do you have a tape measure where the back of the blade is completely blank?"
+    },
+    {
+      "request_id": "q-2ca96eb006d56f23",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "3 m",
+      "kind": "covered",
+      "start": 111,
+      "end": 146,
+      "quote": "3 m retractable pocket tape measure"
+    },
+    {
+      "request_id": "q-e8312ed1f9fca1ac",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "kind": "missing_value",
+      "start": 22,
+      "end": 76,
+      "quote": "Which paint sleeve has a nap measuring 18 millimetres?"
+    },
+    {
+      "request_id": "q-e8312ed1f9fca1ac",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "washable",
+      "kind": "covered",
+      "start": 78,
+      "end": 132,
+      "quote": "Which roller cover can I clean and use on another job?"
+    },
+    {
+      "request_id": "q-01fde03233063105",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "automatic",
+      "kind": "covered",
+      "start": 0,
+      "end": 50,
+      "quote": "Pocket tape with automatic blade lock on extension"
+    },
+    {
+      "request_id": "q-01fde03233063105",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "3 m",
+      "kind": "covered",
+      "start": 52,
+      "end": 87,
+      "quote": "3 m retractable pocket tape measure"
+    },
+    {
+      "request_id": "q-92a1c81a9f9b3b12",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "100 mm",
+      "kind": "covered",
+      "start": 0,
+      "end": 45,
+      "quote": "Which roller cover is 100 millimetres across?"
+    },
+    {
+      "request_id": "q-92a1c81a9f9b3b12",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "4 mm",
+      "kind": "covered",
+      "start": 47,
+      "end": 115,
+      "quote": "Do you have a short-nap roller sleeve with four millimetres of pile?"
+    },
+    {
+      "request_id": "q-2589be8af359dfc7",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "kind": "missing_attribute",
+      "start": 35,
+      "end": 99,
+      "quote": "Does the hook at the tip of this tape measure grip magnetically?"
+    },
+    {
+      "request_id": "q-426b9daedd4fc4a0",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "single",
+      "kind": "derivable",
+      "start": 23,
+      "end": 56,
+      "quote": "Can I buy just one roller sleeve?"
+    },
+    {
+      "request_id": "q-3601500bb111e1e0",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "kind": "missing_value",
+      "start": 35,
+      "end": 82,
+      "quote": "Retractable pocket tape with inch markings only"
+    },
+    {
+      "request_id": "q-3601500bb111e1e0",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "5 m",
+      "kind": "covered",
+      "start": 84,
+      "end": 111,
+      "quote": "5 m retractable pocket tape"
+    },
+    {
+      "request_id": "q-88f996fcea2a17d0",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "4 mm",
+      "kind": "covered",
+      "start": 23,
+      "end": 91,
+      "quote": "Do you have a short-nap roller sleeve with four millimetres of pile?"
+    },
+    {
+      "request_id": "q-88f996fcea2a17d0",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "230 mm",
+      "kind": "covered",
+      "start": 93,
+      "end": 118,
+      "quote": "230 mm wide roller sleeve"
+    },
+    {
+      "request_id": "q-2f6e0636739f03d3",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "3 m",
+      "kind": "covered",
+      "start": 0,
+      "end": 49,
+      "quote": "Which pocket tape comes with a three-metre blade?"
+    },
+    {
+      "request_id": "q-2f6e0636739f03d3",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "automatic",
+      "kind": "covered",
+      "start": 51,
+      "end": 118,
+      "quote": "Which tape holds the blade in place automatically as I draw it out?"
+    },
+    {
+      "request_id": "q-2c7670ac593bb6fa",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "230 mm",
+      "kind": "covered",
+      "start": 22,
+      "end": 47,
+      "quote": "230 mm wide roller sleeve"
+    },
+    {
+      "request_id": "q-2c7670ac593bb6fa",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "microfibre",
+      "kind": "missing_attribute",
+      "start": 49,
+      "end": 84,
+      "quote": "Microfibre cover for a paint roller"
+    },
+    {
+      "request_id": "q-0a120d35644d2479",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "5 m",
+      "kind": "covered",
+      "start": 0,
+      "end": 47,
+      "quote": "Which pocket tape has a blade five metres long?"
+    },
+    {
+      "request_id": "q-f5ec66223c55b991",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "woven polyester",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 29,
+      "quote": "Woven polyester roller sleeve"
+    },
+    {
+      "request_id": "q-7edde4df49f23fe1",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "kind": "derivable",
+      "start": 35,
+      "end": 96,
+      "quote": "Which tape lets me take a reading from the back of the blade?"
+    },
+    {
+      "request_id": "q-7edde4df49f23fe1",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "8 m",
+      "kind": "covered",
+      "start": 98,
+      "end": 130,
+      "quote": "8 metre retractable tape measure"
+    },
+    {
+      "request_id": "q-b68c850a7d886e5e",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "washable",
+      "kind": "covered",
+      "start": 0,
+      "end": 54,
+      "quote": "Which roller cover can I clean and use on another job?"
+    },
+    {
+      "request_id": "q-b68c850a7d886e5e",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "kind": "missing_value",
+      "start": 56,
+      "end": 84,
+      "quote": "Roller cover with 18 mm pile"
+    },
+    {
+      "request_id": "q-5897327d673b3122",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 51,
+      "quote": "Which pocket tape has an end hook without a magnet?"
+    },
+    {
+      "request_id": "q-5897327d673b3122",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "kind": "derivable",
+      "start": 53,
+      "end": 128,
+      "quote": "Do you have a tape measure where the back of the blade is completely blank?"
+    },
+    {
+      "request_id": "q-b41fcf58a3cf5e2e",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "180 mm",
+      "kind": "covered",
+      "start": 0,
+      "end": 74,
+      "quote": "Which sleeve will fit my paint roller frame that measures 180 millimetres?"
+    },
+    {
+      "request_id": "q-b41fcf58a3cf5e2e",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "4 mm",
+      "kind": "covered",
+      "start": 76,
+      "end": 115,
+      "quote": "Short-pile roller cover with a 4 mm nap"
+    },
+    {
+      "request_id": "q-2ef9e6bbd464dfd8",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "manual",
+      "kind": "covered",
+      "start": 34,
+      "end": 92,
+      "quote": "Which tape lets me move a slider to lock the blade myself?"
+    },
+    {
+      "request_id": "q-7828a52f75c8c75b",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "multipack",
+      "kind": "derivable",
+      "start": 22,
+      "end": 79,
+      "quote": "Do any of your packs contain more than one roller sleeve?"
+    },
+    {
+      "request_id": "q-c62322ec6163fc36",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "8 m",
+      "kind": "covered",
+      "start": 34,
+      "end": 78,
+      "quote": "Do you have a pocket tape with an 8 m blade?"
+    },
+    {
+      "request_id": "q-c62322ec6163fc36",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "manual",
+      "kind": "covered",
+      "start": 80,
+      "end": 115,
+      "quote": "Tape measure with manual slide lock"
+    },
+    {
+      "request_id": "q-6640a4799f91ffca",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 41,
+      "quote": "Do you carry a roller cover made of foam?"
+    },
+    {
+      "request_id": "q-6640a4799f91ffca",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "kind": "missing_value",
+      "start": 43,
+      "end": 71,
+      "quote": "Roller cover with 18 mm pile"
+    },
+    {
+      "request_id": "q-32556159d57b4779",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "metric only",
+      "kind": "covered",
+      "start": 0,
+      "end": 75,
+      "quote": "Which tape shows centimetres and millimetres and leaves off the inch scale?"
+    },
+    {
+      "request_id": "q-32556159d57b4779",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "kind": "missing_attribute",
+      "start": 77,
+      "end": 141,
+      "quote": "Does the hook at the tip of this tape measure grip magnetically?"
+    },
+    {
+      "request_id": "q-357e2461c83ddcff",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "12 mm",
+      "kind": "covered",
+      "start": 22,
+      "end": 56,
+      "quote": "Paint roller sleeve with 12 mm nap"
+    },
+    {
+      "request_id": "q-357e2461c83ddcff",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "washable",
+      "kind": "covered",
+      "start": 58,
+      "end": 112,
+      "quote": "Which roller cover can I clean and use on another job?"
+    },
+    {
+      "request_id": "q-bf5a464cfd009ce4",
+      "family": "pocket_tape_measures",
+      "key": "",
+      "value": "",
+      "kind": "unresolved",
+      "start": 0,
+      "end": 42,
+      "quote": "Can I use the same sleeve I had last time?"
+    },
+    {
+      "request_id": "q-c69bd6f087fe5ce2",
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "value": "",
+      "kind": "unresolved",
+      "start": 0,
+      "end": 57,
+      "quote": "The door won't open far enough. Which hinge should I get?"
+    },
+    {
+      "request_id": "q-692b1bd0db8edd50",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "kind": "derivable",
+      "start": 35,
+      "end": 77,
+      "quote": "Pocket tape with an unmarked blade reverse"
+    },
+    {
+      "request_id": "q-692b1bd0db8edd50",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "automatic",
+      "kind": "covered",
+      "start": 79,
+      "end": 129,
+      "quote": "Pocket tape with automatic blade lock on extension"
+    },
+    {
+      "request_id": "q-5e8b94af1eac32ee",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "single-use",
+      "kind": "covered",
+      "start": 0,
+      "end": 63,
+      "quote": "Do you sell roller sleeves meant to be discarded after the job?"
+    },
+    {
+      "request_id": "q-5e8b94af1eac32ee",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "microfibre",
+      "kind": "missing_attribute",
+      "start": 65,
+      "end": 100,
+      "quote": "Microfibre cover for a paint roller"
+    },
+    {
+      "request_id": "q-bb067f9848e21e34",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "automatic",
+      "kind": "covered",
+      "start": 0,
+      "end": 67,
+      "quote": "Which tape holds the blade in place automatically as I draw it out?"
+    },
+    {
+      "request_id": "q-bb067f9848e21e34",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "kind": "missing_attribute",
+      "start": 69,
+      "end": 120,
+      "quote": "Which pocket tape has an end hook without a magnet?"
+    },
+    {
+      "request_id": "q-b4d41a9211f12c82",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "kind": "missing_value",
+      "start": 0,
+      "end": 28,
+      "quote": "Roller cover with 18 mm pile"
+    },
+    {
+      "request_id": "q-b4d41a9211f12c82",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "230 mm",
+      "kind": "covered",
+      "start": 30,
+      "end": 55,
+      "quote": "230 mm wide roller sleeve"
+    },
+    {
+      "request_id": "q-d90d7c8212ab1ec7",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 64,
+      "quote": "Does the hook at the tip of this tape measure grip magnetically?"
+    },
+    {
+      "request_id": "q-f132434fb95a3cf8",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "100 mm",
+      "kind": "covered",
+      "start": 0,
+      "end": 45,
+      "quote": "Which roller cover is 100 millimetres across?"
+    },
+    {
+      "request_id": "q-140be1a00f585428",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "kind": "missing_value",
+      "start": 0,
+      "end": 54,
+      "quote": "Do you sell a tape measure graduated solely in inches?"
+    },
+    {
+      "request_id": "q-140be1a00f585428",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "kind": "derivable",
+      "start": 56,
+      "end": 131,
+      "quote": "Do you have a tape measure where the back of the blade is completely blank?"
+    },
+    {
+      "request_id": "q-dcd097f71256273e",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "single",
+      "kind": "derivable",
+      "start": 0,
+      "end": 33,
+      "quote": "Can I buy just one roller sleeve?"
+    },
+    {
+      "request_id": "q-dcd097f71256273e",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "kind": "missing_attribute",
+      "start": 35,
+      "end": 59,
+      "quote": "Foam paint roller sleeve"
+    },
+    {
+      "request_id": "q-76d5af7806641aaf",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "3 m",
+      "kind": "covered",
+      "start": 34,
+      "end": 69,
+      "quote": "3 m retractable pocket tape measure"
+    },
+    {
+      "request_id": "q-76d5af7806641aaf",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "manual",
+      "kind": "covered",
+      "start": 71,
+      "end": 106,
+      "quote": "Tape measure with manual slide lock"
+    },
+    {
+      "request_id": "q-24de83ccc0539d76",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "4 mm",
+      "kind": "covered",
+      "start": 23,
+      "end": 91,
+      "quote": "Do you have a short-nap roller sleeve with four millimetres of pile?"
+    },
+    {
+      "request_id": "q-24de83ccc0539d76",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "180 mm",
+      "kind": "covered",
+      "start": 93,
+      "end": 127,
+      "quote": "Roller cover to fit a 180 mm frame"
+    },
+    {
+      "request_id": "q-fd92d1d8a0734eca",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "5 m",
+      "kind": "covered",
+      "start": 35,
+      "end": 62,
+      "quote": "5 m retractable pocket tape"
+    },
+    {
+      "request_id": "q-b585aba54df7f389",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "230 mm",
+      "kind": "covered",
+      "start": 22,
+      "end": 100,
+      "quote": "Can you point me to a paint roller cover that measures 230 millimetres across?"
+    },
+    {
+      "request_id": "q-d70402d2924c5612",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "kind": "derivable",
+      "start": 0,
+      "end": 52,
+      "quote": "Pocket tape with measurement markings on the reverse"
+    },
+    {
+      "request_id": "q-d70402d2924c5612",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "manual",
+      "kind": "covered",
+      "start": 54,
+      "end": 89,
+      "quote": "Tape measure with manual slide lock"
+    },
+    {
+      "request_id": "q-a2697f9b3fecdcde",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "woven polyester",
+      "kind": "missing_attribute",
+      "start": 22,
+      "end": 86,
+      "quote": "Which of your paint roller covers has a woven polyester surface?"
+    },
+    {
+      "request_id": "q-a2697f9b3fecdcde",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "230 mm",
+      "kind": "covered",
+      "start": 88,
+      "end": 166,
+      "quote": "Can you point me to a paint roller cover that measures 230 millimetres across?"
+    },
+    {
+      "request_id": "q-2f7bccca78a89757",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "kind": "missing_attribute",
+      "start": 34,
+      "end": 72,
+      "quote": "Retractable tape with nonmagnetic hook"
+    },
+    {
+      "request_id": "q-2f7bccca78a89757",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "kind": "derivable",
+      "start": 74,
+      "end": 116,
+      "quote": "Pocket tape with an unmarked blade reverse"
+    },
+    {
+      "request_id": "q-81906803141fdba3",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "washable",
+      "kind": "covered",
+      "start": 0,
+      "end": 54,
+      "quote": "Which roller cover can I clean and use on another job?"
+    },
+    {
+      "request_id": "q-81906803141fdba3",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "100 mm",
+      "kind": "covered",
+      "start": 56,
+      "end": 101,
+      "quote": "Which roller cover is 100 millimetres across?"
+    },
+    {
+      "request_id": "q-fef7afc40610b026",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "manual",
+      "kind": "covered",
+      "start": 0,
+      "end": 58,
+      "quote": "Which tape lets me move a slider to lock the blade myself?"
+    },
+    {
+      "request_id": "q-6d36403dd3fd88a3",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "180 mm",
+      "kind": "covered",
+      "start": 0,
+      "end": 34,
+      "quote": "Roller cover to fit a 180 mm frame"
+    },
+    {
+      "request_id": "q-94de0d9a2c56b6e7",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "8 m",
+      "kind": "covered",
+      "start": 0,
+      "end": 44,
+      "quote": "Do you have a pocket tape with an 8 m blade?"
+    },
+    {
+      "request_id": "q-94de0d9a2c56b6e7",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "automatic",
+      "kind": "covered",
+      "start": 46,
+      "end": 113,
+      "quote": "Which tape holds the blade in place automatically as I draw it out?"
+    },
+    {
+      "request_id": "q-7f691de84f3cd8c5",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "multipack",
+      "kind": "derivable",
+      "start": 22,
+      "end": 54,
+      "quote": "Multipack of paint roller covers"
+    },
+    {
+      "request_id": "q-7f691de84f3cd8c5",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "washable",
+      "kind": "covered",
+      "start": 56,
+      "end": 110,
+      "quote": "Which roller cover can I clean and use on another job?"
+    },
+    {
+      "request_id": "q-193dbdd7c7adc1ab",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "metric only",
+      "kind": "covered",
+      "start": 0,
+      "end": 42,
+      "quote": "Pocket tape marked in cm and mm, no inches"
+    },
+    {
+      "request_id": "q-193dbdd7c7adc1ab",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "kind": "missing_attribute",
+      "start": 44,
+      "end": 83,
+      "quote": "Pocket tape with magnet in the end hook"
+    },
+    {
+      "request_id": "q-9812061486db4137",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 24,
+      "quote": "Foam paint roller sleeve"
+    },
+    {
+      "request_id": "q-9812061486db4137",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "4 mm",
+      "kind": "covered",
+      "start": 26,
+      "end": 94,
+      "quote": "Do you have a short-nap roller sleeve with four millimetres of pile?"
+    },
+    {
+      "request_id": "q-60d4750c585c993f",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "metric and imperial",
+      "kind": "covered",
+      "start": 35,
+      "end": 85,
+      "quote": "Tape measure marked in both inches and centimetres"
+    },
+    {
+      "request_id": "q-4adc5d3f59c417a7",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "12 mm",
+      "kind": "covered",
+      "start": 22,
+      "end": 56,
+      "quote": "Paint roller sleeve with 12 mm nap"
+    },
+    {
+      "request_id": "q-2326db2ed184fcc1",
+      "family": "pocket_tape_measures",
+      "key": "",
+      "value": "",
+      "kind": "unresolved",
+      "start": 35,
+      "end": 78,
+      "quote": "Is there one with a better hook on the end?"
+    },
+    {
+      "request_id": "q-762fa84511a7538a",
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "value": "",
+      "kind": "unresolved",
+      "start": 0,
+      "end": 46,
+      "quote": "I've still got the frame. Which cover fits it?"
+    },
+    {
+      "request_id": "q-fece666fe08ba9ab",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "automatic",
+      "kind": "covered",
+      "start": 34,
+      "end": 101,
+      "quote": "Which tape holds the blade in place automatically as I draw it out?"
+    },
+    {
+      "request_id": "q-fece666fe08ba9ab",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "kind": "missing_value",
+      "start": 103,
+      "end": 157,
+      "quote": "Do you sell a tape measure graduated solely in inches?"
+    },
+    {
+      "request_id": "q-f9eddeb9d0440778",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "single-use",
+      "kind": "covered",
+      "start": 0,
+      "end": 63,
+      "quote": "Do you sell roller sleeves meant to be discarded after the job?"
+    },
+    {
+      "request_id": "q-f9eddeb9d0440778",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "kind": "missing_value",
+      "start": 65,
+      "end": 119,
+      "quote": "Which paint sleeve has a nap measuring 18 millimetres?"
+    },
+    {
+      "request_id": "q-9fe02cb439d079e0",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 39,
+      "quote": "Pocket tape with magnet in the end hook"
+    },
+    {
+      "request_id": "q-2cdb3513722d3400",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "kind": "missing_value",
+      "start": 23,
+      "end": 77,
+      "quote": "Which paint sleeve has a nap measuring 18 millimetres?"
+    },
+    {
+      "request_id": "q-62a39fd67cf8bdbd",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "kind": "missing_value",
+      "start": 0,
+      "end": 47,
+      "quote": "Retractable pocket tape with inch markings only"
+    },
+    {
+      "request_id": "q-62a39fd67cf8bdbd",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "kind": "derivable",
+      "start": 49,
+      "end": 110,
+      "quote": "Which tape lets me take a reading from the back of the blade?"
+    },
+    {
+      "request_id": "q-dcfbb785ee7afb58",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "100 mm",
+      "kind": "covered",
+      "start": 0,
+      "end": 45,
+      "quote": "Which roller cover is 100 millimetres across?"
+    },
+    {
+      "request_id": "q-dcfbb785ee7afb58",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "kind": "missing_value",
+      "start": 47,
+      "end": 101,
+      "quote": "Which paint sleeve has a nap measuring 18 millimetres?"
+    },
+    {
+      "request_id": "q-2f03ffdd62f764c1",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "3 m",
+      "kind": "covered",
+      "start": 34,
+      "end": 83,
+      "quote": "Which pocket tape comes with a three-metre blade?"
+    },
+    {
+      "request_id": "q-2f03ffdd62f764c1",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "kind": "missing_attribute",
+      "start": 85,
+      "end": 136,
+      "quote": "Which pocket tape has an end hook without a magnet?"
+    },
+    {
+      "request_id": "q-dfad3074d80f65e5",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "single",
+      "kind": "derivable",
+      "start": 22,
+      "end": 58,
+      "quote": "Paint roller cover sold individually"
+    },
+    {
+      "request_id": "q-dfad3074d80f65e5",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "kind": "missing_attribute",
+      "start": 60,
+      "end": 84,
+      "quote": "Foam paint roller sleeve"
+    },
+    {
+      "request_id": "q-e0a0cc1dd27a2b87",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "5 m",
+      "kind": "covered",
+      "start": 34,
+      "end": 61,
+      "quote": "5 m retractable pocket tape"
+    },
+    {
+      "request_id": "q-dd5628d5a7213fe7",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "4 mm",
+      "kind": "covered",
+      "start": 23,
+      "end": 91,
+      "quote": "Do you have a short-nap roller sleeve with four millimetres of pile?"
+    },
+    {
+      "request_id": "q-39aa551ea92c39f3",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "kind": "derivable",
+      "start": 34,
+      "end": 95,
+      "quote": "Which tape lets me take a reading from the back of the blade?"
+    },
+    {
+      "request_id": "q-39aa551ea92c39f3",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "manual",
+      "kind": "covered",
+      "start": 97,
+      "end": 132,
+      "quote": "Tape measure with manual slide lock"
+    },
+    {
+      "request_id": "q-11597445b18d7f7c",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "230 mm",
+      "kind": "covered",
+      "start": 22,
+      "end": 100,
+      "quote": "Can you point me to a paint roller cover that measures 230 millimetres across?"
+    },
+    {
+      "request_id": "q-11597445b18d7f7c",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "woven polyester",
+      "kind": "missing_attribute",
+      "start": 102,
+      "end": 131,
+      "quote": "Woven polyester roller sleeve"
+    },
+    {
+      "request_id": "q-558410ad12712862",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "kind": "missing_attribute",
+      "start": 35,
+      "end": 86,
+      "quote": "Which pocket tape has an end hook without a magnet?"
+    },
+    {
+      "request_id": "q-558410ad12712862",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "manual",
+      "kind": "covered",
+      "start": 88,
+      "end": 123,
+      "quote": "Tape measure with manual slide lock"
+    },
+    {
+      "request_id": "q-9d93b181f06b2789",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "woven polyester",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 64,
+      "quote": "Which of your paint roller covers has a woven polyester surface?"
+    },
+    {
+      "request_id": "q-9d93b181f06b2789",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "4 mm",
+      "kind": "covered",
+      "start": 66,
+      "end": 105,
+      "quote": "Short-pile roller cover with a 4 mm nap"
+    },
+    {
+      "request_id": "q-cf4bc77f29cb7e2f",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "manual",
+      "kind": "covered",
+      "start": 35,
+      "end": 93,
+      "quote": "Which tape lets me move a slider to lock the blade myself?"
+    },
+    {
+      "request_id": "q-407593ce135b7433",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "washable",
+      "kind": "covered",
+      "start": 23,
+      "end": 55,
+      "quote": "Washable roller sleeve for reuse"
+    },
+    {
+      "request_id": "q-81212ff5abdd9d3f",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "8 m",
+      "kind": "covered",
+      "start": 35,
+      "end": 67,
+      "quote": "8 metre retractable tape measure"
+    },
+    {
+      "request_id": "q-81212ff5abdd9d3f",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "kind": "derivable",
+      "start": 69,
+      "end": 111,
+      "quote": "Pocket tape with an unmarked blade reverse"
+    },
+    {
+      "request_id": "q-43ad62859f2bc0be",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "180 mm",
+      "kind": "covered",
+      "start": 0,
+      "end": 34,
+      "quote": "Roller cover to fit a 180 mm frame"
+    },
+    {
+      "request_id": "q-43ad62859f2bc0be",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "single-use",
+      "kind": "covered",
+      "start": 36,
+      "end": 99,
+      "quote": "Do you sell roller sleeves meant to be discarded after the job?"
+    },
+    {
+      "request_id": "q-f1b433cca3518bf5",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "metric only",
+      "kind": "covered",
+      "start": 34,
+      "end": 109,
+      "quote": "Which tape shows centimetres and millimetres and leaves off the inch scale?"
+    },
+    {
+      "request_id": "q-f1b433cca3518bf5",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "kind": "derivable",
+      "start": 111,
+      "end": 186,
+      "quote": "Do you have a tape measure where the back of the blade is completely blank?"
+    },
+    {
+      "request_id": "q-52ffab942e56659c",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "multipack",
+      "kind": "derivable",
+      "start": 23,
+      "end": 55,
+      "quote": "Multipack of paint roller covers"
+    },
+    {
+      "request_id": "q-52ffab942e56659c",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "4 mm",
+      "kind": "covered",
+      "start": 57,
+      "end": 125,
+      "quote": "Do you have a short-nap roller sleeve with four millimetres of pile?"
+    },
+    {
+      "request_id": "q-901542d1e5e80a0b",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "metric and imperial",
+      "kind": "covered",
+      "start": 34,
+      "end": 84,
+      "quote": "Tape measure marked in both inches and centimetres"
+    },
+    {
+      "request_id": "q-4671a1be5d0be02f",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "kind": "missing_attribute",
+      "start": 22,
+      "end": 46,
+      "quote": "Foam paint roller sleeve"
+    },
+    {
+      "request_id": "q-64b20c0f49c1b5c9",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "kind": "derivable",
+      "start": 35,
+      "end": 77,
+      "quote": "Pocket tape with an unmarked blade reverse"
+    },
+    {
+      "request_id": "q-64b20c0f49c1b5c9",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "kind": "missing_value",
+      "start": 79,
+      "end": 133,
+      "quote": "Do you sell a tape measure graduated solely in inches?"
+    },
+    {
+      "request_id": "q-2b6451e2ea2fe989",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "12 mm",
+      "kind": "covered",
+      "start": 23,
+      "end": 83,
+      "quote": "Is there a roller cover with a pile depth of 12 millimetres?"
+    },
+    {
+      "request_id": "q-2b6451e2ea2fe989",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "single-use",
+      "kind": "covered",
+      "start": 85,
+      "end": 127,
+      "quote": "Single-use roller covers for one paint job"
+    },
+    {
+      "request_id": "q-1d4a98c11e4e5895",
+      "family": "pocket_tape_measures",
+      "key": "",
+      "value": "",
+      "kind": "unresolved",
+      "start": 34,
+      "end": 77,
+      "quote": "Is there one with a better hook on the end?"
+    },
+    {
+      "request_id": "q-fdbcec274159a1a3",
+      "family": "paint_roller_sleeves",
+      "key": "",
+      "value": "",
+      "kind": "unresolved",
+      "start": 0,
+      "end": 43,
+      "quote": "Is there one with a better hook on the end?"
+    },
+    {
+      "request_id": "q-347d5ced45af6497",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "kind": "missing_attribute",
+      "start": 34,
+      "end": 98,
+      "quote": "Does the hook at the tip of this tape measure grip magnetically?"
+    },
+    {
+      "request_id": "q-2fb5fad96bd1e7f3",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "single-use",
+      "kind": "covered",
+      "start": 23,
+      "end": 65,
+      "quote": "Single-use roller covers for one paint job"
+    },
+    {
+      "request_id": "q-9925f14ca64c8f33",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "kind": "missing_value",
+      "start": 34,
+      "end": 88,
+      "quote": "Do you sell a tape measure graduated solely in inches?"
+    },
+    {
+      "request_id": "q-9925f14ca64c8f33",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "automatic",
+      "kind": "covered",
+      "start": 90,
+      "end": 157,
+      "quote": "Which tape holds the blade in place automatically as I draw it out?"
+    },
+    {
+      "request_id": "q-3b31cbd865bd60c9",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "kind": "missing_value",
+      "start": 23,
+      "end": 77,
+      "quote": "Which paint sleeve has a nap measuring 18 millimetres?"
+    },
+    {
+      "request_id": "q-3b31cbd865bd60c9",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "woven polyester",
+      "kind": "missing_attribute",
+      "start": 79,
+      "end": 143,
+      "quote": "Which of your paint roller covers has a woven polyester surface?"
+    },
+    {
+      "request_id": "q-f39cdea25481a02a",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "3 m",
+      "kind": "covered",
+      "start": 0,
+      "end": 35,
+      "quote": "3 m retractable pocket tape measure"
+    },
+    {
+      "request_id": "q-f39cdea25481a02a",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "manual",
+      "kind": "covered",
+      "start": 37,
+      "end": 95,
+      "quote": "Which tape lets me move a slider to lock the blade myself?"
+    },
+    {
+      "request_id": "q-f9c68e0e9b27bb1e",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "100 mm",
+      "kind": "covered",
+      "start": 22,
+      "end": 67,
+      "quote": "Which roller cover is 100 millimetres across?"
+    },
+    {
+      "request_id": "q-f9c68e0e9b27bb1e",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "microfibre",
+      "kind": "missing_attribute",
+      "start": 69,
+      "end": 104,
+      "quote": "Microfibre cover for a paint roller"
+    },
+    {
+      "request_id": "q-221fc39bed4f901d",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "5 m",
+      "kind": "covered",
+      "start": 0,
+      "end": 27,
+      "quote": "5 m retractable pocket tape"
+    },
+    {
+      "request_id": "q-d1bee17fa48e0678",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "single",
+      "kind": "derivable",
+      "start": 22,
+      "end": 55,
+      "quote": "Can I buy just one roller sleeve?"
+    },
+    {
+      "request_id": "q-ecdddcd18c3f18b6",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "kind": "derivable",
+      "start": 0,
+      "end": 61,
+      "quote": "Which tape lets me take a reading from the back of the blade?"
+    },
+    {
+      "request_id": "q-ecdddcd18c3f18b6",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "kind": "missing_attribute",
+      "start": 63,
+      "end": 102,
+      "quote": "Pocket tape with magnet in the end hook"
+    },
+    {
+      "request_id": "q-fdf3f59ec715cb24",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "4 mm",
+      "kind": "covered",
+      "start": 0,
+      "end": 68,
+      "quote": "Do you have a short-nap roller sleeve with four millimetres of pile?"
+    },
+    {
+      "request_id": "q-fdf3f59ec715cb24",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "100 mm",
+      "kind": "covered",
+      "start": 70,
+      "end": 115,
+      "quote": "Which roller cover is 100 millimetres across?"
+    },
+    {
+      "request_id": "q-bf777a410b1eaa95",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "kind": "missing_attribute",
+      "start": 0,
+      "end": 38,
+      "quote": "Retractable tape with nonmagnetic hook"
+    },
+    {
+      "request_id": "q-bf777a410b1eaa95",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "kind": "missing_value",
+      "start": 40,
+      "end": 87,
+      "quote": "Retractable pocket tape with inch markings only"
+    },
+    {
+      "request_id": "q-b7161f78916935b1",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "230 mm",
+      "kind": "covered",
+      "start": 22,
+      "end": 47,
+      "quote": "230 mm wide roller sleeve"
+    },
+    {
+      "request_id": "q-b7161f78916935b1",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "kind": "missing_attribute",
+      "start": 49,
+      "end": 90,
+      "quote": "Do you carry a roller cover made of foam?"
+    },
+    {
+      "request_id": "q-4ae11acf535dc325",
+      "family": "pocket_tape_measures",
+      "key": "blade_lock",
+      "value": "manual",
+      "kind": "covered",
+      "start": 35,
+      "end": 70,
+      "quote": "Tape measure with manual slide lock"
+    },
+    {
+      "request_id": "q-2ef349e8b5e5d44d",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "woven polyester",
+      "kind": "missing_attribute",
+      "start": 22,
+      "end": 51,
+      "quote": "Woven polyester roller sleeve"
+    },
+    {
+      "request_id": "q-b94cf0461f92d0a3",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "8 m",
+      "kind": "covered",
+      "start": 34,
+      "end": 78,
+      "quote": "Do you have a pocket tape with an 8 m blade?"
+    },
+    {
+      "request_id": "q-b94cf0461f92d0a3",
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "kind": "missing_attribute",
+      "start": 80,
+      "end": 144,
+      "quote": "Does the hook at the tip of this tape measure grip magnetically?"
+    },
+    {
+      "request_id": "q-027f2fcfceb2d87a",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "washable",
+      "kind": "covered",
+      "start": 22,
+      "end": 76,
+      "quote": "Which roller cover can I clean and use on another job?"
+    },
+    {
+      "request_id": "q-027f2fcfceb2d87a",
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "4 mm",
+      "kind": "covered",
+      "start": 78,
+      "end": 117,
+      "quote": "Short-pile roller cover with a 4 mm nap"
+    },
+    {
+      "request_id": "q-639feb10b14f7fcb",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "metric only",
+      "kind": "covered",
+      "start": 34,
+      "end": 76,
+      "quote": "Pocket tape marked in cm and mm, no inches"
+    },
+    {
+      "request_id": "q-639feb10b14f7fcb",
+      "family": "pocket_tape_measures",
+      "key": "blade_length",
+      "value": "8 m",
+      "kind": "covered",
+      "start": 78,
+      "end": 122,
+      "quote": "Do you have a pocket tape with an 8 m blade?"
+    },
+    {
+      "request_id": "q-d3eb6220229365cf",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "180 mm",
+      "kind": "covered",
+      "start": 22,
+      "end": 56,
+      "quote": "Roller cover to fit a 180 mm frame"
+    },
+    {
+      "request_id": "q-d3eb6220229365cf",
+      "family": "paint_roller_sleeves",
+      "key": "washable_sleeve",
+      "value": "single-use",
+      "kind": "covered",
+      "start": 58,
+      "end": 100,
+      "quote": "Single-use roller covers for one paint job"
+    },
+    {
+      "request_id": "q-8ea993b4b0cad7de",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "metric and imperial",
+      "kind": "covered",
+      "start": 0,
+      "end": 72,
+      "quote": "Which pocket tape lets me read inches and centimetres on the same blade?"
+    },
+    {
+      "request_id": "q-adeaa2ff5097df2b",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "multipack",
+      "kind": "derivable",
+      "start": 23,
+      "end": 80,
+      "quote": "Do any of your packs contain more than one roller sleeve?"
+    },
+    {
+      "request_id": "q-79fce22d9d8565e6",
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "kind": "derivable",
+      "start": 0,
+      "end": 42,
+      "quote": "Pocket tape with an unmarked blade reverse"
+    },
+    {
+      "request_id": "q-79fce22d9d8565e6",
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "metric and imperial",
+      "kind": "covered",
+      "start": 44,
+      "end": 94,
+      "quote": "Tape measure marked in both inches and centimetres"
+    },
+    {
+      "request_id": "q-ceba81f3759574a1",
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "kind": "missing_attribute",
+      "start": 22,
+      "end": 63,
+      "quote": "Do you carry a roller cover made of foam?"
+    },
+    {
+      "request_id": "q-ceba81f3759574a1",
+      "family": "paint_roller_sleeves",
+      "key": "roller_width",
+      "value": "230 mm",
+      "kind": "covered",
+      "start": 65,
+      "end": 90,
+      "quote": "230 mm wide roller sleeve"
+    }
+  ],
+  "opportunities": [
+    {
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "kind": "missing_value",
+      "value": "18 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "kind": "derivable",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "kind": "missing_value",
+      "value": "imperial only"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "kind": "missing_attribute",
+      "value": ""
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "kind": "derivable",
+      "value": ""
+    }
+  ],
+  "assignments": [
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "product_id": "dc5ec2e6f708835e",
+      "record_id": "doc-dc5ec2e6f708835e",
+      "start": 81,
+      "end": 116,
+      "quote": "The end hook incorporates a magnet."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "product_id": "dc5ec2e6f708835e",
+      "record_id": "doc-dc5ec2e6f708835e",
+      "start": 146,
+      "end": 196,
+      "quote": "The front and reverse each carry a numbered scale."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "product_id": "406eabe7be70f514",
+      "record_id": "doc-406eabe7be70f514",
+      "start": 45,
+      "end": 93,
+      "quote": "A foam cylinder forms the paint-bearing surface."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "single",
+      "product_id": "406eabe7be70f514",
+      "record_id": "doc-406eabe7be70f514",
+      "start": 125,
+      "end": 160,
+      "quote": "The box contains exactly one cover."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "product_id": "e6f1067a2d3ad5b6",
+      "record_id": "doc-e6f1067a2d3ad5b6",
+      "start": 64,
+      "end": 107,
+      "quote": "The blade is marked in imperial units only."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "product_id": "e6f1067a2d3ad5b6",
+      "record_id": "doc-e6f1067a2d3ad5b6",
+      "start": 108,
+      "end": 135,
+      "quote": "End hook type: non-magnetic"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "product_id": "f9a39287f5f69171",
+      "record_id": "doc-f9a39287f5f69171",
+      "start": 48,
+      "end": 78,
+      "quote": "The fibres form a 1.8 cm pile."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "woven polyester",
+      "product_id": "f9a39287f5f69171",
+      "record_id": "doc-f9a39287f5f69171",
+      "start": 79,
+      "end": 110,
+      "quote": "Cover material: woven polyester"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "product_id": "e8cb61f353f75cfe",
+      "record_id": "doc-e8cb61f353f75cfe",
+      "start": 105,
+      "end": 149,
+      "quote": "A magnet in the hook holds it against steel."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "microfibre",
+      "product_id": "1cb60e833cd84309",
+      "record_id": "doc-1cb60e833cd84309",
+      "start": 75,
+      "end": 108,
+      "quote": "The cover uses microfibre fabric."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "product_id": "fa9f33f8c54b72be",
+      "record_id": "doc-fa9f33f8c54b72be",
+      "start": 113,
+      "end": 140,
+      "quote": "End hook type: non-magnetic"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "product_id": "fa9f33f8c54b72be",
+      "record_id": "doc-fa9f33f8c54b72be",
+      "start": 186,
+      "end": 230,
+      "quote": "Only the front of the blade has graduations."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "product_id": "e01d3a568c49db19",
+      "record_id": "doc-e01d3a568c49db19",
+      "start": 76,
+      "end": 96,
+      "quote": "Cover material: foam"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "multipack",
+      "product_id": "e01d3a568c49db19",
+      "record_id": "doc-e01d3a568c49db19",
+      "start": 150,
+      "end": 199,
+      "quote": "Each carton holds three identical roller sleeves."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "product_id": "21d9a402efa1abf9",
+      "record_id": "doc-21d9a402efa1abf9",
+      "start": 83,
+      "end": 118,
+      "quote": "Measurement markings: imperial only"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "product_id": "21d9a402efa1abf9",
+      "record_id": "doc-21d9a402efa1abf9",
+      "start": 119,
+      "end": 154,
+      "quote": "The end hook incorporates a magnet."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "product_id": "21d9a402efa1abf9",
+      "record_id": "doc-21d9a402efa1abf9",
+      "start": 155,
+      "end": 204,
+      "quote": "Faces bearing a measurement scale: front and rear"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "product_id": "829f24bc1accb070",
+      "record_id": "doc-829f24bc1accb070",
+      "start": 54,
+      "end": 71,
+      "quote": "Nap length: 18 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "woven polyester",
+      "product_id": "829f24bc1accb070",
+      "record_id": "doc-829f24bc1accb070",
+      "start": 72,
+      "end": 117,
+      "quote": "Woven polyester fabric wraps the sleeve core."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "single",
+      "product_id": "829f24bc1accb070",
+      "record_id": "doc-829f24bc1accb070",
+      "start": 118,
+      "end": 137,
+      "quote": "Sleeves supplied: 1"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "product_id": "1fe5a669014d05aa",
+      "record_id": "doc-1fe5a669014d05aa",
+      "start": 109,
+      "end": 136,
+      "quote": "End hook type: non-magnetic"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "product_id": "1fe5a669014d05aa",
+      "record_id": "doc-1fe5a669014d05aa",
+      "start": 169,
+      "end": 213,
+      "quote": "Only the front of the blade has graduations."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "microfibre",
+      "product_id": "94376fcfef6b666e",
+      "record_id": "doc-94376fcfef6b666e",
+      "start": 75,
+      "end": 101,
+      "quote": "Cover material: microfibre"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "multipack",
+      "product_id": "94376fcfef6b666e",
+      "record_id": "doc-94376fcfef6b666e",
+      "start": 131,
+      "end": 180,
+      "quote": "Each carton holds three identical roller sleeves."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "product_id": "5b24aed075c18a08",
+      "record_id": "doc-5b24aed075c18a08",
+      "start": 111,
+      "end": 155,
+      "quote": "A magnet in the hook holds it against steel."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "product_id": "5b24aed075c18a08",
+      "record_id": "doc-5b24aed075c18a08",
+      "start": 211,
+      "end": 260,
+      "quote": "Faces bearing a measurement scale: front and rear"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "product_id": "3f7472ae83d9fb14",
+      "record_id": "doc-3f7472ae83d9fb14",
+      "start": 77,
+      "end": 103,
+      "quote": "The cover is made of foam."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "single",
+      "product_id": "3f7472ae83d9fb14",
+      "record_id": "doc-3f7472ae83d9fb14",
+      "start": 138,
+      "end": 157,
+      "quote": "Sleeves supplied: 1"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "product_id": "5194d48c447974a1",
+      "record_id": "doc-5194d48c447974a1",
+      "start": 64,
+      "end": 121,
+      "quote": "The inch graduations are supplied without a metric scale."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "product_id": "5194d48c447974a1",
+      "record_id": "doc-5194d48c447974a1",
+      "start": 154,
+      "end": 198,
+      "quote": "Only the front of the blade has graduations."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "product_id": "0dac02691e71f32f",
+      "record_id": "doc-0dac02691e71f32f",
+      "start": 48,
+      "end": 78,
+      "quote": "The fibres form a 1.8 cm pile."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "multipack",
+      "product_id": "0dac02691e71f32f",
+      "record_id": "doc-0dac02691e71f32f",
+      "start": 108,
+      "end": 157,
+      "quote": "Each carton holds three identical roller sleeves."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "product_id": "04b2ee8c9073137d",
+      "record_id": "doc-04b2ee8c9073137d",
+      "start": 177,
+      "end": 226,
+      "quote": "Faces bearing a measurement scale: front and rear"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "single",
+      "product_id": "bae77f372d45a0e0",
+      "record_id": "doc-bae77f372d45a0e0",
+      "start": 158,
+      "end": 177,
+      "quote": "Sleeves supplied: 1"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "product_id": "5561c54c9c101240",
+      "record_id": "doc-5561c54c9c101240",
+      "start": 115,
+      "end": 151,
+      "quote": "This model uses a non-magnetic hook."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "product_id": "5561c54c9c101240",
+      "record_id": "doc-5561c54c9c101240",
+      "start": 184,
+      "end": 218,
+      "quote": "The reverse of the blade is blank."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "product_id": "1bc173277d9b582b",
+      "record_id": "doc-1bc173277d9b582b",
+      "start": 74,
+      "end": 100,
+      "quote": "The cover is made of foam."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "multipack",
+      "product_id": "1bc173277d9b582b",
+      "record_id": "doc-1bc173277d9b582b",
+      "start": 130,
+      "end": 179,
+      "quote": "Each carton holds three identical roller sleeves."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "product_id": "b39808924fc6a804",
+      "record_id": "doc-b39808924fc6a804",
+      "start": 67,
+      "end": 90,
+      "quote": "End hook type: magnetic"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "product_id": "b39808924fc6a804",
+      "record_id": "doc-b39808924fc6a804",
+      "start": 146,
+      "end": 195,
+      "quote": "Faces bearing a measurement scale: front and rear"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "woven polyester",
+      "product_id": "fd638a0744571962",
+      "record_id": "doc-fd638a0744571962",
+      "start": 80,
+      "end": 111,
+      "quote": "Cover material: woven polyester"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "single",
+      "product_id": "fd638a0744571962",
+      "record_id": "doc-fd638a0744571962",
+      "start": 168,
+      "end": 187,
+      "quote": "Sleeves supplied: 1"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "product_id": "8931db86b39fa652",
+      "record_id": "doc-8931db86b39fa652",
+      "start": 98,
+      "end": 134,
+      "quote": "This model uses a non-magnetic hook."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "product_id": "8931db86b39fa652",
+      "record_id": "doc-8931db86b39fa652",
+      "start": 167,
+      "end": 201,
+      "quote": "The reverse of the blade is blank."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "microfibre",
+      "product_id": "e227a956262725ef",
+      "record_id": "doc-e227a956262725ef",
+      "start": 65,
+      "end": 98,
+      "quote": "The cover uses microfibre fabric."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "multipack",
+      "product_id": "e227a956262725ef",
+      "record_id": "doc-e227a956262725ef",
+      "start": 128,
+      "end": 177,
+      "quote": "Each carton holds three identical roller sleeves."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "product_id": "62506f7b7d01285f",
+      "record_id": "doc-62506f7b7d01285f",
+      "start": 118,
+      "end": 141,
+      "quote": "End hook type: magnetic"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "product_id": "62506f7b7d01285f",
+      "record_id": "doc-62506f7b7d01285f",
+      "start": 190,
+      "end": 239,
+      "quote": "Faces bearing a measurement scale: front and rear"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "product_id": "02cf025fcb66b1f8",
+      "record_id": "doc-02cf025fcb66b1f8",
+      "start": 98,
+      "end": 118,
+      "quote": "Cover material: foam"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "single",
+      "product_id": "02cf025fcb66b1f8",
+      "record_id": "doc-02cf025fcb66b1f8",
+      "start": 175,
+      "end": 194,
+      "quote": "Sleeves supplied: 1"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "product_id": "c526cece0cf2066e",
+      "record_id": "doc-c526cece0cf2066e",
+      "start": 39,
+      "end": 74,
+      "quote": "Measurement markings: imperial only"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "product_id": "c526cece0cf2066e",
+      "record_id": "doc-c526cece0cf2066e",
+      "start": 75,
+      "end": 111,
+      "quote": "This model uses a non-magnetic hook."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "product_id": "c526cece0cf2066e",
+      "record_id": "doc-c526cece0cf2066e",
+      "start": 144,
+      "end": 178,
+      "quote": "The reverse of the blade is blank."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "product_id": "673a8c35942c52f9",
+      "record_id": "doc-673a8c35942c52f9",
+      "start": 27,
+      "end": 44,
+      "quote": "Nap length: 18 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "woven polyester",
+      "product_id": "673a8c35942c52f9",
+      "record_id": "doc-673a8c35942c52f9",
+      "start": 45,
+      "end": 90,
+      "quote": "Woven polyester fabric wraps the sleeve core."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "multipack",
+      "product_id": "673a8c35942c52f9",
+      "record_id": "doc-673a8c35942c52f9",
+      "start": 120,
+      "end": 169,
+      "quote": "Each carton holds three identical roller sleeves."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "product_id": "68dca248fe53e913",
+      "record_id": "doc-68dca248fe53e913",
+      "start": 129,
+      "end": 152,
+      "quote": "End hook type: magnetic"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "microfibre",
+      "product_id": "1a830da59f65e162",
+      "record_id": "doc-1a830da59f65e162",
+      "start": 86,
+      "end": 112,
+      "quote": "Cover material: microfibre"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "product_id": "4f1d8314b748124e",
+      "record_id": "doc-4f1d8314b748124e",
+      "start": 111,
+      "end": 138,
+      "quote": "The end hook has no magnet."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "product_id": "b6aa98fc435050c0",
+      "record_id": "doc-b6aa98fc435050c0",
+      "start": 88,
+      "end": 114,
+      "quote": "The cover is made of foam."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "product_id": "b0b4aedd03b2656d",
+      "record_id": "doc-b0b4aedd03b2656d",
+      "start": 64,
+      "end": 121,
+      "quote": "The inch graduations are supplied without a metric scale."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "product_id": "b0b4aedd03b2656d",
+      "record_id": "doc-b0b4aedd03b2656d",
+      "start": 122,
+      "end": 145,
+      "quote": "End hook type: magnetic"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "product_id": "b0b4aedd03b2656d",
+      "record_id": "doc-b0b4aedd03b2656d",
+      "start": 194,
+      "end": 244,
+      "quote": "The front and reverse each carry a numbered scale."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "product_id": "4f918e2672a16028",
+      "record_id": "doc-4f918e2672a16028",
+      "start": 48,
+      "end": 71,
+      "quote": "The nap measures 18 mm."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "woven polyester",
+      "product_id": "4f918e2672a16028",
+      "record_id": "doc-4f918e2672a16028",
+      "start": 72,
+      "end": 103,
+      "quote": "Cover material: woven polyester"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "single",
+      "product_id": "4f918e2672a16028",
+      "record_id": "doc-4f918e2672a16028",
+      "start": 138,
+      "end": 179,
+      "quote": "There is one roller sleeve in the packet."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "product_id": "9cf8d3fe0b6908c6",
+      "record_id": "doc-9cf8d3fe0b6908c6",
+      "start": 109,
+      "end": 136,
+      "quote": "The end hook has no magnet."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "product_id": "9cf8d3fe0b6908c6",
+      "record_id": "doc-9cf8d3fe0b6908c6",
+      "start": 137,
+      "end": 182,
+      "quote": "Faces bearing a measurement scale: front only"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "microfibre",
+      "product_id": "a6e0b5e6fa18568a",
+      "record_id": "doc-a6e0b5e6fa18568a",
+      "start": 75,
+      "end": 112,
+      "quote": "A microfibre pile surrounds the core."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "multipack",
+      "product_id": "a6e0b5e6fa18568a",
+      "record_id": "doc-a6e0b5e6fa18568a",
+      "start": 113,
+      "end": 132,
+      "quote": "Sleeves supplied: 3"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "magnetic",
+      "product_id": "1da1b50284f76b69",
+      "record_id": "doc-1da1b50284f76b69",
+      "start": 113,
+      "end": 136,
+      "quote": "End hook type: magnetic"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "yes",
+      "product_id": "1da1b50284f76b69",
+      "record_id": "doc-1da1b50284f76b69",
+      "start": 166,
+      "end": 219,
+      "quote": "Both faces of the blade show measurement graduations."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "foam",
+      "product_id": "4c2d044d36eefa31",
+      "record_id": "doc-4c2d044d36eefa31",
+      "start": 74,
+      "end": 94,
+      "quote": "Cover material: foam"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "single",
+      "product_id": "4c2d044d36eefa31",
+      "record_id": "doc-4c2d044d36eefa31",
+      "start": 126,
+      "end": 167,
+      "quote": "There is one roller sleeve in the packet."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "blade_scale",
+      "value": "imperial only",
+      "product_id": "65656c130e3c86ef",
+      "record_id": "doc-65656c130e3c86ef",
+      "start": 67,
+      "end": 102,
+      "quote": "Measurement markings: imperial only"
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_hook",
+      "value": "non-magnetic",
+      "product_id": "65656c130e3c86ef",
+      "record_id": "doc-65656c130e3c86ef",
+      "start": 103,
+      "end": 130,
+      "quote": "The end hook has no magnet."
+    },
+    {
+      "family": "pocket_tape_measures",
+      "key": "tape_readable_at_rear",
+      "value": "no",
+      "product_id": "65656c130e3c86ef",
+      "record_id": "doc-65656c130e3c86ef",
+      "start": 176,
+      "end": 221,
+      "quote": "Faces bearing a measurement scale: front only"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "pile_height",
+      "value": "18 mm",
+      "product_id": "bb9a1ce3a599ce43",
+      "record_id": "doc-bb9a1ce3a599ce43",
+      "start": 80,
+      "end": 97,
+      "quote": "Nap length: 18 mm"
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_fabric",
+      "value": "woven polyester",
+      "product_id": "bb9a1ce3a599ce43",
+      "record_id": "doc-bb9a1ce3a599ce43",
+      "start": 98,
+      "end": 143,
+      "quote": "Woven polyester fabric wraps the sleeve core."
+    },
+    {
+      "family": "paint_roller_sleeves",
+      "key": "sleeve_pack_band",
+      "value": "multipack",
+      "product_id": "bb9a1ce3a599ce43",
+      "record_id": "doc-bb9a1ce3a599ce43",
+      "start": 197,
+      "end": 216,
+      "quote": "Sleeves supplied: 3"
+    }
+  ],
+  "errors": []
+}

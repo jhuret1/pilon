@@ -1,0 +1,27 @@
+{
+  "adaptive_sha256": null,
+  "campaign_code_sha256": "4edeab69a8730a6e7c9d1450dfba4f495989c9a5b6228104802f9c38f24a846c",
+  "corpus_sha256": "56c74ab9a339d853d7f868318e8e03358d9ddd2fc330871c1ff8e87f8ffd8bff",
+  "dev_report_path": "report.json",
+  "dev_report_phase": "dev",
+  "dev_report_sha256": "bf9796bd297f29e7bb9ccb849e5262a15c842e1d2b06a2f15ef82aec04be1dcd",
+  "full_study_sha256": "f8d370d559ca4fc983c080d73d75fea671f1b74842782d82bd5ceb594fc3bb65",
+  "max_output_tokens": null,
+  "model": "local-deterministic",
+  "protocol_sha256": "ee7a3de2421968edee8f6129da72cb99d5b3cb14795b450256b8fdcbf95d1283",
+  "provider": null,
+  "reference_cases_sha256": "c6deebdeaa76c76ebf41435c78ef84c437d3c75145a5d93bcd845cac702bead9",
+  "regime": "common",
+  "settings": {
+    "adaptive_sha256": null,
+    "max_output_tokens": null,
+    "model": "local-deterministic",
+    "provider": null,
+    "regime": "common",
+    "tier": null,
+    "variant": "B0"
+  },
+  "settings_sha256": "d0ed776a739c3ee9c9cacbd0df152f0da3a80cf336e6df135466f53d3c7b26fc",
+  "tier": null,
+  "variant": "B0"
+}
